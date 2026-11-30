@@ -1,0 +1,15 @@
+Design questions from the facts of the frozen document and from what is actually visible on the page.
+
+Choose meaningful targets, and state the object, scope, time, conditions, the result sought and the answer format. A question should take the necessary information from several regions and form a correct and sound chain of multi-hop reasoning.
+
+First write down the goal of the solution and the facts, rules and states it uses; then split it into reading sub-questions and reasoning sub-questions. For each node write the operation, inputs, upstream nodes, evidence regions and intermediate result, forming a dependency graph.
+
+Write a reference solver, and write a second solver that uses a different method. Check that the two solvers agree in results, units, boundaries, state updates and the order of rounding.
+
+The reference solution should explain step by step what information is taken from where, which rules apply, why a particular record or edition is chosen, how the computation proceeds, and how each intermediate result feeds the next step.
+
+Check the multi-hop dependencies, steps that do nothing, shorter solutions, leaks in the question and alternative interpretations. Make sure the conditions of the question support a unique answer, and state the JSON fields, types, precision, order and transcription requirements. The final response outputs the answer only.
+
+Finally, review the question, answer, reference solution, hop chain and evidence boxes one by one against the final image to finalize them.
+
+(English translation of 02_question_design.zh.txt.)

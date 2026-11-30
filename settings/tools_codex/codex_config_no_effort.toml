@@ -1,0 +1,5 @@
+# Codex CLI settings merged into the provider configuration of the model (MiMo-V2.6-Pro and Ling-3.2-Flash, whose APIs have no effort levels).
+model_context_window = 131072
+model_auto_compact_token_limit = 120000
+project_doc_max_bytes = 0
+model_instructions_file = "/input/model_instructions.txt"

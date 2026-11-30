@@ -1,0 +1,59 @@
+{
+  "description": "Runs without tools under larger output caps (Appendix A.2, \"Larger budgets\"; Table 8).",
+  "settings": "every model keeps its settings of the main run (../models.json); only the output cap and the reasoning budget stated in the user message change. Every run starts from the question and does not continue an earlier run.",
+  "caps": [
+    {
+      "total_output_cap": 25600,
+      "reasoning_tokens_in_prompt": 24576,
+      "user_prompt_template": "../no_tools/user_prompt_template.zh.txt"
+    },
+    {
+      "total_output_cap": 38400,
+      "reasoning_tokens_in_prompt": 37376,
+      "user_prompt_template": "user_prompt_38400.zh.txt"
+    },
+    {
+      "total_output_cap": 51200,
+      "reasoning_tokens_in_prompt": 50176,
+      "user_prompt_template": "user_prompt_51200.zh.txt"
+    }
+  ],
+  "answer_tokens_reserved_in_prompt": 1024,
+  "runs": {
+    "budget_sweep": {
+      "table": "Section A.2, Larger budgets",
+      "models": [
+        "Seed-2.1-Turbo",
+        "Tencent Hy4",
+        "LongCat-2.5"
+      ],
+      "caps": [
+        25600,
+        38400,
+        51200
+      ],
+      "question_list": "../question_lists/budget_sweep_93.json",
+      "note": "the same questions and image bytes under every cap"
+    },
+    "rerun_at_51200": {
+      "table": "Table 8",
+      "cap": 51200,
+      "question_count_by_model": {
+        "Tencent Hy4": 523,
+        "Seed-2.1-Turbo": 498,
+        "LongCat-2.5": 476,
+        "Step 5 Preview": 293,
+        "MiMo-V2.6-Pro": 238
+      },
+      "total": 2028,
+      "question_list": "../question_lists/capped_at_25600.json",
+      "reporting": "accuracy over the 932 questions after the 51,200 results replace the capped ones"
+    }
+  },
+  "scoring": {
+    "scorer": "dg-scorer-1.0",
+    "answer_scored": "the final answer only; a separate reasoning channel is never appended to it",
+    "strict_pass": "the content equals the reference answer and the answer is written in the canonical JSON serialization of the protocol",
+    "score": "1 for a strict pass, otherwise 0"
+  }
+}

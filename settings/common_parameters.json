@@ -1,0 +1,21 @@
+{
+  "description": "Default request parameters of the runs without tools and of the model side of the Codex runs. The per-model values in models.json and qwen_budget.json replace them: several APIs are sent no temperature or no reasoning_effort, and the effective values are listed in models.json.",
+  "api_parameters": {
+    "temperature": 0,
+    "max_tokens": 25600,
+    "thinking": {
+      "type": "enabled"
+    },
+    "reasoning_effort": "high",
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    }
+  },
+  "total_output_cap": 25600,
+  "notes": [
+    "max_tokens stands for the cap on the total output of a question, reasoning included. Where an API counts reasoning and the visible answer separately, the two together stay within the cap (qwen_budget.json).",
+    "One request per question, with no other question, answer or file in the context. One answer per question: no repeated sampling and no selection among answers.",
+    "Field names follow a common request format; each API maps them to its own fields. top_p, top_k, penalties and seeds are not set."
+  ]
+}

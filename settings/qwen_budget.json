@@ -1,0 +1,17 @@
+{
+  "models": [
+    "Qwen3.8-Max",
+    "Qwen3.8-27B"
+  ],
+  "description": "The API of the two Qwen models limits reasoning and the visible answer separately; the two limits add up to the common cap of 25,600 output tokens. In the runs without tools no reasoning_effort field is sent; the effort label xhigh in Table 5 is mapped from the thinking budget for Qwen3.8-Max and is the default of the model template for Qwen3.8-27B. In the Codex runs, the Codex CLI configuration of the two models sets model_reasoning_effort = \"xhigh\" (tools_codex/codex_config_qwen.toml).",
+  "request_fields": {
+    "enable_thinking": true,
+    "thinking_budget": 24576,
+    "max_tokens": 1024
+  },
+  "total_output_cap": 25600,
+  "notes": [
+    "max_tokens is the separate budget of the visible answer, not the budget of the whole question.",
+    "The same request fields are used in the Codex runs, where the output of all rounds together stays within 25,600 tokens."
+  ]
+}

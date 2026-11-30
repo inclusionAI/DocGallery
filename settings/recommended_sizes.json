@@ -1,0 +1,966 @@
+{
+  "unit": "px",
+  "description": "Recommended size (width, height) of every page and the size of the original image (source_width, source_height). Used as is by code/prepare_images.py; it is not recomputed.",
+  "documents": [
+    {
+      "doc_id": "DG001",
+      "width": 2913,
+      "height": 3804,
+      "pixels": 11081052,
+      "source_width": 6400,
+      "source_height": 8356
+    },
+    {
+      "doc_id": "DG002",
+      "width": 3762,
+      "height": 2915,
+      "pixels": 10966230,
+      "source_width": 8800,
+      "source_height": 6820
+    },
+    {
+      "doc_id": "DG003",
+      "width": 3329,
+      "height": 4651,
+      "pixels": 15483179,
+      "source_width": 6208,
+      "source_height": 8675
+    },
+    {
+      "doc_id": "DG004",
+      "width": 2830,
+      "height": 3868,
+      "pixels": 10946440,
+      "source_width": 6000,
+      "source_height": 8200
+    },
+    {
+      "doc_id": "DG005",
+      "width": 3970,
+      "height": 3585,
+      "pixels": 14232450,
+      "source_width": 7274,
+      "source_height": 6569
+    },
+    {
+      "doc_id": "DG006",
+      "width": 2898,
+      "height": 3787,
+      "pixels": 10974726,
+      "source_width": 6000,
+      "source_height": 7840
+    },
+    {
+      "doc_id": "DG007",
+      "width": 3158,
+      "height": 3526,
+      "pixels": 11135108,
+      "source_width": 6000,
+      "source_height": 6700
+    },
+    {
+      "doc_id": "DG008",
+      "width": 3362,
+      "height": 4452,
+      "pixels": 14967624,
+      "source_width": 3750,
+      "source_height": 4965
+    },
+    {
+      "doc_id": "DG009",
+      "width": 3980,
+      "height": 2814,
+      "pixels": 11199720,
+      "source_width": 6720,
+      "source_height": 4752
+    },
+    {
+      "doc_id": "DG010",
+      "width": 2810,
+      "height": 4074,
+      "pixels": 11447940,
+      "source_width": 4000,
+      "source_height": 5800
+    },
+    {
+      "doc_id": "DG011",
+      "width": 4336,
+      "height": 3224,
+      "pixels": 13979264,
+      "source_width": 4336,
+      "source_height": 3224
+    },
+    {
+      "doc_id": "DG012",
+      "width": 2871,
+      "height": 3115,
+      "pixels": 8943165,
+      "source_width": 4000,
+      "source_height": 4340
+    },
+    {
+      "doc_id": "DG013",
+      "width": 2703,
+      "height": 5671,
+      "pixels": 15328713,
+      "source_width": 6240,
+      "source_height": 13092
+    },
+    {
+      "doc_id": "DG014",
+      "width": 5309,
+      "height": 3809,
+      "pixels": 20221981,
+      "source_width": 9200,
+      "source_height": 6600
+    },
+    {
+      "doc_id": "DG015",
+      "width": 5348,
+      "height": 2904,
+      "pixels": 15530592,
+      "source_width": 6800,
+      "source_height": 3692
+    },
+    {
+      "doc_id": "DG016",
+      "width": 4662,
+      "height": 3308,
+      "pixels": 15421896,
+      "source_width": 6400,
+      "source_height": 4540
+    },
+    {
+      "doc_id": "DG017",
+      "width": 2429,
+      "height": 3435,
+      "pixels": 8343615,
+      "source_width": 2970,
+      "source_height": 4200
+    },
+    {
+      "doc_id": "DG018",
+      "width": 2284,
+      "height": 4942,
+      "pixels": 11287528,
+      "source_width": 4960,
+      "source_height": 10736
+    },
+    {
+      "doc_id": "DG019",
+      "width": 3718,
+      "height": 2835,
+      "pixels": 10540530,
+      "source_width": 4800,
+      "source_height": 3660
+    },
+    {
+      "doc_id": "DG020",
+      "width": 4379,
+      "height": 3426,
+      "pixels": 15002454,
+      "source_width": 9000,
+      "source_height": 7040
+    },
+    {
+      "doc_id": "DG021",
+      "width": 2610,
+      "height": 3662,
+      "pixels": 9557820,
+      "source_width": 3570,
+      "source_height": 5010
+    },
+    {
+      "doc_id": "DG022",
+      "width": 2770,
+      "height": 3801,
+      "pixels": 10528770,
+      "source_width": 3600,
+      "source_height": 4940
+    },
+    {
+      "doc_id": "DG023",
+      "width": 4960,
+      "height": 3177,
+      "pixels": 15757920,
+      "source_width": 9620,
+      "source_height": 6162
+    },
+    {
+      "doc_id": "DG024",
+      "width": 3982,
+      "height": 2817,
+      "pixels": 11217294,
+      "source_width": 7200,
+      "source_height": 5092
+    },
+    {
+      "doc_id": "DG025",
+      "width": 4534,
+      "height": 3206,
+      "pixels": 14536004,
+      "source_width": 8400,
+      "source_height": 5940
+    },
+    {
+      "doc_id": "DG026",
+      "width": 5089,
+      "height": 3933,
+      "pixels": 20015037,
+      "source_width": 8800,
+      "source_height": 6800
+    },
+    {
+      "doc_id": "DG027",
+      "width": 4664,
+      "height": 3304,
+      "pixels": 15409856,
+      "source_width": 9400,
+      "source_height": 6660
+    },
+    {
+      "doc_id": "DG028",
+      "width": 8244,
+      "height": 3682,
+      "pixels": 30354408,
+      "source_width": 10660,
+      "source_height": 4760
+    },
+    {
+      "doc_id": "DG029",
+      "width": 5415,
+      "height": 2877,
+      "pixels": 15578955,
+      "source_width": 10240,
+      "source_height": 5440
+    },
+    {
+      "doc_id": "DG030",
+      "width": 4331,
+      "height": 2707,
+      "pixels": 11724017,
+      "source_width": 5760,
+      "source_height": 3600
+    },
+    {
+      "doc_id": "DG031",
+      "width": 4327,
+      "height": 2704,
+      "pixels": 11700208,
+      "source_width": 7680,
+      "source_height": 4800
+    },
+    {
+      "doc_id": "DG032",
+      "width": 6544,
+      "height": 4780,
+      "pixels": 31280320,
+      "source_width": 10240,
+      "source_height": 7480
+    },
+    {
+      "doc_id": "DG033",
+      "width": 4666,
+      "height": 3300,
+      "pixels": 15397800,
+      "source_width": 8400,
+      "source_height": 5940
+    },
+    {
+      "doc_id": "DG034",
+      "width": 4331,
+      "height": 2707,
+      "pixels": 11724017,
+      "source_width": 5760,
+      "source_height": 3600
+    },
+    {
+      "doc_id": "DG035",
+      "width": 3174,
+      "height": 3496,
+      "pixels": 11096304,
+      "source_width": 4800,
+      "source_height": 5288
+    },
+    {
+      "doc_id": "DG036",
+      "width": 3500,
+      "height": 3063,
+      "pixels": 10720500,
+      "source_width": 7200,
+      "source_height": 6300
+    },
+    {
+      "doc_id": "DG037",
+      "width": 4198,
+      "height": 2729,
+      "pixels": 11456342,
+      "source_width": 6400,
+      "source_height": 4160
+    },
+    {
+      "doc_id": "DG038",
+      "width": 4139,
+      "height": 3691,
+      "pixels": 15277049,
+      "source_width": 7200,
+      "source_height": 6420
+    },
+    {
+      "doc_id": "DG039",
+      "width": 3036,
+      "height": 3587,
+      "pixels": 10890132,
+      "source_width": 4800,
+      "source_height": 5672
+    },
+    {
+      "doc_id": "DG040",
+      "width": 4057,
+      "height": 2817,
+      "pixels": 11428569,
+      "source_width": 7200,
+      "source_height": 5000
+    },
+    {
+      "doc_id": "DG041",
+      "width": 4234,
+      "height": 2705,
+      "pixels": 11452970,
+      "source_width": 7200,
+      "source_height": 4600
+    },
+    {
+      "doc_id": "DG042",
+      "width": 4438,
+      "height": 3329,
+      "pixels": 14774102,
+      "source_width": 9600,
+      "source_height": 7200
+    },
+    {
+      "doc_id": "DG043",
+      "width": 1869,
+      "height": 1324,
+      "pixels": 2474556,
+      "source_width": 4800,
+      "source_height": 3400
+    },
+    {
+      "doc_id": "DG044",
+      "width": 3116,
+      "height": 2094,
+      "pixels": 6524904,
+      "source_width": 5120,
+      "source_height": 3440
+    },
+    {
+      "doc_id": "DG045",
+      "width": 3833,
+      "height": 2738,
+      "pixels": 10494754,
+      "source_width": 8400,
+      "source_height": 6000
+    },
+    {
+      "doc_id": "DG046",
+      "width": 4448,
+      "height": 3383,
+      "pixels": 15047584,
+      "source_width": 6016,
+      "source_height": 4576
+    },
+    {
+      "doc_id": "DG047",
+      "width": 3662,
+      "height": 4233,
+      "pixels": 15501246,
+      "source_width": 7700,
+      "source_height": 8900
+    },
+    {
+      "doc_id": "DG048",
+      "width": 6315,
+      "height": 5074,
+      "pixels": 32042310,
+      "source_width": 11200,
+      "source_height": 9000
+    },
+    {
+      "doc_id": "DG049",
+      "width": 5214,
+      "height": 3006,
+      "pixels": 15673284,
+      "source_width": 11520,
+      "source_height": 6640
+    },
+    {
+      "doc_id": "DG050",
+      "width": 3304,
+      "height": 4615,
+      "pixels": 15247960,
+      "source_width": 5784,
+      "source_height": 8080
+    },
+    {
+      "doc_id": "DG051",
+      "width": 6518,
+      "height": 4839,
+      "pixels": 31540602,
+      "source_width": 10400,
+      "source_height": 7720
+    },
+    {
+      "doc_id": "DG052",
+      "width": 4426,
+      "height": 3430,
+      "pixels": 15181180,
+      "source_width": 9600,
+      "source_height": 7440
+    },
+    {
+      "doc_id": "DG053",
+      "width": 11846,
+      "height": 4338,
+      "pixels": 51387948,
+      "source_width": 13600,
+      "source_height": 4980
+    },
+    {
+      "doc_id": "DG054",
+      "width": 7185,
+      "height": 4670,
+      "pixels": 33553950,
+      "source_width": 12000,
+      "source_height": 7800
+    },
+    {
+      "doc_id": "DG055",
+      "width": 9342,
+      "height": 5744,
+      "pixels": 53660448,
+      "source_width": 11600,
+      "source_height": 7132
+    },
+    {
+      "doc_id": "DG056",
+      "width": 4496,
+      "height": 3372,
+      "pixels": 15160512,
+      "source_width": 9600,
+      "source_height": 7200
+    },
+    {
+      "doc_id": "DG057",
+      "width": 4357,
+      "height": 3699,
+      "pixels": 16116543,
+      "source_width": 9400,
+      "source_height": 7980
+    },
+    {
+      "doc_id": "DG058",
+      "width": 4381,
+      "height": 3599,
+      "pixels": 15767219,
+      "source_width": 8400,
+      "source_height": 6900
+    },
+    {
+      "doc_id": "DG059",
+      "width": 4510,
+      "height": 3426,
+      "pixels": 15451260,
+      "source_width": 11060,
+      "source_height": 8400
+    },
+    {
+      "doc_id": "DG060",
+      "width": 5539,
+      "height": 2866,
+      "pixels": 15874774,
+      "source_width": 11440,
+      "source_height": 5920
+    },
+    {
+      "doc_id": "DG061",
+      "width": 4669,
+      "height": 3323,
+      "pixels": 15515087,
+      "source_width": 10400,
+      "source_height": 7400
+    },
+    {
+      "doc_id": "DG062",
+      "width": 3115,
+      "height": 2207,
+      "pixels": 6874805,
+      "source_width": 4800,
+      "source_height": 3400
+    },
+    {
+      "doc_id": "DG063",
+      "width": 3758,
+      "height": 3053,
+      "pixels": 11473174,
+      "source_width": 8000,
+      "source_height": 6500
+    },
+    {
+      "doc_id": "DG064",
+      "width": 5289,
+      "height": 3105,
+      "pixels": 16422345,
+      "source_width": 9200,
+      "source_height": 5400
+    },
+    {
+      "doc_id": "DG065",
+      "width": 3527,
+      "height": 3245,
+      "pixels": 11445115,
+      "source_width": 6400,
+      "source_height": 5888
+    },
+    {
+      "doc_id": "DG066",
+      "width": 3382,
+      "height": 3351,
+      "pixels": 11333082,
+      "source_width": 5500,
+      "source_height": 5450
+    },
+    {
+      "doc_id": "DG067",
+      "width": 4517,
+      "height": 3331,
+      "pixels": 15046127,
+      "source_width": 12000,
+      "source_height": 8850
+    },
+    {
+      "doc_id": "DG068",
+      "width": 4863,
+      "height": 4367,
+      "pixels": 21236721,
+      "source_width": 9880,
+      "source_height": 8872
+    },
+    {
+      "doc_id": "DG069",
+      "width": 2732,
+      "height": 4150,
+      "pixels": 11337800,
+      "source_width": 5200,
+      "source_height": 7900
+    },
+    {
+      "doc_id": "DG070",
+      "width": 4668,
+      "height": 3325,
+      "pixels": 15521100,
+      "source_width": 7840,
+      "source_height": 5584
+    },
+    {
+      "doc_id": "DG071",
+      "width": 4215,
+      "height": 2810,
+      "pixels": 11844150,
+      "source_width": 7680,
+      "source_height": 5120
+    },
+    {
+      "doc_id": "DG072",
+      "width": 6073,
+      "height": 5314,
+      "pixels": 32271922,
+      "source_width": 6400,
+      "source_height": 5600
+    },
+    {
+      "doc_id": "DG073",
+      "width": 4506,
+      "height": 3418,
+      "pixels": 15401508,
+      "source_width": 11600,
+      "source_height": 8800
+    },
+    {
+      "doc_id": "DG074",
+      "width": 4962,
+      "height": 3271,
+      "pixels": 16230702,
+      "source_width": 8800,
+      "source_height": 5800
+    },
+    {
+      "doc_id": "DG075",
+      "width": 5122,
+      "height": 3179,
+      "pixels": 16282838,
+      "source_width": 10200,
+      "source_height": 6330
+    },
+    {
+      "doc_id": "DG076",
+      "width": 4260,
+      "height": 2725,
+      "pixels": 11608500,
+      "source_width": 8600,
+      "source_height": 5500
+    },
+    {
+      "doc_id": "DG077",
+      "width": 4657,
+      "height": 2501,
+      "pixels": 11647157,
+      "source_width": 8900,
+      "source_height": 4780
+    },
+    {
+      "doc_id": "DG078",
+      "width": 5084,
+      "height": 3177,
+      "pixels": 16151868,
+      "source_width": 7680,
+      "source_height": 4800
+    },
+    {
+      "doc_id": "DG079",
+      "width": 4360,
+      "height": 2725,
+      "pixels": 11881000,
+      "source_width": 9600,
+      "source_height": 6000
+    },
+    {
+      "doc_id": "DG080",
+      "width": 4542,
+      "height": 3331,
+      "pixels": 15129402,
+      "source_width": 9000,
+      "source_height": 6600
+    },
+    {
+      "doc_id": "DG081",
+      "width": 5696,
+      "height": 3797,
+      "pixels": 21627712,
+      "source_width": 7200,
+      "source_height": 4800
+    },
+    {
+      "doc_id": "DG082",
+      "width": 3904,
+      "height": 2440,
+      "pixels": 9525760,
+      "source_width": 4800,
+      "source_height": 3000
+    },
+    {
+      "doc_id": "DG083",
+      "width": 4953,
+      "height": 3302,
+      "pixels": 16354806,
+      "source_width": 12000,
+      "source_height": 8000
+    },
+    {
+      "doc_id": "DG084",
+      "width": 5191,
+      "height": 3106,
+      "pixels": 16123246,
+      "source_width": 11200,
+      "source_height": 6700
+    },
+    {
+      "doc_id": "DG085",
+      "width": 2555,
+      "height": 1676,
+      "pixels": 4282180,
+      "source_width": 7410,
+      "source_height": 4860
+    },
+    {
+      "doc_id": "DG086",
+      "width": 3863,
+      "height": 2833,
+      "pixels": 10943879,
+      "source_width": 6000,
+      "source_height": 4400
+    },
+    {
+      "doc_id": "DG087",
+      "width": 3863,
+      "height": 8597,
+      "pixels": 33210211,
+      "source_width": 5868,
+      "source_height": 13060
+    },
+    {
+      "doc_id": "DG088",
+      "width": 2274,
+      "height": 1705,
+      "pixels": 3877170,
+      "source_width": 7680,
+      "source_height": 5760
+    },
+    {
+      "doc_id": "DG089",
+      "width": 4182,
+      "height": 2788,
+      "pixels": 11659416,
+      "source_width": 9600,
+      "source_height": 6400
+    },
+    {
+      "doc_id": "DG090",
+      "width": 3832,
+      "height": 2874,
+      "pixels": 11013168,
+      "source_width": 8000,
+      "source_height": 6000
+    },
+    {
+      "doc_id": "DG091",
+      "width": 1573,
+      "height": 2687,
+      "pixels": 4226651,
+      "source_width": 3600,
+      "source_height": 6150
+    },
+    {
+      "doc_id": "DG092",
+      "width": 1922,
+      "height": 2440,
+      "pixels": 4689680,
+      "source_width": 2600,
+      "source_height": 3300
+    },
+    {
+      "doc_id": "DG093",
+      "width": 4963,
+      "height": 3211,
+      "pixels": 15936193,
+      "source_width": 6800,
+      "source_height": 4400
+    },
+    {
+      "doc_id": "DG094",
+      "width": 10247,
+      "height": 1538,
+      "pixels": 15759886,
+      "source_width": 12000,
+      "source_height": 1800
+    },
+    {
+      "doc_id": "DG095",
+      "width": 4676,
+      "height": 3308,
+      "pixels": 15468208,
+      "source_width": 8000,
+      "source_height": 5660
+    },
+    {
+      "doc_id": "DG096",
+      "width": 4496,
+      "height": 3372,
+      "pixels": 15160512,
+      "source_width": 7200,
+      "source_height": 5400
+    },
+    {
+      "doc_id": "DG097",
+      "width": 5091,
+      "height": 3941,
+      "pixels": 20063631,
+      "source_width": 5400,
+      "source_height": 4180
+    },
+    {
+      "doc_id": "DG098",
+      "width": 5594,
+      "height": 3769,
+      "pixels": 21083786,
+      "source_width": 8580,
+      "source_height": 5780
+    },
+    {
+      "doc_id": "DG099",
+      "width": 4974,
+      "height": 3210,
+      "pixels": 15966540,
+      "source_width": 15000,
+      "source_height": 9680
+    },
+    {
+      "doc_id": "DG100",
+      "width": 3412,
+      "height": 3310,
+      "pixels": 11293720,
+      "source_width": 6408,
+      "source_height": 6216
+    },
+    {
+      "doc_id": "DG101",
+      "width": 4054,
+      "height": 2835,
+      "pixels": 11493090,
+      "source_width": 5320,
+      "source_height": 3720
+    },
+    {
+      "doc_id": "DG102",
+      "width": 2497,
+      "height": 4654,
+      "pixels": 11621038,
+      "source_width": 4800,
+      "source_height": 8948
+    },
+    {
+      "doc_id": "DG103",
+      "width": 3159,
+      "height": 3610,
+      "pixels": 11403990,
+      "source_width": 7200,
+      "source_height": 8226
+    },
+    {
+      "doc_id": "DG104",
+      "width": 10113,
+      "height": 5057,
+      "pixels": 51141441,
+      "source_width": 14000,
+      "source_height": 7000
+    },
+    {
+      "doc_id": "DG105",
+      "width": 2077,
+      "height": 1710,
+      "pixels": 3551670,
+      "source_width": 3400,
+      "source_height": 2800
+    },
+    {
+      "doc_id": "DG106",
+      "width": 4678,
+      "height": 3308,
+      "pixels": 15474824,
+      "source_width": 7016,
+      "source_height": 4961
+    },
+    {
+      "doc_id": "DG107",
+      "width": 3956,
+      "height": 1878,
+      "pixels": 7429368,
+      "source_width": 5372,
+      "source_height": 2550
+    },
+    {
+      "doc_id": "DG108",
+      "width": 3054,
+      "height": 1636,
+      "pixels": 4996344,
+      "source_width": 4480,
+      "source_height": 2400
+    },
+    {
+      "doc_id": "DG109",
+      "width": 3258,
+      "height": 2281,
+      "pixels": 7431498,
+      "source_width": 4000,
+      "source_height": 2800
+    },
+    {
+      "doc_id": "DG110",
+      "width": 2951,
+      "height": 3796,
+      "pixels": 11201996,
+      "source_width": 5872,
+      "source_height": 7552
+    },
+    {
+      "doc_id": "DG111",
+      "width": 3782,
+      "height": 3026,
+      "pixels": 11444332,
+      "source_width": 12000,
+      "source_height": 9600
+    },
+    {
+      "doc_id": "DG112",
+      "width": 2833,
+      "height": 4007,
+      "pixels": 11351831,
+      "source_width": 6352,
+      "source_height": 8984
+    },
+    {
+      "doc_id": "DG113",
+      "width": 4440,
+      "height": 3556,
+      "pixels": 15788640,
+      "source_width": 9888,
+      "source_height": 7920
+    },
+    {
+      "doc_id": "DG114",
+      "width": 4223,
+      "height": 2733,
+      "pixels": 11541459,
+      "source_width": 6800,
+      "source_height": 4400
+    },
+    {
+      "doc_id": "DG115",
+      "width": 3790,
+      "height": 2842,
+      "pixels": 10771180,
+      "source_width": 5600,
+      "source_height": 4200
+    },
+    {
+      "doc_id": "DG116",
+      "width": 4662,
+      "height": 3108,
+      "pixels": 14489496,
+      "source_width": 7200,
+      "source_height": 4800
+    },
+    {
+      "doc_id": "DG117",
+      "width": 4494,
+      "height": 3451,
+      "pixels": 15508794,
+      "source_width": 10232,
+      "source_height": 7856
+    },
+    {
+      "doc_id": "DG118",
+      "width": 6753,
+      "height": 7706,
+      "pixels": 52038618,
+      "source_width": 7508,
+      "source_height": 8568
+    },
+    {
+      "doc_id": "DG119",
+      "width": 4459,
+      "height": 3417,
+      "pixels": 15236403,
+      "source_width": 8900,
+      "source_height": 6820
+    },
+    {
+      "doc_id": "DG120",
+      "width": 4451,
+      "height": 3363,
+      "pixels": 14968713,
+      "source_width": 8380,
+      "source_height": 6330
+    }
+  ]
+}

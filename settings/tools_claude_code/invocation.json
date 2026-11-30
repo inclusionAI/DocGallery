@@ -1,0 +1,33 @@
+{
+  "description": "Command line of one question in the Claude Code runs.",
+  "agent_version": "2.1.292",
+  "arguments": [
+    "-p",
+    "--model",
+    "MODEL_ID",
+    "--effort",
+    "high",
+    "--tools",
+    "Bash,Read",
+    "--strict-mcp-config",
+    "--mcp-config",
+    "/input/empty-mcp.json",
+    "--no-session-persistence",
+    "--append-system-prompt-file",
+    "/input/task_system_prompt.txt"
+  ],
+  "working_directory": "/work",
+  "model_placeholder": "MODEL_ID is replaced by the identifier of Claude Fable 5.2 or Claude Opus 5.5",
+  "input_files": {
+    "/input/task_system_prompt.txt": "../no_tools/system_prompt.zh.txt",
+    "/input/empty-mcp.json": "empty-mcp.json"
+  },
+  "question_input": "the user message rendered from ../no_tools/user_prompt_template.zh.txt, with the prepared page images attached by the harness; the arguments above are those of the command line and do not show how the message and its images are passed",
+  "enforced_by_the_external_harness": [
+    "a new context per question",
+    "the offline tool environment and the isolation of /input and /work",
+    "the limit of 24 successful tool calls",
+    "the cumulative cap of 25,600 output tokens",
+    "storage of the raw responses for scoring"
+  ]
+}

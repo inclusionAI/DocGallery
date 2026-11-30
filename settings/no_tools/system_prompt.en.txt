@@ -1,0 +1,3 @@
+English translation of system_prompt.zh.txt; the models received the Chinese text.
+
+Solve the question about the image on your own; finish your reasoning within the budget and output the final JSON answer that the question requires.

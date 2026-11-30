@@ -1,0 +1,16 @@
+English translation of the Chinese template in the same folder; the models received the Chinese text.
+
+Try to conclude your reasoning within 24,576 reasoning tokens and reserve at least 1,024 tokens for the final answer. When you approach the budget, finish answering at once; do not output only reasoning. If there are several images, the first is a preview of the whole page and the others are overlapping tiles that cover the whole page in row-major order (row by row from top to bottom, each row from left to right).
+
+The tool environment is offline. The page image is in /input and the working directory is /work. The Python 3 standard library and Pillow are available; there is no separate OCR, and no software may be installed or downloaded. Only the images received for this question and files you create may be read. At most 24 successful tool calls are allowed per question; failed calls do not count. When they are used up, the tools are closed and there is a single chance to give the final answer.
+
+{{ANSWER_PROTOCOL}}   (full text of answer_protocol.zh.md; translation in answer_protocol.en.md)
+
+## 本题   (This question)
+{{QUESTION}}   (question text as published, including its answer-format block)
+
+## 本题输出模式   (Output schema of this question)
+{{OUTPUT_SCHEMA}}   (output_schema as compact JSON, keys sorted, non-ASCII characters not escaped)
+
+## 本题字段约定   (Field conventions of this question)
+{{FIELD_SPECS}}   (field_specs as compact JSON, keys sorted, non-ASCII characters not escaped)

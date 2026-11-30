@@ -1,0 +1,13 @@
+Produce a document with a clear subject, strongly related parts and a realistic purpose.
+
+First determine the readers, the purpose, the centre of the content and the parts of the document; then search for reference examples, specialist material and the assets needed. State for each reference whether it serves the content, the rules, the visual organization or as an actual image asset.
+
+Write the entities, values, units, times, rules, states and spatial relations into one fact model. The text, tables, graphics and the later computations use the same set of facts.
+
+Write the complete content in the appropriate genre, and state the purpose of each block and its relation to the other parts. Decide the layout, the roles of the fonts, the order of text and images and the visual expression, and write the corresponding code.
+
+Ensure diversity, a high density of useful information and visual complexity; text and visual content are clearly legible, graphics are plausible, and relations and values within the page are consistent. Repeated content on the page must serve the actual purpose.
+
+After rendering, first look at the whole page, then check text, legends, labels, leader lines and graphic relations region by region; fix the problems and render again. Once the final image is settled, freeze the document and hand it to the question design stage.
+
+(English translation of 01_document_design.zh.txt.)

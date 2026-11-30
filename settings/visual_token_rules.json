@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "description": "Visual-token estimate V(width, height) of a whole canvas for each model (code/input_meter.py, visual_tokens). patch: ceil(w/edge) (+ extra_columns) x ceil(h/edge) x tokens_per_patch, times scale_numerator/scale_denominator rounded down and at most maximum where these are given, + framing; nearest_patch: round(w/edge) x round(h/edge), at least 1 each; area: max(minimum, ceil(w*h/pixels_per_token)) + framing; step_windows: 174, plus 84 per 504-pixel window unless the long side is below 728 and at most 1.5 times the short side. text names the rule for the text tokens B (min_public_count: the smaller of the token counts of the public prompt of the question under the GLM and Qwen tokenizers, native_text_counts in input_thresholds.json; nothing is added for system message, tool instructions or envelope).",
+  "models": {
+    "Gemini 4 Argon": "gemini",
+    "Claude Fable 5.2": "claude",
+    "GPT-6.1 Sol": "gpt61_sol",
+    "Claude Opus 5.5": "claude",
+    "Gemini 3.8 Flash": "gemini",
+    "Kimi K3.1 Pro": "patch28",
+    "Seed-2.1-Pro": "seed",
+    "Qwen3.8-Max": "patch32",
+    "DeepSeek-Flash": "deepseek",
+    "Qwen3.8-27B": "width_patch32",
+    "GLM-5.3-Flash": "patch28",
+    "MiMo-V2.6-Pro": "mimo",
+    "Ling-3.2-Flash": "patch32",
+    "Step 5 Preview": "step",
+    "Seed-2.1-Turbo": "seed",
+    "MiniMax-M3.1-Flash": "patch28",
+    "LongCat-2.5": "patch28",
+    "Tencent Hy4": "width_patch32"
+  },
+  "profiles": {
+    "patch28": {
+      "kind": "patch",
+      "edge": 28,
+      "framing": 16,
+      "text": "min_public_count"
+    },
+    "patch32": {
+      "kind": "patch",
+      "edge": 32,
+      "framing": 16,
+      "text": "min_public_count"
+    },
+    "width_patch32": {
+      "kind": "patch",
+      "edge": 32,
+      "extra_columns": 1,
+      "framing": 2,
+      "text": "min_public_count"
+    },
+    "mimo": {
+      "kind": "nearest_patch",
+      "edge": 32,
+      "text": "min_public_count"
+    },
+    "deepseek": {
+      "kind": "area",
+      "pixels_per_token": 1650,
+      "minimum": 0,
+      "framing": 16,
+      "text": "min_public_count"
+    },
+    "seed": {
+      "kind": "area",
+      "pixels_per_token": 1764,
+      "minimum": 1280,
+      "framing": 16,
+      "text": "min_public_count"
+    },
+    "step": {
+      "kind": "step_windows",
+      "text": "min_public_count"
+    },
+    "gemini": {
+      "kind": "patch",
+      "edge": 768,
+      "tokens_per_patch": 258,
+      "text": "min_public_count",
+      "basis": "planning estimate adopted by this benchmark"
+    },
+    "claude": {
+      "kind": "patch",
+      "edge": 28,
+      "text": "min_public_count",
+      "basis": "reproduction estimate: the 28-pixel patch geometry published by the provider, applied to the whole canvas; the text term is the smaller of the GLM and Qwen token counts of the public prompt"
+    },
+    "gpt61_sol": {
+      "kind": "patch",
+      "edge": 32,
+      "scale_numerator": 3,
+      "scale_denominator": 5,
+      "maximum": 12000,
+      "text": "min_public_count",
+      "basis": "conservative estimate calibrated on the input tokens that the API reported for the runs of this model without tools: 60% of the 32-pixel patches of the whole canvas, rounded down, at most 12,000 visual tokens; the runs with tools use the same estimate"
+    }
+  }
+}

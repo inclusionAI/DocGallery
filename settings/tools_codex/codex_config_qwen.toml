@@ -1,0 +1,7 @@
+# Codex CLI settings merged into the provider configuration of the model (Qwen3.8-Max and Qwen3.8-27B).
+# Unlike the runs without tools, this configuration sets a reasoning effort; the budgets of ../qwen_budget.json apply as well.
+model_reasoning_effort = "xhigh"
+model_context_window = 131072
+model_auto_compact_token_limit = 120000
+project_doc_max_bytes = 0
+model_instructions_file = "/input/model_instructions.txt"

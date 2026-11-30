@@ -1,0 +1,67 @@
+{
+  "description": "Tool runs of the 16 models other than Claude Fable 5.2 and Claude Opus 5.5: the 93-question subset (Table 2) and, for GPT-6.1 Sol, all 932 questions (Table 11).",
+  "agent": {
+    "name": "Codex CLI",
+    "version": "0.148.0",
+    "session": "one ephemeral session per question",
+    "system_instructions": "model_instructions.txt replaces the built-in instructions of Codex (configured as model_instructions_file); the Chinese system message of the runs without tools is not sent. The file is the instruction text of Codex and mentions further Codex tools; only the three tools below were enabled",
+    "model_context_window": 131072,
+    "model_auto_compact_token_limit": 120000
+  },
+  "cli_config_files": {
+    "default": "codex_config.toml",
+    "Qwen3.8-Max, Qwen3.8-27B": "codex_config_qwen.toml",
+    "MiMo-V2.6-Pro, Ling-3.2-Flash": "codex_config_no_effort.toml"
+  },
+  "model_parameters": [
+    "../common_parameters.json",
+    "../models.json"
+  ],
+  "user_prompt_template": "user_prompt_template.zh.txt",
+  "question_list": "../question_lists/tool_subset_93.json",
+  "environment": {
+    "network": "none inside the tool environment; the model API is called from the host, and credentials are not exposed to the tools",
+    "input_directory": "/input (read-only; the images sent with the question, and the instruction file)",
+    "working_directory": "/work (writable; files of this question only)",
+    "software": "Python 3.12 with its standard library, Pillow 12.1.1; no separate OCR; nothing may be installed or downloaded",
+    "readable_files": "the images sent with the question and the files created while answering it",
+    "isolation": "a fresh session per question; processes, working files and temporary files are cleared before the environment is reused"
+  },
+  "tools": {
+    "exec_command": "run commands, e.g. Python to compute or to crop, rescale or convert the page image",
+    "write_stdin": "interact with a running process",
+    "view_image": "view an image, for example a crop of the page"
+  },
+  "tool_call_limit": {
+    "successful_calls": 24,
+    "failed_calls_counted": false,
+    "deduplicated_by": "call_id",
+    "after_the_limit": "tools are disabled; one request for the final answer within the remaining output budget",
+    "parallel_calls": "admitted in the order in which the model issued them"
+  },
+  "output_accounting": {
+    "cap": 25600,
+    "cumulative_over_rounds": true,
+    "counted": [
+      "reasoning",
+      "tool calls and their arguments",
+      "final answer"
+    ],
+    "tool_results": "input of the next round, not output"
+  },
+  "disabled": [
+    "web search",
+    "apps",
+    "memories",
+    "multiple agents",
+    "MCP servers",
+    "project instruction files (project_doc_max_bytes = 0)"
+  ],
+  "image_input": "../image_input.md; the image readable in /input is byte-identical (same SHA-256) to the image sent through the API",
+  "scoring": {
+    "scorer": "dg-scorer-1.0",
+    "answer_scored": "the final answer only; a separate reasoning channel is never appended to it",
+    "strict_pass": "the content equals the reference answer and the answer is written in the canonical JSON serialization of the protocol",
+    "score": "1 for a strict pass, otherwise 0"
+  }
+}

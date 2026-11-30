@@ -1,0 +1,13 @@
+Check the document first, then the questions.
+
+Look at the whole document: its purpose, the relations between its contents, the layout, reading order, density of useful information and visual expression. Then go region by region through text, numbers, units, legends, symbols, labels, leader lines, boundaries and graphics.
+
+Check that the text, tables, graphics and rules on the page express consistent facts, and that scenes, times, states, entities and spatial relations are plausible. Check for occlusion, overlap, cropping, low contrast and the legibility of key content.
+
+For each question, locate the evidence on the final image and check the necessary conditions, the scope of the rules, times and editions, corrections, computations and the final answer. Look for a second reasonable reading and for alternative solutions.
+
+Review the evidence, inputs, upstream dependencies and intermediate results node by node along the hops. The reference solution must explain the key choices and computations and agree with the page, the program results and the final answer.
+
+Problems on the page are fixed in the corresponding drawing or layout code and the page is rendered again; problems in a question are fixed in its text, answer, reference solution and hop chain together; problems with evidence are fixed by locating the regions again on the final image. After a change, review the affected questions again.
+
+(English translation of 03_page_review.zh.txt.)

@@ -1,0 +1,34 @@
+{
+  "description": "Correspondence between the Codex tools and the tools enabled in Claude Code.",
+  "enabled_tools": [
+    "Bash",
+    "Read"
+  ],
+  "mappings": [
+    {
+      "codex_tool": "exec_command",
+      "claude_code_tools": [
+        "Bash"
+      ],
+      "use": "run Python to compute, crop, rescale and convert images of the question"
+    },
+    {
+      "codex_tool": "view_image",
+      "claude_code_tools": [
+        "Read"
+      ],
+      "use": "read an image of the question or a derived image, returned to the model as visual content"
+    },
+    {
+      "codex_tool": "write_stdin",
+      "claude_code_tools": [
+        "Bash",
+        "Read"
+      ],
+      "use": "start a process with Bash and read its output file with Read; input needed by a program is given when it is started",
+      "note": "no Claude Code tool appends input to a running process"
+    }
+  ],
+  "counting": "Bash and Read share the limit of 24 successful calls; failed calls do not count",
+  "image_note": "Read may downscale or re-encode a very large image; the prepared images follow ../image_input.md"
+}

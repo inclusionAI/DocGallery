@@ -1,0 +1,6 @@
+# Codex CLI settings merged into the provider configuration of the model (models with reasoning effort high).
+model_reasoning_effort = "high"
+model_context_window = 131072
+model_auto_compact_token_limit = 120000
+project_doc_max_bytes = 0
+model_instructions_file = "/input/model_instructions.txt"

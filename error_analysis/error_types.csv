@@ -1,0 +1,4983 @@
+model,question_id,error_type
+Kimi K3.1 Pro,DG001_Q4,hallucination
+Kimi K3.1 Pro,DG002_Q3,logical
+Kimi K3.1 Pro,DG002_Q6,logical
+Kimi K3.1 Pro,DG003_Q6,perceptual
+Kimi K3.1 Pro,DG005_Q2,logical
+Kimi K3.1 Pro,DG005_Q3,logical
+Kimi K3.1 Pro,DG005_Q5,logical
+Kimi K3.1 Pro,DG005_Q7,logical
+Kimi K3.1 Pro,DG006_Q2,logical
+Kimi K3.1 Pro,DG006_Q3,logical
+Kimi K3.1 Pro,DG007_Q2,logical
+Kimi K3.1 Pro,DG007_Q4,logical
+Kimi K3.1 Pro,DG008_Q2,logical
+Kimi K3.1 Pro,DG008_Q4,logical
+Kimi K3.1 Pro,DG008_Q6,perceptual
+Kimi K3.1 Pro,DG008_Q8,logical
+Kimi K3.1 Pro,DG009_Q1,logical
+Kimi K3.1 Pro,DG009_Q11,logical
+Kimi K3.1 Pro,DG010_Q2,perceptual
+Kimi K3.1 Pro,DG010_Q5,logical
+Kimi K3.1 Pro,DG010_Q10,logical
+Kimi K3.1 Pro,DG010_Q11,logical
+Kimi K3.1 Pro,DG010_Q12,logical
+Kimi K3.1 Pro,DG011_Q1,hallucination
+Kimi K3.1 Pro,DG011_Q2,hallucination
+Kimi K3.1 Pro,DG011_Q3,hallucination
+Kimi K3.1 Pro,DG011_Q4,hallucination
+Kimi K3.1 Pro,DG011_Q5,perceptual
+Kimi K3.1 Pro,DG011_Q6,perceptual
+Kimi K3.1 Pro,DG011_Q7,perceptual
+Kimi K3.1 Pro,DG011_Q8,perceptual
+Kimi K3.1 Pro,DG012_Q1,other
+Kimi K3.1 Pro,DG012_Q8,logical
+Kimi K3.1 Pro,DG013_Q6,logical
+Kimi K3.1 Pro,DG013_Q7,logical
+Kimi K3.1 Pro,DG015_Q1,logical
+Kimi K3.1 Pro,DG015_Q2,logical
+Kimi K3.1 Pro,DG015_Q4,logical
+Kimi K3.1 Pro,DG015_Q5,logical
+Kimi K3.1 Pro,DG015_Q6,logical
+Kimi K3.1 Pro,DG017_Q5,logical
+Kimi K3.1 Pro,DG019_Q4,logical
+Kimi K3.1 Pro,DG020_Q6,hallucination
+Kimi K3.1 Pro,DG021_Q1,perceptual
+Kimi K3.1 Pro,DG021_Q2,perceptual
+Kimi K3.1 Pro,DG022_Q1,logical
+Kimi K3.1 Pro,DG022_Q3,logical
+Kimi K3.1 Pro,DG022_Q7,perceptual
+Kimi K3.1 Pro,DG023_Q1,logical
+Kimi K3.1 Pro,DG023_Q2,logical
+Kimi K3.1 Pro,DG023_Q3,logical
+Kimi K3.1 Pro,DG023_Q4,logical
+Kimi K3.1 Pro,DG023_Q5,logical
+Kimi K3.1 Pro,DG023_Q6,hallucination
+Kimi K3.1 Pro,DG023_Q7,logical
+Kimi K3.1 Pro,DG023_Q8,logical
+Kimi K3.1 Pro,DG023_Q9,logical
+Kimi K3.1 Pro,DG023_Q10,logical
+Kimi K3.1 Pro,DG023_Q11,logical
+Kimi K3.1 Pro,DG023_Q14,logical
+Kimi K3.1 Pro,DG023_Q15,hallucination
+Kimi K3.1 Pro,DG024_Q7,logical
+Kimi K3.1 Pro,DG025_Q3,perceptual
+Kimi K3.1 Pro,DG025_Q5,logical
+Kimi K3.1 Pro,DG026_Q4,perceptual
+Kimi K3.1 Pro,DG026_Q7,perceptual
+Kimi K3.1 Pro,DG026_Q8,perceptual
+Kimi K3.1 Pro,DG027_Q1,logical
+Kimi K3.1 Pro,DG027_Q3,perceptual
+Kimi K3.1 Pro,DG027_Q4,logical
+Kimi K3.1 Pro,DG027_Q7,logical
+Kimi K3.1 Pro,DG027_Q8,logical
+Kimi K3.1 Pro,DG028_Q3,other
+Kimi K3.1 Pro,DG029_Q1,logical
+Kimi K3.1 Pro,DG029_Q2,logical
+Kimi K3.1 Pro,DG029_Q3,logical
+Kimi K3.1 Pro,DG029_Q4,logical
+Kimi K3.1 Pro,DG029_Q5,logical
+Kimi K3.1 Pro,DG029_Q7,logical
+Kimi K3.1 Pro,DG029_Q8,perceptual
+Kimi K3.1 Pro,DG030_Q1,logical
+Kimi K3.1 Pro,DG032_Q5,perceptual
+Kimi K3.1 Pro,DG032_Q7,logical
+Kimi K3.1 Pro,DG032_Q9,logical
+Kimi K3.1 Pro,DG032_Q10,logical
+Kimi K3.1 Pro,DG033_Q3,perceptual
+Kimi K3.1 Pro,DG034_Q1,logical
+Kimi K3.1 Pro,DG035_Q3,logical
+Kimi K3.1 Pro,DG035_Q7,logical
+Kimi K3.1 Pro,DG035_Q8,logical
+Kimi K3.1 Pro,DG036_Q2,logical
+Kimi K3.1 Pro,DG036_Q6,logical
+Kimi K3.1 Pro,DG037_Q1,logical
+Kimi K3.1 Pro,DG037_Q4,perceptual
+Kimi K3.1 Pro,DG038_Q3,logical
+Kimi K3.1 Pro,DG039_Q1,logical
+Kimi K3.1 Pro,DG039_Q2,logical
+Kimi K3.1 Pro,DG039_Q3,logical
+Kimi K3.1 Pro,DG039_Q5,logical
+Kimi K3.1 Pro,DG039_Q6,perceptual
+Kimi K3.1 Pro,DG040_Q5,logical
+Kimi K3.1 Pro,DG041_Q1,logical
+Kimi K3.1 Pro,DG041_Q5,logical
+Kimi K3.1 Pro,DG042_Q1,hallucination
+Kimi K3.1 Pro,DG042_Q2,hallucination
+Kimi K3.1 Pro,DG042_Q3,hallucination
+Kimi K3.1 Pro,DG042_Q4,perceptual
+Kimi K3.1 Pro,DG042_Q5,perceptual
+Kimi K3.1 Pro,DG042_Q6,hallucination
+Kimi K3.1 Pro,DG042_Q7,hallucination
+Kimi K3.1 Pro,DG042_Q8,logical
+Kimi K3.1 Pro,DG042_Q9,logical
+Kimi K3.1 Pro,DG043_Q1,logical
+Kimi K3.1 Pro,DG044_Q5,logical
+Kimi K3.1 Pro,DG045_Q1,logical
+Kimi K3.1 Pro,DG046_Q1,perceptual
+Kimi K3.1 Pro,DG046_Q4,perceptual
+Kimi K3.1 Pro,DG046_Q5,perceptual
+Kimi K3.1 Pro,DG047_Q1,perceptual
+Kimi K3.1 Pro,DG047_Q5,perceptual
+Kimi K3.1 Pro,DG047_Q7,logical
+Kimi K3.1 Pro,DG047_Q9,other
+Kimi K3.1 Pro,DG050_Q5,logical
+Kimi K3.1 Pro,DG052_Q5,other
+Kimi K3.1 Pro,DG052_Q6,perceptual
+Kimi K3.1 Pro,DG052_Q7,perceptual
+Kimi K3.1 Pro,DG053_Q2,logical
+Kimi K3.1 Pro,DG053_Q4,logical
+Kimi K3.1 Pro,DG054_Q6,logical
+Kimi K3.1 Pro,DG056_Q5,logical
+Kimi K3.1 Pro,DG057_Q2,logical
+Kimi K3.1 Pro,DG057_Q7,perceptual
+Kimi K3.1 Pro,DG058_Q1,logical
+Kimi K3.1 Pro,DG058_Q5,perceptual
+Kimi K3.1 Pro,DG058_Q6,logical
+Kimi K3.1 Pro,DG058_Q7,perceptual
+Kimi K3.1 Pro,DG060_Q2,perceptual
+Kimi K3.1 Pro,DG060_Q4,logical
+Kimi K3.1 Pro,DG061_Q2,logical
+Kimi K3.1 Pro,DG061_Q6,logical
+Kimi K3.1 Pro,DG061_Q9,logical
+Kimi K3.1 Pro,DG062_Q5,logical
+Kimi K3.1 Pro,DG063_Q3,perceptual
+Kimi K3.1 Pro,DG063_Q4,perceptual
+Kimi K3.1 Pro,DG063_Q7,logical
+Kimi K3.1 Pro,DG064_Q1,logical
+Kimi K3.1 Pro,DG064_Q3,logical
+Kimi K3.1 Pro,DG064_Q4,logical
+Kimi K3.1 Pro,DG064_Q5,logical
+Kimi K3.1 Pro,DG065_Q3,logical
+Kimi K3.1 Pro,DG065_Q4,perceptual
+Kimi K3.1 Pro,DG065_Q6,logical
+Kimi K3.1 Pro,DG067_Q2,hallucination
+Kimi K3.1 Pro,DG067_Q3,logical
+Kimi K3.1 Pro,DG067_Q5,hallucination
+Kimi K3.1 Pro,DG067_Q6,hallucination
+Kimi K3.1 Pro,DG067_Q8,logical
+Kimi K3.1 Pro,DG068_Q1,perceptual
+Kimi K3.1 Pro,DG068_Q4,logical
+Kimi K3.1 Pro,DG068_Q5,perceptual
+Kimi K3.1 Pro,DG069_Q2,perceptual
+Kimi K3.1 Pro,DG069_Q4,perceptual
+Kimi K3.1 Pro,DG069_Q5,logical
+Kimi K3.1 Pro,DG070_Q6,logical
+Kimi K3.1 Pro,DG071_Q2,logical
+Kimi K3.1 Pro,DG072_Q1,perceptual
+Kimi K3.1 Pro,DG072_Q3,perceptual
+Kimi K3.1 Pro,DG072_Q4,logical
+Kimi K3.1 Pro,DG072_Q6,perceptual
+Kimi K3.1 Pro,DG073_Q1,logical
+Kimi K3.1 Pro,DG073_Q2,logical
+Kimi K3.1 Pro,DG073_Q4,logical
+Kimi K3.1 Pro,DG073_Q5,logical
+Kimi K3.1 Pro,DG073_Q6,logical
+Kimi K3.1 Pro,DG074_Q1,hallucination
+Kimi K3.1 Pro,DG074_Q2,perceptual
+Kimi K3.1 Pro,DG074_Q4,hallucination
+Kimi K3.1 Pro,DG074_Q6,perceptual
+Kimi K3.1 Pro,DG075_Q1,logical
+Kimi K3.1 Pro,DG075_Q4,perceptual
+Kimi K3.1 Pro,DG076_Q1,logical
+Kimi K3.1 Pro,DG076_Q2,logical
+Kimi K3.1 Pro,DG076_Q3,logical
+Kimi K3.1 Pro,DG076_Q4,logical
+Kimi K3.1 Pro,DG076_Q5,perceptual
+Kimi K3.1 Pro,DG076_Q6,perceptual
+Kimi K3.1 Pro,DG077_Q2,perceptual
+Kimi K3.1 Pro,DG077_Q4,hallucination
+Kimi K3.1 Pro,DG077_Q6,logical
+Kimi K3.1 Pro,DG077_Q8,logical
+Kimi K3.1 Pro,DG078_Q1,perceptual
+Kimi K3.1 Pro,DG079_Q2,logical
+Kimi K3.1 Pro,DG080_Q1,perceptual
+Kimi K3.1 Pro,DG080_Q4,logical
+Kimi K3.1 Pro,DG081_Q4,logical
+Kimi K3.1 Pro,DG082_Q2,logical
+Kimi K3.1 Pro,DG083_Q1,logical
+Kimi K3.1 Pro,DG083_Q2,logical
+Kimi K3.1 Pro,DG083_Q4,perceptual
+Kimi K3.1 Pro,DG083_Q5,logical
+Kimi K3.1 Pro,DG083_Q6,hallucination
+Kimi K3.1 Pro,DG083_Q7,logical
+Kimi K3.1 Pro,DG084_Q1,logical
+Kimi K3.1 Pro,DG084_Q2,perceptual
+Kimi K3.1 Pro,DG085_Q2,perceptual
+Kimi K3.1 Pro,DG085_Q3,perceptual
+Kimi K3.1 Pro,DG085_Q4,logical
+Kimi K3.1 Pro,DG085_Q6,perceptual
+Kimi K3.1 Pro,DG086_Q2,perceptual
+Kimi K3.1 Pro,DG086_Q4,perceptual
+Kimi K3.1 Pro,DG086_Q5,perceptual
+Kimi K3.1 Pro,DG086_Q7,perceptual
+Kimi K3.1 Pro,DG088_Q1,perceptual
+Kimi K3.1 Pro,DG089_Q4,logical
+Kimi K3.1 Pro,DG090_Q1,perceptual
+Kimi K3.1 Pro,DG090_Q2,perceptual
+Kimi K3.1 Pro,DG090_Q5,logical
+Kimi K3.1 Pro,DG090_Q6,logical
+Kimi K3.1 Pro,DG092_Q5,logical
+Kimi K3.1 Pro,DG096_Q3,perceptual
+Kimi K3.1 Pro,DG096_Q5,logical
+Kimi K3.1 Pro,DG097_Q1,logical
+Kimi K3.1 Pro,DG097_Q6,logical
+Kimi K3.1 Pro,DG098_Q4,logical
+Kimi K3.1 Pro,DG098_Q6,perceptual
+Kimi K3.1 Pro,DG100_Q4,logical
+Kimi K3.1 Pro,DG100_Q5,perceptual
+Kimi K3.1 Pro,DG102_Q1,logical
+Kimi K3.1 Pro,DG102_Q8,logical
+Kimi K3.1 Pro,DG103_Q7,logical
+Kimi K3.1 Pro,DG108_Q6,logical
+Kimi K3.1 Pro,DG112_Q2,logical
+Kimi K3.1 Pro,DG112_Q4,logical
+Kimi K3.1 Pro,DG112_Q7,logical
+Kimi K3.1 Pro,DG113_Q1,perceptual
+Kimi K3.1 Pro,DG114_Q8,logical
+Kimi K3.1 Pro,DG115_Q1,logical
+Kimi K3.1 Pro,DG115_Q2,logical
+Kimi K3.1 Pro,DG115_Q4,logical
+Kimi K3.1 Pro,DG115_Q5,logical
+Kimi K3.1 Pro,DG115_Q7,logical
+Kimi K3.1 Pro,DG115_Q8,logical
+Kimi K3.1 Pro,DG116_Q3,logical
+Kimi K3.1 Pro,DG116_Q5,hallucination
+Kimi K3.1 Pro,DG116_Q8,logical
+Kimi K3.1 Pro,DG117_Q6,perceptual
+Kimi K3.1 Pro,DG118_Q1,logical
+Kimi K3.1 Pro,DG118_Q6,other
+Kimi K3.1 Pro,DG119_Q1,logical
+Kimi K3.1 Pro,DG119_Q4,logical
+Kimi K3.1 Pro,DG119_Q6,perceptual
+Kimi K3.1 Pro,DG119_Q7,logical
+Kimi K3.1 Pro,DG119_Q8,logical
+Kimi K3.1 Pro,DG120_Q7,perceptual
+Qwen3.8-Max,DG001_Q2,logical
+Qwen3.8-Max,DG001_Q3,perceptual
+Qwen3.8-Max,DG001_Q4,hallucination
+Qwen3.8-Max,DG001_Q6,perceptual
+Qwen3.8-Max,DG002_Q4,other
+Qwen3.8-Max,DG002_Q6,logical
+Qwen3.8-Max,DG005_Q2,logical
+Qwen3.8-Max,DG005_Q5,perceptual
+Qwen3.8-Max,DG005_Q7,logical
+Qwen3.8-Max,DG005_Q9,logical
+Qwen3.8-Max,DG005_Q10,logical
+Qwen3.8-Max,DG006_Q1,logical
+Qwen3.8-Max,DG007_Q2,logical
+Qwen3.8-Max,DG007_Q4,hallucination
+Qwen3.8-Max,DG007_Q5,logical
+Qwen3.8-Max,DG008_Q1,perceptual
+Qwen3.8-Max,DG008_Q2,logical
+Qwen3.8-Max,DG008_Q3,logical
+Qwen3.8-Max,DG008_Q4,logical
+Qwen3.8-Max,DG008_Q6,perceptual
+Qwen3.8-Max,DG008_Q8,hallucination
+Qwen3.8-Max,DG009_Q8,other
+Qwen3.8-Max,DG010_Q7,logical
+Qwen3.8-Max,DG010_Q10,logical
+Qwen3.8-Max,DG010_Q11,logical
+Qwen3.8-Max,DG010_Q12,logical
+Qwen3.8-Max,DG011_Q1,perceptual
+Qwen3.8-Max,DG011_Q2,perceptual
+Qwen3.8-Max,DG011_Q3,logical
+Qwen3.8-Max,DG011_Q4,logical
+Qwen3.8-Max,DG011_Q5,perceptual
+Qwen3.8-Max,DG012_Q1,other
+Qwen3.8-Max,DG014_Q1,logical
+Qwen3.8-Max,DG014_Q3,logical
+Qwen3.8-Max,DG015_Q1,hallucination
+Qwen3.8-Max,DG015_Q2,logical
+Qwen3.8-Max,DG015_Q3,hallucination
+Qwen3.8-Max,DG015_Q4,hallucination
+Qwen3.8-Max,DG015_Q5,logical
+Qwen3.8-Max,DG015_Q6,logical
+Qwen3.8-Max,DG015_Q7,logical
+Qwen3.8-Max,DG017_Q3,logical
+Qwen3.8-Max,DG017_Q4,hallucination
+Qwen3.8-Max,DG017_Q5,logical
+Qwen3.8-Max,DG017_Q6,logical
+Qwen3.8-Max,DG017_Q8,other
+Qwen3.8-Max,DG018_Q3,other
+Qwen3.8-Max,DG019_Q4,logical
+Qwen3.8-Max,DG020_Q1,logical
+Qwen3.8-Max,DG020_Q4,other
+Qwen3.8-Max,DG020_Q5,hallucination
+Qwen3.8-Max,DG020_Q6,logical
+Qwen3.8-Max,DG021_Q2,perceptual
+Qwen3.8-Max,DG022_Q3,logical
+Qwen3.8-Max,DG023_Q1,hallucination
+Qwen3.8-Max,DG023_Q2,hallucination
+Qwen3.8-Max,DG023_Q3,hallucination
+Qwen3.8-Max,DG023_Q4,hallucination
+Qwen3.8-Max,DG023_Q5,hallucination
+Qwen3.8-Max,DG023_Q6,logical
+Qwen3.8-Max,DG023_Q7,logical
+Qwen3.8-Max,DG023_Q8,hallucination
+Qwen3.8-Max,DG023_Q9,hallucination
+Qwen3.8-Max,DG023_Q10,logical
+Qwen3.8-Max,DG023_Q11,hallucination
+Qwen3.8-Max,DG023_Q14,logical
+Qwen3.8-Max,DG023_Q15,hallucination
+Qwen3.8-Max,DG024_Q5,hallucination
+Qwen3.8-Max,DG024_Q7,logical
+Qwen3.8-Max,DG025_Q2,logical
+Qwen3.8-Max,DG025_Q4,hallucination
+Qwen3.8-Max,DG025_Q6,logical
+Qwen3.8-Max,DG025_Q8,other
+Qwen3.8-Max,DG026_Q3,logical
+Qwen3.8-Max,DG026_Q4,logical
+Qwen3.8-Max,DG026_Q5,logical
+Qwen3.8-Max,DG026_Q7,hallucination
+Qwen3.8-Max,DG026_Q8,logical
+Qwen3.8-Max,DG027_Q1,hallucination
+Qwen3.8-Max,DG027_Q2,logical
+Qwen3.8-Max,DG027_Q3,hallucination
+Qwen3.8-Max,DG027_Q4,perceptual
+Qwen3.8-Max,DG027_Q6,hallucination
+Qwen3.8-Max,DG027_Q8,logical
+Qwen3.8-Max,DG028_Q3,other
+Qwen3.8-Max,DG028_Q9,logical
+Qwen3.8-Max,DG029_Q1,logical
+Qwen3.8-Max,DG029_Q2,logical
+Qwen3.8-Max,DG029_Q3,hallucination
+Qwen3.8-Max,DG029_Q4,logical
+Qwen3.8-Max,DG029_Q5,logical
+Qwen3.8-Max,DG029_Q6,logical
+Qwen3.8-Max,DG029_Q7,logical
+Qwen3.8-Max,DG029_Q8,hallucination
+Qwen3.8-Max,DG030_Q1,other
+Qwen3.8-Max,DG030_Q2,logical
+Qwen3.8-Max,DG030_Q6,logical
+Qwen3.8-Max,DG032_Q2,logical
+Qwen3.8-Max,DG032_Q3,hallucination
+Qwen3.8-Max,DG032_Q5,logical
+Qwen3.8-Max,DG032_Q7,other
+Qwen3.8-Max,DG032_Q8,logical
+Qwen3.8-Max,DG032_Q10,logical
+Qwen3.8-Max,DG033_Q1,logical
+Qwen3.8-Max,DG033_Q3,logical
+Qwen3.8-Max,DG033_Q4,logical
+Qwen3.8-Max,DG034_Q1,other
+Qwen3.8-Max,DG034_Q5,hallucination
+Qwen3.8-Max,DG035_Q7,logical
+Qwen3.8-Max,DG036_Q2,logical
+Qwen3.8-Max,DG037_Q1,perceptual
+Qwen3.8-Max,DG037_Q2,logical
+Qwen3.8-Max,DG037_Q3,logical
+Qwen3.8-Max,DG037_Q6,logical
+Qwen3.8-Max,DG037_Q7,hallucination
+Qwen3.8-Max,DG037_Q8,logical
+Qwen3.8-Max,DG038_Q2,logical
+Qwen3.8-Max,DG038_Q5,other
+Qwen3.8-Max,DG039_Q2,logical
+Qwen3.8-Max,DG039_Q3,logical
+Qwen3.8-Max,DG039_Q4,logical
+Qwen3.8-Max,DG039_Q5,logical
+Qwen3.8-Max,DG039_Q8,logical
+Qwen3.8-Max,DG040_Q8,logical
+Qwen3.8-Max,DG041_Q1,logical
+Qwen3.8-Max,DG041_Q5,hallucination
+Qwen3.8-Max,DG041_Q6,logical
+Qwen3.8-Max,DG042_Q1,logical
+Qwen3.8-Max,DG042_Q2,hallucination
+Qwen3.8-Max,DG042_Q3,logical
+Qwen3.8-Max,DG042_Q4,hallucination
+Qwen3.8-Max,DG042_Q5,hallucination
+Qwen3.8-Max,DG042_Q6,hallucination
+Qwen3.8-Max,DG042_Q7,hallucination
+Qwen3.8-Max,DG042_Q8,hallucination
+Qwen3.8-Max,DG043_Q1,logical
+Qwen3.8-Max,DG043_Q4,logical
+Qwen3.8-Max,DG044_Q4,other
+Qwen3.8-Max,DG045_Q1,other
+Qwen3.8-Max,DG045_Q2,logical
+Qwen3.8-Max,DG045_Q7,other
+Qwen3.8-Max,DG046_Q1,perceptual
+Qwen3.8-Max,DG046_Q2,hallucination
+Qwen3.8-Max,DG046_Q4,perceptual
+Qwen3.8-Max,DG046_Q5,perceptual
+Qwen3.8-Max,DG046_Q6,logical
+Qwen3.8-Max,DG046_Q8,perceptual
+Qwen3.8-Max,DG047_Q1,logical
+Qwen3.8-Max,DG047_Q9,logical
+Qwen3.8-Max,DG048_Q1,perceptual
+Qwen3.8-Max,DG048_Q2,other
+Qwen3.8-Max,DG048_Q4,perceptual
+Qwen3.8-Max,DG048_Q5,perceptual
+Qwen3.8-Max,DG048_Q8,logical
+Qwen3.8-Max,DG049_Q9,logical
+Qwen3.8-Max,DG051_Q3,logical
+Qwen3.8-Max,DG051_Q5,logical
+Qwen3.8-Max,DG051_Q8,logical
+Qwen3.8-Max,DG052_Q1,logical
+Qwen3.8-Max,DG052_Q3,perceptual
+Qwen3.8-Max,DG052_Q5,other
+Qwen3.8-Max,DG052_Q6,hallucination
+Qwen3.8-Max,DG053_Q1,hallucination
+Qwen3.8-Max,DG053_Q5,hallucination
+Qwen3.8-Max,DG053_Q6,logical
+Qwen3.8-Max,DG053_Q8,logical
+Qwen3.8-Max,DG054_Q2,hallucination
+Qwen3.8-Max,DG054_Q6,hallucination
+Qwen3.8-Max,DG054_Q8,logical
+Qwen3.8-Max,DG054_Q9,logical
+Qwen3.8-Max,DG055_Q1,logical
+Qwen3.8-Max,DG055_Q2,logical
+Qwen3.8-Max,DG055_Q3,logical
+Qwen3.8-Max,DG055_Q6,logical
+Qwen3.8-Max,DG055_Q7,logical
+Qwen3.8-Max,DG056_Q3,logical
+Qwen3.8-Max,DG057_Q2,logical
+Qwen3.8-Max,DG057_Q5,other
+Qwen3.8-Max,DG057_Q7,hallucination
+Qwen3.8-Max,DG058_Q1,logical
+Qwen3.8-Max,DG058_Q5,other
+Qwen3.8-Max,DG058_Q6,logical
+Qwen3.8-Max,DG059_Q4,logical
+Qwen3.8-Max,DG060_Q2,perceptual
+Qwen3.8-Max,DG060_Q5,logical
+Qwen3.8-Max,DG061_Q2,logical
+Qwen3.8-Max,DG061_Q6,logical
+Qwen3.8-Max,DG061_Q9,logical
+Qwen3.8-Max,DG062_Q5,logical
+Qwen3.8-Max,DG063_Q3,logical
+Qwen3.8-Max,DG063_Q4,hallucination
+Qwen3.8-Max,DG063_Q5,logical
+Qwen3.8-Max,DG063_Q7,logical
+Qwen3.8-Max,DG064_Q1,other
+Qwen3.8-Max,DG064_Q2,logical
+Qwen3.8-Max,DG064_Q3,logical
+Qwen3.8-Max,DG064_Q4,logical
+Qwen3.8-Max,DG064_Q5,logical
+Qwen3.8-Max,DG065_Q3,logical
+Qwen3.8-Max,DG065_Q4,logical
+Qwen3.8-Max,DG066_Q2,logical
+Qwen3.8-Max,DG066_Q6,logical
+Qwen3.8-Max,DG067_Q2,hallucination
+Qwen3.8-Max,DG067_Q3,hallucination
+Qwen3.8-Max,DG067_Q5,hallucination
+Qwen3.8-Max,DG067_Q6,hallucination
+Qwen3.8-Max,DG067_Q8,logical
+Qwen3.8-Max,DG068_Q1,logical
+Qwen3.8-Max,DG068_Q3,perceptual
+Qwen3.8-Max,DG068_Q4,logical
+Qwen3.8-Max,DG068_Q5,logical
+Qwen3.8-Max,DG069_Q2,logical
+Qwen3.8-Max,DG070_Q3,logical
+Qwen3.8-Max,DG070_Q6,logical
+Qwen3.8-Max,DG071_Q2,logical
+Qwen3.8-Max,DG071_Q4,logical
+Qwen3.8-Max,DG071_Q5,logical
+Qwen3.8-Max,DG072_Q1,logical
+Qwen3.8-Max,DG072_Q3,logical
+Qwen3.8-Max,DG072_Q4,hallucination
+Qwen3.8-Max,DG072_Q6,logical
+Qwen3.8-Max,DG073_Q1,logical
+Qwen3.8-Max,DG073_Q2,logical
+Qwen3.8-Max,DG073_Q3,logical
+Qwen3.8-Max,DG073_Q4,other
+Qwen3.8-Max,DG073_Q5,hallucination
+Qwen3.8-Max,DG073_Q7,logical
+Qwen3.8-Max,DG074_Q1,perceptual
+Qwen3.8-Max,DG074_Q2,perceptual
+Qwen3.8-Max,DG074_Q4,hallucination
+Qwen3.8-Max,DG075_Q1,hallucination
+Qwen3.8-Max,DG075_Q5,logical
+Qwen3.8-Max,DG076_Q1,logical
+Qwen3.8-Max,DG076_Q2,hallucination
+Qwen3.8-Max,DG076_Q3,other
+Qwen3.8-Max,DG076_Q4,hallucination
+Qwen3.8-Max,DG076_Q6,logical
+Qwen3.8-Max,DG077_Q2,logical
+Qwen3.8-Max,DG077_Q3,logical
+Qwen3.8-Max,DG077_Q4,logical
+Qwen3.8-Max,DG077_Q7,logical
+Qwen3.8-Max,DG078_Q1,logical
+Qwen3.8-Max,DG078_Q4,other
+Qwen3.8-Max,DG079_Q2,logical
+Qwen3.8-Max,DG079_Q5,hallucination
+Qwen3.8-Max,DG081_Q2,other
+Qwen3.8-Max,DG081_Q4,logical
+Qwen3.8-Max,DG082_Q1,other
+Qwen3.8-Max,DG082_Q2,other
+Qwen3.8-Max,DG082_Q3,other
+Qwen3.8-Max,DG083_Q1,logical
+Qwen3.8-Max,DG083_Q2,logical
+Qwen3.8-Max,DG083_Q3,logical
+Qwen3.8-Max,DG083_Q4,hallucination
+Qwen3.8-Max,DG083_Q5,logical
+Qwen3.8-Max,DG083_Q6,hallucination
+Qwen3.8-Max,DG083_Q7,logical
+Qwen3.8-Max,DG084_Q1,logical
+Qwen3.8-Max,DG084_Q2,perceptual
+Qwen3.8-Max,DG085_Q1,logical
+Qwen3.8-Max,DG085_Q2,logical
+Qwen3.8-Max,DG085_Q3,perceptual
+Qwen3.8-Max,DG085_Q4,perceptual
+Qwen3.8-Max,DG085_Q5,logical
+Qwen3.8-Max,DG085_Q6,logical
+Qwen3.8-Max,DG086_Q2,logical
+Qwen3.8-Max,DG086_Q4,perceptual
+Qwen3.8-Max,DG086_Q5,perceptual
+Qwen3.8-Max,DG086_Q6,perceptual
+Qwen3.8-Max,DG086_Q7,perceptual
+Qwen3.8-Max,DG088_Q1,hallucination
+Qwen3.8-Max,DG088_Q2,logical
+Qwen3.8-Max,DG088_Q5,logical
+Qwen3.8-Max,DG089_Q2,logical
+Qwen3.8-Max,DG089_Q3,logical
+Qwen3.8-Max,DG090_Q1,logical
+Qwen3.8-Max,DG090_Q2,hallucination
+Qwen3.8-Max,DG090_Q3,logical
+Qwen3.8-Max,DG090_Q4,logical
+Qwen3.8-Max,DG090_Q5,logical
+Qwen3.8-Max,DG091_Q1,logical
+Qwen3.8-Max,DG091_Q2,logical
+Qwen3.8-Max,DG092_Q7,other
+Qwen3.8-Max,DG093_Q7,other
+Qwen3.8-Max,DG095_Q7,other
+Qwen3.8-Max,DG096_Q3,perceptual
+Qwen3.8-Max,DG096_Q5,other
+Qwen3.8-Max,DG096_Q8,logical
+Qwen3.8-Max,DG097_Q1,perceptual
+Qwen3.8-Max,DG098_Q1,hallucination
+Qwen3.8-Max,DG098_Q4,other
+Qwen3.8-Max,DG098_Q6,hallucination
+Qwen3.8-Max,DG100_Q5,perceptual
+Qwen3.8-Max,DG101_Q3,hallucination
+Qwen3.8-Max,DG104_Q8,logical
+Qwen3.8-Max,DG107_Q3,other
+Qwen3.8-Max,DG107_Q6,logical
+Qwen3.8-Max,DG107_Q8,logical
+Qwen3.8-Max,DG112_Q1,logical
+Qwen3.8-Max,DG112_Q2,logical
+Qwen3.8-Max,DG112_Q4,logical
+Qwen3.8-Max,DG112_Q6,other
+Qwen3.8-Max,DG112_Q7,hallucination
+Qwen3.8-Max,DG114_Q8,logical
+Qwen3.8-Max,DG115_Q1,logical
+Qwen3.8-Max,DG115_Q2,logical
+Qwen3.8-Max,DG115_Q4,logical
+Qwen3.8-Max,DG115_Q5,logical
+Qwen3.8-Max,DG115_Q6,logical
+Qwen3.8-Max,DG115_Q7,logical
+Qwen3.8-Max,DG115_Q8,logical
+Qwen3.8-Max,DG116_Q8,logical
+Qwen3.8-Max,DG117_Q5,other
+Qwen3.8-Max,DG117_Q6,hallucination
+Qwen3.8-Max,DG118_Q6,logical
+Qwen3.8-Max,DG118_Q8,logical
+Qwen3.8-Max,DG119_Q1,hallucination
+Qwen3.8-Max,DG119_Q2,logical
+Qwen3.8-Max,DG119_Q4,logical
+Qwen3.8-Max,DG119_Q5,logical
+Qwen3.8-Max,DG119_Q6,hallucination
+Qwen3.8-Max,DG120_Q6,perceptual
+DeepSeek-Flash,DG001_Q1,logical
+DeepSeek-Flash,DG001_Q2,logical
+DeepSeek-Flash,DG001_Q3,perceptual
+DeepSeek-Flash,DG001_Q4,logical
+DeepSeek-Flash,DG001_Q5,logical
+DeepSeek-Flash,DG001_Q6,logical
+DeepSeek-Flash,DG002_Q1,perceptual
+DeepSeek-Flash,DG002_Q3,logical
+DeepSeek-Flash,DG005_Q1,other
+DeepSeek-Flash,DG005_Q2,logical
+DeepSeek-Flash,DG005_Q3,logical
+DeepSeek-Flash,DG005_Q4,logical
+DeepSeek-Flash,DG005_Q5,perceptual
+DeepSeek-Flash,DG005_Q7,logical
+DeepSeek-Flash,DG005_Q9,logical
+DeepSeek-Flash,DG005_Q10,logical
+DeepSeek-Flash,DG006_Q1,perceptual
+DeepSeek-Flash,DG006_Q4,perceptual
+DeepSeek-Flash,DG006_Q6,perceptual
+DeepSeek-Flash,DG007_Q2,logical
+DeepSeek-Flash,DG007_Q4,perceptual
+DeepSeek-Flash,DG007_Q5,perceptual
+DeepSeek-Flash,DG007_Q6,logical
+DeepSeek-Flash,DG008_Q2,logical
+DeepSeek-Flash,DG008_Q4,perceptual
+DeepSeek-Flash,DG008_Q6,logical
+DeepSeek-Flash,DG008_Q7,perceptual
+DeepSeek-Flash,DG008_Q8,perceptual
+DeepSeek-Flash,DG009_Q1,logical
+DeepSeek-Flash,DG010_Q1,logical
+DeepSeek-Flash,DG010_Q4,other
+DeepSeek-Flash,DG010_Q5,logical
+DeepSeek-Flash,DG010_Q8,logical
+DeepSeek-Flash,DG010_Q10,logical
+DeepSeek-Flash,DG010_Q11,logical
+DeepSeek-Flash,DG010_Q12,logical
+DeepSeek-Flash,DG011_Q1,logical
+DeepSeek-Flash,DG011_Q2,logical
+DeepSeek-Flash,DG011_Q3,logical
+DeepSeek-Flash,DG011_Q4,logical
+DeepSeek-Flash,DG011_Q5,logical
+DeepSeek-Flash,DG011_Q6,logical
+DeepSeek-Flash,DG011_Q7,hallucination
+DeepSeek-Flash,DG011_Q8,logical
+DeepSeek-Flash,DG012_Q3,logical
+DeepSeek-Flash,DG012_Q9,logical
+DeepSeek-Flash,DG013_Q3,logical
+DeepSeek-Flash,DG014_Q1,logical
+DeepSeek-Flash,DG014_Q3,logical
+DeepSeek-Flash,DG014_Q11,logical
+DeepSeek-Flash,DG015_Q1,logical
+DeepSeek-Flash,DG015_Q2,logical
+DeepSeek-Flash,DG015_Q3,logical
+DeepSeek-Flash,DG015_Q4,logical
+DeepSeek-Flash,DG015_Q5,logical
+DeepSeek-Flash,DG015_Q6,logical
+DeepSeek-Flash,DG015_Q7,logical
+DeepSeek-Flash,DG017_Q5,logical
+DeepSeek-Flash,DG017_Q7,logical
+DeepSeek-Flash,DG017_Q8,perceptual
+DeepSeek-Flash,DG019_Q4,logical
+DeepSeek-Flash,DG019_Q7,perceptual
+DeepSeek-Flash,DG020_Q1,logical
+DeepSeek-Flash,DG020_Q6,logical
+DeepSeek-Flash,DG020_Q8,logical
+DeepSeek-Flash,DG021_Q3,logical
+DeepSeek-Flash,DG022_Q1,logical
+DeepSeek-Flash,DG022_Q7,logical
+DeepSeek-Flash,DG023_Q1,hallucination
+DeepSeek-Flash,DG023_Q2,logical
+DeepSeek-Flash,DG023_Q3,logical
+DeepSeek-Flash,DG023_Q4,logical
+DeepSeek-Flash,DG023_Q5,logical
+DeepSeek-Flash,DG023_Q6,logical
+DeepSeek-Flash,DG023_Q7,logical
+DeepSeek-Flash,DG023_Q8,logical
+DeepSeek-Flash,DG023_Q9,logical
+DeepSeek-Flash,DG023_Q10,perceptual
+DeepSeek-Flash,DG023_Q11,logical
+DeepSeek-Flash,DG023_Q14,logical
+DeepSeek-Flash,DG023_Q15,logical
+DeepSeek-Flash,DG024_Q4,logical
+DeepSeek-Flash,DG024_Q5,logical
+DeepSeek-Flash,DG024_Q7,logical
+DeepSeek-Flash,DG025_Q1,logical
+DeepSeek-Flash,DG025_Q2,hallucination
+DeepSeek-Flash,DG025_Q4,logical
+DeepSeek-Flash,DG025_Q6,other
+DeepSeek-Flash,DG026_Q2,logical
+DeepSeek-Flash,DG026_Q3,logical
+DeepSeek-Flash,DG026_Q4,logical
+DeepSeek-Flash,DG026_Q5,logical
+DeepSeek-Flash,DG026_Q6,logical
+DeepSeek-Flash,DG026_Q7,perceptual
+DeepSeek-Flash,DG026_Q8,logical
+DeepSeek-Flash,DG027_Q1,logical
+DeepSeek-Flash,DG027_Q2,logical
+DeepSeek-Flash,DG027_Q3,logical
+DeepSeek-Flash,DG027_Q4,logical
+DeepSeek-Flash,DG027_Q6,logical
+DeepSeek-Flash,DG027_Q9,logical
+DeepSeek-Flash,DG028_Q3,logical
+DeepSeek-Flash,DG028_Q4,logical
+DeepSeek-Flash,DG028_Q9,logical
+DeepSeek-Flash,DG029_Q1,perceptual
+DeepSeek-Flash,DG029_Q2,logical
+DeepSeek-Flash,DG029_Q3,logical
+DeepSeek-Flash,DG029_Q4,logical
+DeepSeek-Flash,DG029_Q5,logical
+DeepSeek-Flash,DG029_Q6,logical
+DeepSeek-Flash,DG029_Q7,other
+DeepSeek-Flash,DG029_Q8,other
+DeepSeek-Flash,DG030_Q1,logical
+DeepSeek-Flash,DG030_Q3,perceptual
+DeepSeek-Flash,DG030_Q6,logical
+DeepSeek-Flash,DG030_Q8,logical
+DeepSeek-Flash,DG032_Q1,logical
+DeepSeek-Flash,DG032_Q2,perceptual
+DeepSeek-Flash,DG032_Q3,logical
+DeepSeek-Flash,DG032_Q5,logical
+DeepSeek-Flash,DG032_Q7,other
+DeepSeek-Flash,DG032_Q8,logical
+DeepSeek-Flash,DG032_Q9,logical
+DeepSeek-Flash,DG032_Q10,logical
+DeepSeek-Flash,DG033_Q1,perceptual
+DeepSeek-Flash,DG033_Q2,logical
+DeepSeek-Flash,DG033_Q3,hallucination
+DeepSeek-Flash,DG034_Q1,logical
+DeepSeek-Flash,DG034_Q5,logical
+DeepSeek-Flash,DG035_Q7,logical
+DeepSeek-Flash,DG036_Q1,logical
+DeepSeek-Flash,DG036_Q2,logical
+DeepSeek-Flash,DG037_Q3,logical
+DeepSeek-Flash,DG037_Q4,logical
+DeepSeek-Flash,DG037_Q6,logical
+DeepSeek-Flash,DG037_Q7,logical
+DeepSeek-Flash,DG038_Q5,other
+DeepSeek-Flash,DG039_Q1,logical
+DeepSeek-Flash,DG039_Q2,logical
+DeepSeek-Flash,DG039_Q3,logical
+DeepSeek-Flash,DG039_Q5,logical
+DeepSeek-Flash,DG039_Q8,logical
+DeepSeek-Flash,DG040_Q4,logical
+DeepSeek-Flash,DG040_Q8,logical
+DeepSeek-Flash,DG041_Q1,logical
+DeepSeek-Flash,DG041_Q2,logical
+DeepSeek-Flash,DG041_Q5,logical
+DeepSeek-Flash,DG041_Q6,logical
+DeepSeek-Flash,DG042_Q1,logical
+DeepSeek-Flash,DG042_Q2,logical
+DeepSeek-Flash,DG042_Q3,logical
+DeepSeek-Flash,DG042_Q4,logical
+DeepSeek-Flash,DG042_Q5,logical
+DeepSeek-Flash,DG042_Q6,logical
+DeepSeek-Flash,DG042_Q7,logical
+DeepSeek-Flash,DG042_Q8,logical
+DeepSeek-Flash,DG042_Q9,logical
+DeepSeek-Flash,DG043_Q1,logical
+DeepSeek-Flash,DG043_Q2,perceptual
+DeepSeek-Flash,DG043_Q3,perceptual
+DeepSeek-Flash,DG043_Q4,logical
+DeepSeek-Flash,DG044_Q1,logical
+DeepSeek-Flash,DG044_Q3,logical
+DeepSeek-Flash,DG044_Q5,logical
+DeepSeek-Flash,DG045_Q3,logical
+DeepSeek-Flash,DG045_Q4,hallucination
+DeepSeek-Flash,DG045_Q5,other
+DeepSeek-Flash,DG045_Q8,other
+DeepSeek-Flash,DG046_Q1,perceptual
+DeepSeek-Flash,DG046_Q2,logical
+DeepSeek-Flash,DG046_Q4,hallucination
+DeepSeek-Flash,DG046_Q5,logical
+DeepSeek-Flash,DG046_Q6,perceptual
+DeepSeek-Flash,DG047_Q1,logical
+DeepSeek-Flash,DG047_Q3,perceptual
+DeepSeek-Flash,DG047_Q5,logical
+DeepSeek-Flash,DG047_Q7,logical
+DeepSeek-Flash,DG050_Q4,logical
+DeepSeek-Flash,DG050_Q5,perceptual
+DeepSeek-Flash,DG050_Q6,perceptual
+DeepSeek-Flash,DG050_Q7,logical
+DeepSeek-Flash,DG051_Q3,logical
+DeepSeek-Flash,DG052_Q4,logical
+DeepSeek-Flash,DG052_Q5,other
+DeepSeek-Flash,DG052_Q6,logical
+DeepSeek-Flash,DG052_Q7,logical
+DeepSeek-Flash,DG052_Q8,logical
+DeepSeek-Flash,DG053_Q1,perceptual
+DeepSeek-Flash,DG053_Q4,perceptual
+DeepSeek-Flash,DG054_Q6,logical
+DeepSeek-Flash,DG055_Q3,perceptual
+DeepSeek-Flash,DG056_Q5,logical
+DeepSeek-Flash,DG057_Q3,logical
+DeepSeek-Flash,DG057_Q7,logical
+DeepSeek-Flash,DG058_Q1,logical
+DeepSeek-Flash,DG058_Q5,perceptual
+DeepSeek-Flash,DG058_Q6,logical
+DeepSeek-Flash,DG058_Q8,perceptual
+DeepSeek-Flash,DG060_Q1,perceptual
+DeepSeek-Flash,DG060_Q2,perceptual
+DeepSeek-Flash,DG060_Q4,logical
+DeepSeek-Flash,DG060_Q7,logical
+DeepSeek-Flash,DG061_Q2,logical
+DeepSeek-Flash,DG061_Q6,other
+DeepSeek-Flash,DG061_Q9,logical
+DeepSeek-Flash,DG062_Q5,logical
+DeepSeek-Flash,DG063_Q3,perceptual
+DeepSeek-Flash,DG063_Q4,perceptual
+DeepSeek-Flash,DG063_Q5,logical
+DeepSeek-Flash,DG063_Q7,perceptual
+DeepSeek-Flash,DG064_Q3,logical
+DeepSeek-Flash,DG064_Q4,logical
+DeepSeek-Flash,DG064_Q5,logical
+DeepSeek-Flash,DG065_Q1,perceptual
+DeepSeek-Flash,DG065_Q3,logical
+DeepSeek-Flash,DG065_Q6,logical
+DeepSeek-Flash,DG066_Q1,perceptual
+DeepSeek-Flash,DG066_Q2,logical
+DeepSeek-Flash,DG066_Q3,logical
+DeepSeek-Flash,DG066_Q6,logical
+DeepSeek-Flash,DG067_Q2,perceptual
+DeepSeek-Flash,DG067_Q3,logical
+DeepSeek-Flash,DG067_Q4,logical
+DeepSeek-Flash,DG067_Q5,logical
+DeepSeek-Flash,DG067_Q6,perceptual
+DeepSeek-Flash,DG067_Q8,perceptual
+DeepSeek-Flash,DG068_Q1,logical
+DeepSeek-Flash,DG068_Q4,logical
+DeepSeek-Flash,DG068_Q5,perceptual
+DeepSeek-Flash,DG068_Q6,logical
+DeepSeek-Flash,DG069_Q1,other
+DeepSeek-Flash,DG069_Q2,hallucination
+DeepSeek-Flash,DG069_Q3,perceptual
+DeepSeek-Flash,DG069_Q4,logical
+DeepSeek-Flash,DG070_Q3,logical
+DeepSeek-Flash,DG070_Q5,logical
+DeepSeek-Flash,DG070_Q6,logical
+DeepSeek-Flash,DG071_Q2,logical
+DeepSeek-Flash,DG071_Q5,logical
+DeepSeek-Flash,DG071_Q6,logical
+DeepSeek-Flash,DG072_Q1,logical
+DeepSeek-Flash,DG072_Q3,logical
+DeepSeek-Flash,DG072_Q4,logical
+DeepSeek-Flash,DG072_Q5,logical
+DeepSeek-Flash,DG072_Q6,logical
+DeepSeek-Flash,DG073_Q1,logical
+DeepSeek-Flash,DG073_Q2,logical
+DeepSeek-Flash,DG073_Q3,logical
+DeepSeek-Flash,DG073_Q4,logical
+DeepSeek-Flash,DG073_Q5,logical
+DeepSeek-Flash,DG073_Q7,logical
+DeepSeek-Flash,DG074_Q1,logical
+DeepSeek-Flash,DG074_Q2,logical
+DeepSeek-Flash,DG074_Q4,logical
+DeepSeek-Flash,DG074_Q5,logical
+DeepSeek-Flash,DG074_Q6,perceptual
+DeepSeek-Flash,DG075_Q1,logical
+DeepSeek-Flash,DG075_Q6,logical
+DeepSeek-Flash,DG076_Q1,logical
+DeepSeek-Flash,DG076_Q2,other
+DeepSeek-Flash,DG076_Q3,logical
+DeepSeek-Flash,DG076_Q4,logical
+DeepSeek-Flash,DG076_Q5,logical
+DeepSeek-Flash,DG076_Q6,logical
+DeepSeek-Flash,DG077_Q2,perceptual
+DeepSeek-Flash,DG077_Q3,logical
+DeepSeek-Flash,DG077_Q4,logical
+DeepSeek-Flash,DG077_Q5,other
+DeepSeek-Flash,DG077_Q6,logical
+DeepSeek-Flash,DG077_Q7,logical
+DeepSeek-Flash,DG077_Q8,logical
+DeepSeek-Flash,DG078_Q1,logical
+DeepSeek-Flash,DG078_Q3,other
+DeepSeek-Flash,DG079_Q2,logical
+DeepSeek-Flash,DG081_Q4,logical
+DeepSeek-Flash,DG082_Q2,logical
+DeepSeek-Flash,DG082_Q3,other
+DeepSeek-Flash,DG083_Q1,perceptual
+DeepSeek-Flash,DG083_Q2,logical
+DeepSeek-Flash,DG083_Q3,perceptual
+DeepSeek-Flash,DG083_Q4,logical
+DeepSeek-Flash,DG083_Q5,logical
+DeepSeek-Flash,DG083_Q6,logical
+DeepSeek-Flash,DG083_Q7,logical
+DeepSeek-Flash,DG084_Q1,logical
+DeepSeek-Flash,DG084_Q4,logical
+DeepSeek-Flash,DG085_Q1,logical
+DeepSeek-Flash,DG085_Q2,logical
+DeepSeek-Flash,DG085_Q3,logical
+DeepSeek-Flash,DG085_Q4,logical
+DeepSeek-Flash,DG085_Q5,logical
+DeepSeek-Flash,DG085_Q6,logical
+DeepSeek-Flash,DG086_Q2,perceptual
+DeepSeek-Flash,DG086_Q3,perceptual
+DeepSeek-Flash,DG086_Q4,logical
+DeepSeek-Flash,DG086_Q5,logical
+DeepSeek-Flash,DG086_Q6,perceptual
+DeepSeek-Flash,DG086_Q7,logical
+DeepSeek-Flash,DG088_Q1,logical
+DeepSeek-Flash,DG088_Q2,logical
+DeepSeek-Flash,DG088_Q4,other
+DeepSeek-Flash,DG088_Q5,logical
+DeepSeek-Flash,DG089_Q2,logical
+DeepSeek-Flash,DG089_Q4,logical
+DeepSeek-Flash,DG090_Q1,logical
+DeepSeek-Flash,DG090_Q2,logical
+DeepSeek-Flash,DG090_Q3,logical
+DeepSeek-Flash,DG090_Q4,logical
+DeepSeek-Flash,DG090_Q5,logical
+DeepSeek-Flash,DG091_Q2,logical
+DeepSeek-Flash,DG091_Q3,logical
+DeepSeek-Flash,DG092_Q5,other
+DeepSeek-Flash,DG093_Q2,logical
+DeepSeek-Flash,DG096_Q3,perceptual
+DeepSeek-Flash,DG096_Q5,logical
+DeepSeek-Flash,DG096_Q8,logical
+DeepSeek-Flash,DG097_Q1,logical
+DeepSeek-Flash,DG097_Q3,logical
+DeepSeek-Flash,DG097_Q4,logical
+DeepSeek-Flash,DG097_Q8,logical
+DeepSeek-Flash,DG098_Q1,logical
+DeepSeek-Flash,DG098_Q2,logical
+DeepSeek-Flash,DG102_Q1,logical
+DeepSeek-Flash,DG104_Q6,perceptual
+DeepSeek-Flash,DG104_Q7,logical
+DeepSeek-Flash,DG104_Q8,perceptual
+DeepSeek-Flash,DG106_Q8,logical
+DeepSeek-Flash,DG107_Q5,logical
+DeepSeek-Flash,DG107_Q6,logical
+DeepSeek-Flash,DG107_Q8,logical
+DeepSeek-Flash,DG108_Q1,logical
+DeepSeek-Flash,DG108_Q2,logical
+DeepSeek-Flash,DG108_Q8,logical
+DeepSeek-Flash,DG109_Q2,logical
+DeepSeek-Flash,DG109_Q3,logical
+DeepSeek-Flash,DG109_Q4,logical
+DeepSeek-Flash,DG109_Q8,logical
+DeepSeek-Flash,DG110_Q3,logical
+DeepSeek-Flash,DG110_Q5,other
+DeepSeek-Flash,DG110_Q6,logical
+DeepSeek-Flash,DG112_Q1,logical
+DeepSeek-Flash,DG112_Q2,logical
+DeepSeek-Flash,DG112_Q4,logical
+DeepSeek-Flash,DG112_Q5,logical
+DeepSeek-Flash,DG112_Q6,logical
+DeepSeek-Flash,DG112_Q7,logical
+DeepSeek-Flash,DG113_Q1,other
+DeepSeek-Flash,DG113_Q8,perceptual
+DeepSeek-Flash,DG114_Q8,logical
+DeepSeek-Flash,DG115_Q2,logical
+DeepSeek-Flash,DG115_Q4,logical
+DeepSeek-Flash,DG115_Q5,logical
+DeepSeek-Flash,DG115_Q7,logical
+DeepSeek-Flash,DG115_Q8,logical
+DeepSeek-Flash,DG116_Q3,logical
+DeepSeek-Flash,DG116_Q8,logical
+DeepSeek-Flash,DG117_Q1,logical
+DeepSeek-Flash,DG117_Q4,logical
+DeepSeek-Flash,DG117_Q7,other
+DeepSeek-Flash,DG118_Q5,logical
+DeepSeek-Flash,DG118_Q6,logical
+DeepSeek-Flash,DG118_Q8,logical
+DeepSeek-Flash,DG119_Q1,logical
+DeepSeek-Flash,DG119_Q2,perceptual
+DeepSeek-Flash,DG119_Q4,perceptual
+DeepSeek-Flash,DG119_Q5,logical
+DeepSeek-Flash,DG119_Q6,logical
+DeepSeek-Flash,DG119_Q7,logical
+DeepSeek-Flash,DG120_Q6,perceptual
+Qwen3.8-27B,DG001_Q1,perceptual
+Qwen3.8-27B,DG001_Q2,logical
+Qwen3.8-27B,DG001_Q3,logical
+Qwen3.8-27B,DG001_Q4,perceptual
+Qwen3.8-27B,DG001_Q5,logical
+Qwen3.8-27B,DG001_Q6,logical
+Qwen3.8-27B,DG002_Q1,logical
+Qwen3.8-27B,DG002_Q3,logical
+Qwen3.8-27B,DG005_Q1,logical
+Qwen3.8-27B,DG005_Q2,perceptual
+Qwen3.8-27B,DG005_Q3,logical
+Qwen3.8-27B,DG005_Q4,logical
+Qwen3.8-27B,DG005_Q5,perceptual
+Qwen3.8-27B,DG005_Q7,logical
+Qwen3.8-27B,DG005_Q8,logical
+Qwen3.8-27B,DG005_Q9,logical
+Qwen3.8-27B,DG005_Q10,logical
+Qwen3.8-27B,DG006_Q4,perceptual
+Qwen3.8-27B,DG006_Q6,other
+Qwen3.8-27B,DG007_Q1,logical
+Qwen3.8-27B,DG007_Q2,logical
+Qwen3.8-27B,DG007_Q4,other
+Qwen3.8-27B,DG007_Q5,logical
+Qwen3.8-27B,DG007_Q7,logical
+Qwen3.8-27B,DG008_Q1,perceptual
+Qwen3.8-27B,DG008_Q2,perceptual
+Qwen3.8-27B,DG008_Q3,logical
+Qwen3.8-27B,DG008_Q4,logical
+Qwen3.8-27B,DG008_Q8,perceptual
+Qwen3.8-27B,DG009_Q1,logical
+Qwen3.8-27B,DG010_Q2,logical
+Qwen3.8-27B,DG010_Q5,logical
+Qwen3.8-27B,DG010_Q8,logical
+Qwen3.8-27B,DG010_Q10,logical
+Qwen3.8-27B,DG010_Q11,logical
+Qwen3.8-27B,DG010_Q12,hallucination
+Qwen3.8-27B,DG011_Q1,logical
+Qwen3.8-27B,DG011_Q2,logical
+Qwen3.8-27B,DG011_Q3,logical
+Qwen3.8-27B,DG011_Q4,logical
+Qwen3.8-27B,DG011_Q5,other
+Qwen3.8-27B,DG011_Q6,perceptual
+Qwen3.8-27B,DG011_Q7,other
+Qwen3.8-27B,DG011_Q8,logical
+Qwen3.8-27B,DG012_Q1,logical
+Qwen3.8-27B,DG012_Q3,logical
+Qwen3.8-27B,DG012_Q8,logical
+Qwen3.8-27B,DG013_Q3,logical
+Qwen3.8-27B,DG013_Q11,logical
+Qwen3.8-27B,DG014_Q1,logical
+Qwen3.8-27B,DG014_Q3,logical
+Qwen3.8-27B,DG014_Q6,hallucination
+Qwen3.8-27B,DG015_Q1,perceptual
+Qwen3.8-27B,DG015_Q2,perceptual
+Qwen3.8-27B,DG015_Q3,logical
+Qwen3.8-27B,DG015_Q4,other
+Qwen3.8-27B,DG015_Q5,logical
+Qwen3.8-27B,DG015_Q6,hallucination
+Qwen3.8-27B,DG015_Q7,logical
+Qwen3.8-27B,DG016_Q5,logical
+Qwen3.8-27B,DG016_Q8,logical
+Qwen3.8-27B,DG017_Q4,perceptual
+Qwen3.8-27B,DG017_Q5,logical
+Qwen3.8-27B,DG017_Q6,logical
+Qwen3.8-27B,DG017_Q7,perceptual
+Qwen3.8-27B,DG017_Q8,logical
+Qwen3.8-27B,DG019_Q4,perceptual
+Qwen3.8-27B,DG019_Q7,other
+Qwen3.8-27B,DG020_Q1,logical
+Qwen3.8-27B,DG020_Q3,perceptual
+Qwen3.8-27B,DG020_Q5,hallucination
+Qwen3.8-27B,DG020_Q6,logical
+Qwen3.8-27B,DG021_Q2,perceptual
+Qwen3.8-27B,DG021_Q3,perceptual
+Qwen3.8-27B,DG022_Q1,logical
+Qwen3.8-27B,DG022_Q3,logical
+Qwen3.8-27B,DG022_Q5,logical
+Qwen3.8-27B,DG023_Q1,logical
+Qwen3.8-27B,DG023_Q2,logical
+Qwen3.8-27B,DG023_Q3,logical
+Qwen3.8-27B,DG023_Q4,logical
+Qwen3.8-27B,DG023_Q5,logical
+Qwen3.8-27B,DG023_Q6,logical
+Qwen3.8-27B,DG023_Q7,logical
+Qwen3.8-27B,DG023_Q8,hallucination
+Qwen3.8-27B,DG023_Q9,logical
+Qwen3.8-27B,DG023_Q10,logical
+Qwen3.8-27B,DG023_Q11,logical
+Qwen3.8-27B,DG023_Q14,hallucination
+Qwen3.8-27B,DG023_Q15,other
+Qwen3.8-27B,DG024_Q1,logical
+Qwen3.8-27B,DG024_Q2,logical
+Qwen3.8-27B,DG024_Q4,logical
+Qwen3.8-27B,DG024_Q5,logical
+Qwen3.8-27B,DG024_Q7,logical
+Qwen3.8-27B,DG025_Q1,logical
+Qwen3.8-27B,DG025_Q2,logical
+Qwen3.8-27B,DG025_Q4,logical
+Qwen3.8-27B,DG025_Q5,perceptual
+Qwen3.8-27B,DG025_Q6,logical
+Qwen3.8-27B,DG025_Q8,logical
+Qwen3.8-27B,DG026_Q1,logical
+Qwen3.8-27B,DG026_Q2,logical
+Qwen3.8-27B,DG026_Q3,hallucination
+Qwen3.8-27B,DG026_Q4,hallucination
+Qwen3.8-27B,DG026_Q5,logical
+Qwen3.8-27B,DG026_Q6,other
+Qwen3.8-27B,DG026_Q7,perceptual
+Qwen3.8-27B,DG026_Q8,logical
+Qwen3.8-27B,DG027_Q1,logical
+Qwen3.8-27B,DG027_Q2,logical
+Qwen3.8-27B,DG027_Q3,perceptual
+Qwen3.8-27B,DG027_Q4,logical
+Qwen3.8-27B,DG027_Q5,other
+Qwen3.8-27B,DG027_Q8,logical
+Qwen3.8-27B,DG028_Q3,other
+Qwen3.8-27B,DG028_Q9,logical
+Qwen3.8-27B,DG028_Q10,other
+Qwen3.8-27B,DG029_Q1,logical
+Qwen3.8-27B,DG029_Q2,hallucination
+Qwen3.8-27B,DG029_Q3,logical
+Qwen3.8-27B,DG029_Q4,hallucination
+Qwen3.8-27B,DG029_Q5,perceptual
+Qwen3.8-27B,DG029_Q7,logical
+Qwen3.8-27B,DG029_Q8,other
+Qwen3.8-27B,DG030_Q1,logical
+Qwen3.8-27B,DG030_Q2,logical
+Qwen3.8-27B,DG030_Q3,logical
+Qwen3.8-27B,DG030_Q6,logical
+Qwen3.8-27B,DG030_Q8,logical
+Qwen3.8-27B,DG031_Q2,logical
+Qwen3.8-27B,DG031_Q3,logical
+Qwen3.8-27B,DG031_Q6,logical
+Qwen3.8-27B,DG032_Q2,perceptual
+Qwen3.8-27B,DG032_Q5,logical
+Qwen3.8-27B,DG032_Q7,logical
+Qwen3.8-27B,DG032_Q8,hallucination
+Qwen3.8-27B,DG032_Q9,logical
+Qwen3.8-27B,DG032_Q10,perceptual
+Qwen3.8-27B,DG033_Q1,perceptual
+Qwen3.8-27B,DG033_Q3,logical
+Qwen3.8-27B,DG033_Q7,perceptual
+Qwen3.8-27B,DG034_Q1,logical
+Qwen3.8-27B,DG034_Q5,logical
+Qwen3.8-27B,DG035_Q1,logical
+Qwen3.8-27B,DG035_Q3,logical
+Qwen3.8-27B,DG035_Q7,logical
+Qwen3.8-27B,DG036_Q1,logical
+Qwen3.8-27B,DG036_Q2,perceptual
+Qwen3.8-27B,DG036_Q4,hallucination
+Qwen3.8-27B,DG036_Q5,logical
+Qwen3.8-27B,DG036_Q7,perceptual
+Qwen3.8-27B,DG037_Q1,logical
+Qwen3.8-27B,DG037_Q3,logical
+Qwen3.8-27B,DG037_Q4,logical
+Qwen3.8-27B,DG037_Q6,logical
+Qwen3.8-27B,DG037_Q7,logical
+Qwen3.8-27B,DG037_Q8,logical
+Qwen3.8-27B,DG039_Q1,logical
+Qwen3.8-27B,DG039_Q2,logical
+Qwen3.8-27B,DG039_Q3,logical
+Qwen3.8-27B,DG039_Q5,logical
+Qwen3.8-27B,DG039_Q8,logical
+Qwen3.8-27B,DG040_Q1,logical
+Qwen3.8-27B,DG040_Q4,logical
+Qwen3.8-27B,DG040_Q5,logical
+Qwen3.8-27B,DG040_Q8,logical
+Qwen3.8-27B,DG041_Q1,logical
+Qwen3.8-27B,DG041_Q2,logical
+Qwen3.8-27B,DG041_Q5,logical
+Qwen3.8-27B,DG041_Q6,other
+Qwen3.8-27B,DG042_Q1,logical
+Qwen3.8-27B,DG042_Q2,logical
+Qwen3.8-27B,DG042_Q3,logical
+Qwen3.8-27B,DG042_Q4,logical
+Qwen3.8-27B,DG042_Q5,perceptual
+Qwen3.8-27B,DG042_Q6,hallucination
+Qwen3.8-27B,DG042_Q7,hallucination
+Qwen3.8-27B,DG042_Q8,logical
+Qwen3.8-27B,DG043_Q1,logical
+Qwen3.8-27B,DG043_Q4,logical
+Qwen3.8-27B,DG044_Q5,logical
+Qwen3.8-27B,DG044_Q6,logical
+Qwen3.8-27B,DG045_Q1,logical
+Qwen3.8-27B,DG045_Q2,logical
+Qwen3.8-27B,DG046_Q1,perceptual
+Qwen3.8-27B,DG046_Q2,hallucination
+Qwen3.8-27B,DG046_Q3,logical
+Qwen3.8-27B,DG046_Q4,hallucination
+Qwen3.8-27B,DG046_Q5,logical
+Qwen3.8-27B,DG046_Q7,logical
+Qwen3.8-27B,DG047_Q1,logical
+Qwen3.8-27B,DG047_Q2,perceptual
+Qwen3.8-27B,DG047_Q5,hallucination
+Qwen3.8-27B,DG047_Q9,logical
+Qwen3.8-27B,DG049_Q1,logical
+Qwen3.8-27B,DG049_Q4,other
+Qwen3.8-27B,DG050_Q1,logical
+Qwen3.8-27B,DG050_Q5,logical
+Qwen3.8-27B,DG051_Q1,logical
+Qwen3.8-27B,DG051_Q3,logical
+Qwen3.8-27B,DG051_Q5,logical
+Qwen3.8-27B,DG051_Q6,logical
+Qwen3.8-27B,DG051_Q8,logical
+Qwen3.8-27B,DG052_Q5,logical
+Qwen3.8-27B,DG052_Q6,perceptual
+Qwen3.8-27B,DG052_Q7,logical
+Qwen3.8-27B,DG052_Q8,logical
+Qwen3.8-27B,DG053_Q1,perceptual
+Qwen3.8-27B,DG054_Q3,logical
+Qwen3.8-27B,DG054_Q4,other
+Qwen3.8-27B,DG054_Q7,logical
+Qwen3.8-27B,DG054_Q8,perceptual
+Qwen3.8-27B,DG054_Q9,logical
+Qwen3.8-27B,DG055_Q1,logical
+Qwen3.8-27B,DG055_Q5,logical
+Qwen3.8-27B,DG056_Q1,logical
+Qwen3.8-27B,DG056_Q3,logical
+Qwen3.8-27B,DG056_Q5,logical
+Qwen3.8-27B,DG056_Q8,logical
+Qwen3.8-27B,DG057_Q2,perceptual
+Qwen3.8-27B,DG057_Q4,hallucination
+Qwen3.8-27B,DG057_Q7,perceptual
+Qwen3.8-27B,DG058_Q1,logical
+Qwen3.8-27B,DG058_Q6,logical
+Qwen3.8-27B,DG058_Q7,logical
+Qwen3.8-27B,DG058_Q8,logical
+Qwen3.8-27B,DG059_Q8,logical
+Qwen3.8-27B,DG060_Q1,logical
+Qwen3.8-27B,DG060_Q6,other
+Qwen3.8-27B,DG060_Q7,logical
+Qwen3.8-27B,DG060_Q8,logical
+Qwen3.8-27B,DG061_Q2,logical
+Qwen3.8-27B,DG061_Q5,logical
+Qwen3.8-27B,DG061_Q6,logical
+Qwen3.8-27B,DG061_Q7,hallucination
+Qwen3.8-27B,DG061_Q9,logical
+Qwen3.8-27B,DG062_Q5,logical
+Qwen3.8-27B,DG063_Q3,logical
+Qwen3.8-27B,DG063_Q4,logical
+Qwen3.8-27B,DG063_Q5,logical
+Qwen3.8-27B,DG063_Q6,logical
+Qwen3.8-27B,DG063_Q7,logical
+Qwen3.8-27B,DG064_Q1,logical
+Qwen3.8-27B,DG064_Q3,logical
+Qwen3.8-27B,DG064_Q4,logical
+Qwen3.8-27B,DG064_Q5,logical
+Qwen3.8-27B,DG065_Q1,logical
+Qwen3.8-27B,DG065_Q3,logical
+Qwen3.8-27B,DG065_Q4,logical
+Qwen3.8-27B,DG065_Q6,logical
+Qwen3.8-27B,DG066_Q2,logical
+Qwen3.8-27B,DG066_Q3,logical
+Qwen3.8-27B,DG066_Q4,logical
+Qwen3.8-27B,DG066_Q6,logical
+Qwen3.8-27B,DG067_Q2,hallucination
+Qwen3.8-27B,DG067_Q3,logical
+Qwen3.8-27B,DG067_Q4,logical
+Qwen3.8-27B,DG067_Q5,hallucination
+Qwen3.8-27B,DG067_Q6,other
+Qwen3.8-27B,DG067_Q8,logical
+Qwen3.8-27B,DG068_Q1,perceptual
+Qwen3.8-27B,DG068_Q4,logical
+Qwen3.8-27B,DG068_Q5,perceptual
+Qwen3.8-27B,DG068_Q6,logical
+Qwen3.8-27B,DG069_Q2,logical
+Qwen3.8-27B,DG069_Q4,perceptual
+Qwen3.8-27B,DG070_Q3,logical
+Qwen3.8-27B,DG070_Q5,logical
+Qwen3.8-27B,DG070_Q6,logical
+Qwen3.8-27B,DG071_Q2,logical
+Qwen3.8-27B,DG071_Q5,logical
+Qwen3.8-27B,DG072_Q1,logical
+Qwen3.8-27B,DG072_Q3,logical
+Qwen3.8-27B,DG072_Q5,logical
+Qwen3.8-27B,DG072_Q6,logical
+Qwen3.8-27B,DG073_Q1,logical
+Qwen3.8-27B,DG073_Q2,logical
+Qwen3.8-27B,DG073_Q3,logical
+Qwen3.8-27B,DG073_Q4,logical
+Qwen3.8-27B,DG073_Q5,logical
+Qwen3.8-27B,DG073_Q6,logical
+Qwen3.8-27B,DG073_Q7,logical
+Qwen3.8-27B,DG074_Q1,logical
+Qwen3.8-27B,DG074_Q2,perceptual
+Qwen3.8-27B,DG074_Q4,hallucination
+Qwen3.8-27B,DG075_Q1,other
+Qwen3.8-27B,DG075_Q2,perceptual
+Qwen3.8-27B,DG075_Q4,perceptual
+Qwen3.8-27B,DG075_Q6,logical
+Qwen3.8-27B,DG076_Q1,other
+Qwen3.8-27B,DG076_Q2,logical
+Qwen3.8-27B,DG076_Q3,logical
+Qwen3.8-27B,DG076_Q4,logical
+Qwen3.8-27B,DG076_Q5,logical
+Qwen3.8-27B,DG076_Q6,other
+Qwen3.8-27B,DG077_Q2,other
+Qwen3.8-27B,DG077_Q3,logical
+Qwen3.8-27B,DG077_Q5,logical
+Qwen3.8-27B,DG077_Q7,logical
+Qwen3.8-27B,DG077_Q8,logical
+Qwen3.8-27B,DG078_Q1,logical
+Qwen3.8-27B,DG078_Q4,other
+Qwen3.8-27B,DG079_Q2,logical
+Qwen3.8-27B,DG080_Q7,logical
+Qwen3.8-27B,DG080_Q8,logical
+Qwen3.8-27B,DG081_Q4,logical
+Qwen3.8-27B,DG082_Q2,logical
+Qwen3.8-27B,DG083_Q1,logical
+Qwen3.8-27B,DG083_Q2,logical
+Qwen3.8-27B,DG083_Q3,logical
+Qwen3.8-27B,DG083_Q4,hallucination
+Qwen3.8-27B,DG083_Q5,logical
+Qwen3.8-27B,DG083_Q6,logical
+Qwen3.8-27B,DG083_Q7,logical
+Qwen3.8-27B,DG084_Q1,logical
+Qwen3.8-27B,DG084_Q4,logical
+Qwen3.8-27B,DG085_Q1,logical
+Qwen3.8-27B,DG085_Q2,logical
+Qwen3.8-27B,DG085_Q3,logical
+Qwen3.8-27B,DG085_Q4,perceptual
+Qwen3.8-27B,DG085_Q5,logical
+Qwen3.8-27B,DG086_Q2,logical
+Qwen3.8-27B,DG086_Q3,logical
+Qwen3.8-27B,DG086_Q4,logical
+Qwen3.8-27B,DG086_Q5,logical
+Qwen3.8-27B,DG086_Q6,logical
+Qwen3.8-27B,DG086_Q7,perceptual
+Qwen3.8-27B,DG088_Q1,logical
+Qwen3.8-27B,DG088_Q2,logical
+Qwen3.8-27B,DG088_Q3,logical
+Qwen3.8-27B,DG088_Q4,logical
+Qwen3.8-27B,DG088_Q5,logical
+Qwen3.8-27B,DG088_Q6,logical
+Qwen3.8-27B,DG089_Q2,logical
+Qwen3.8-27B,DG089_Q3,logical
+Qwen3.8-27B,DG089_Q4,logical
+Qwen3.8-27B,DG090_Q1,logical
+Qwen3.8-27B,DG090_Q2,perceptual
+Qwen3.8-27B,DG090_Q3,logical
+Qwen3.8-27B,DG090_Q4,perceptual
+Qwen3.8-27B,DG090_Q5,logical
+Qwen3.8-27B,DG090_Q6,logical
+Qwen3.8-27B,DG091_Q1,logical
+Qwen3.8-27B,DG091_Q2,hallucination
+Qwen3.8-27B,DG092_Q4,logical
+Qwen3.8-27B,DG092_Q7,logical
+Qwen3.8-27B,DG093_Q1,hallucination
+Qwen3.8-27B,DG093_Q4,logical
+Qwen3.8-27B,DG096_Q5,logical
+Qwen3.8-27B,DG096_Q7,perceptual
+Qwen3.8-27B,DG096_Q8,logical
+Qwen3.8-27B,DG098_Q1,logical
+Qwen3.8-27B,DG098_Q2,logical
+Qwen3.8-27B,DG100_Q5,perceptual
+Qwen3.8-27B,DG102_Q1,logical
+Qwen3.8-27B,DG102_Q8,logical
+Qwen3.8-27B,DG103_Q5,logical
+Qwen3.8-27B,DG103_Q7,logical
+Qwen3.8-27B,DG104_Q7,logical
+Qwen3.8-27B,DG105_Q7,logical
+Qwen3.8-27B,DG106_Q8,perceptual
+Qwen3.8-27B,DG107_Q6,other
+Qwen3.8-27B,DG107_Q8,logical
+Qwen3.8-27B,DG108_Q2,logical
+Qwen3.8-27B,DG109_Q4,hallucination
+Qwen3.8-27B,DG109_Q5,hallucination
+Qwen3.8-27B,DG109_Q7,hallucination
+Qwen3.8-27B,DG112_Q1,logical
+Qwen3.8-27B,DG112_Q2,logical
+Qwen3.8-27B,DG112_Q4,other
+Qwen3.8-27B,DG112_Q7,logical
+Qwen3.8-27B,DG112_Q8,logical
+Qwen3.8-27B,DG113_Q1,logical
+Qwen3.8-27B,DG114_Q4,perceptual
+Qwen3.8-27B,DG114_Q8,logical
+Qwen3.8-27B,DG115_Q1,logical
+Qwen3.8-27B,DG115_Q2,logical
+Qwen3.8-27B,DG115_Q4,logical
+Qwen3.8-27B,DG115_Q5,logical
+Qwen3.8-27B,DG115_Q7,logical
+Qwen3.8-27B,DG115_Q8,logical
+Qwen3.8-27B,DG116_Q1,logical
+Qwen3.8-27B,DG116_Q5,logical
+Qwen3.8-27B,DG116_Q8,logical
+Qwen3.8-27B,DG117_Q3,logical
+Qwen3.8-27B,DG117_Q5,perceptual
+Qwen3.8-27B,DG117_Q7,logical
+Qwen3.8-27B,DG118_Q1,logical
+Qwen3.8-27B,DG118_Q5,logical
+Qwen3.8-27B,DG118_Q6,logical
+Qwen3.8-27B,DG118_Q8,logical
+Qwen3.8-27B,DG119_Q1,logical
+Qwen3.8-27B,DG119_Q2,logical
+Qwen3.8-27B,DG119_Q3,logical
+Qwen3.8-27B,DG119_Q4,logical
+Qwen3.8-27B,DG119_Q6,logical
+Qwen3.8-27B,DG119_Q7,logical
+Qwen3.8-27B,DG120_Q6,perceptual
+Qwen3.8-27B,DG120_Q8,logical
+GLM-5.3-Flash,DG001_Q1,logical
+GLM-5.3-Flash,DG001_Q2,other
+GLM-5.3-Flash,DG001_Q4,perceptual
+GLM-5.3-Flash,DG001_Q5,logical
+GLM-5.3-Flash,DG001_Q6,logical
+GLM-5.3-Flash,DG002_Q2,logical
+GLM-5.3-Flash,DG004_Q1,logical
+GLM-5.3-Flash,DG004_Q3,logical
+GLM-5.3-Flash,DG005_Q1,logical
+GLM-5.3-Flash,DG005_Q2,logical
+GLM-5.3-Flash,DG005_Q3,logical
+GLM-5.3-Flash,DG005_Q4,logical
+GLM-5.3-Flash,DG005_Q5,logical
+GLM-5.3-Flash,DG005_Q6,perceptual
+GLM-5.3-Flash,DG005_Q7,logical
+GLM-5.3-Flash,DG005_Q8,logical
+GLM-5.3-Flash,DG005_Q9,logical
+GLM-5.3-Flash,DG005_Q10,logical
+GLM-5.3-Flash,DG006_Q1,perceptual
+GLM-5.3-Flash,DG006_Q2,logical
+GLM-5.3-Flash,DG006_Q3,logical
+GLM-5.3-Flash,DG006_Q4,perceptual
+GLM-5.3-Flash,DG007_Q2,logical
+GLM-5.3-Flash,DG007_Q4,perceptual
+GLM-5.3-Flash,DG007_Q5,hallucination
+GLM-5.3-Flash,DG008_Q1,logical
+GLM-5.3-Flash,DG008_Q2,perceptual
+GLM-5.3-Flash,DG008_Q3,hallucination
+GLM-5.3-Flash,DG008_Q4,perceptual
+GLM-5.3-Flash,DG008_Q5,perceptual
+GLM-5.3-Flash,DG008_Q6,perceptual
+GLM-5.3-Flash,DG008_Q7,perceptual
+GLM-5.3-Flash,DG008_Q8,perceptual
+GLM-5.3-Flash,DG009_Q1,logical
+GLM-5.3-Flash,DG009_Q7,other
+GLM-5.3-Flash,DG009_Q11,logical
+GLM-5.3-Flash,DG010_Q1,logical
+GLM-5.3-Flash,DG010_Q2,logical
+GLM-5.3-Flash,DG010_Q4,logical
+GLM-5.3-Flash,DG010_Q5,logical
+GLM-5.3-Flash,DG010_Q7,logical
+GLM-5.3-Flash,DG010_Q8,logical
+GLM-5.3-Flash,DG010_Q9,other
+GLM-5.3-Flash,DG010_Q10,logical
+GLM-5.3-Flash,DG010_Q11,logical
+GLM-5.3-Flash,DG010_Q12,logical
+GLM-5.3-Flash,DG011_Q1,logical
+GLM-5.3-Flash,DG011_Q2,logical
+GLM-5.3-Flash,DG011_Q3,logical
+GLM-5.3-Flash,DG011_Q4,logical
+GLM-5.3-Flash,DG011_Q5,other
+GLM-5.3-Flash,DG011_Q7,logical
+GLM-5.3-Flash,DG011_Q8,logical
+GLM-5.3-Flash,DG011_Q9,logical
+GLM-5.3-Flash,DG012_Q1,logical
+GLM-5.3-Flash,DG012_Q3,logical
+GLM-5.3-Flash,DG012_Q4,logical
+GLM-5.3-Flash,DG012_Q6,logical
+GLM-5.3-Flash,DG012_Q8,logical
+GLM-5.3-Flash,DG013_Q3,logical
+GLM-5.3-Flash,DG013_Q11,logical
+GLM-5.3-Flash,DG014_Q2,other
+GLM-5.3-Flash,DG014_Q10,logical
+GLM-5.3-Flash,DG015_Q1,perceptual
+GLM-5.3-Flash,DG015_Q2,logical
+GLM-5.3-Flash,DG015_Q3,logical
+GLM-5.3-Flash,DG015_Q4,logical
+GLM-5.3-Flash,DG015_Q5,logical
+GLM-5.3-Flash,DG015_Q6,logical
+GLM-5.3-Flash,DG015_Q7,logical
+GLM-5.3-Flash,DG016_Q1,logical
+GLM-5.3-Flash,DG016_Q3,perceptual
+GLM-5.3-Flash,DG016_Q4,logical
+GLM-5.3-Flash,DG016_Q6,other
+GLM-5.3-Flash,DG016_Q7,logical
+GLM-5.3-Flash,DG016_Q9,perceptual
+GLM-5.3-Flash,DG017_Q3,logical
+GLM-5.3-Flash,DG017_Q4,logical
+GLM-5.3-Flash,DG017_Q5,logical
+GLM-5.3-Flash,DG017_Q7,logical
+GLM-5.3-Flash,DG018_Q3,other
+GLM-5.3-Flash,DG019_Q4,perceptual
+GLM-5.3-Flash,DG019_Q7,perceptual
+GLM-5.3-Flash,DG020_Q1,logical
+GLM-5.3-Flash,DG020_Q3,logical
+GLM-5.3-Flash,DG020_Q5,logical
+GLM-5.3-Flash,DG020_Q6,logical
+GLM-5.3-Flash,DG020_Q7,perceptual
+GLM-5.3-Flash,DG020_Q8,hallucination
+GLM-5.3-Flash,DG021_Q2,logical
+GLM-5.3-Flash,DG021_Q9,perceptual
+GLM-5.3-Flash,DG022_Q1,logical
+GLM-5.3-Flash,DG022_Q3,logical
+GLM-5.3-Flash,DG022_Q6,logical
+GLM-5.3-Flash,DG022_Q7,logical
+GLM-5.3-Flash,DG023_Q1,logical
+GLM-5.3-Flash,DG023_Q2,logical
+GLM-5.3-Flash,DG023_Q3,logical
+GLM-5.3-Flash,DG023_Q4,logical
+GLM-5.3-Flash,DG023_Q5,logical
+GLM-5.3-Flash,DG023_Q6,logical
+GLM-5.3-Flash,DG023_Q7,logical
+GLM-5.3-Flash,DG023_Q8,logical
+GLM-5.3-Flash,DG023_Q9,logical
+GLM-5.3-Flash,DG023_Q10,hallucination
+GLM-5.3-Flash,DG023_Q11,logical
+GLM-5.3-Flash,DG023_Q14,logical
+GLM-5.3-Flash,DG023_Q15,logical
+GLM-5.3-Flash,DG024_Q4,logical
+GLM-5.3-Flash,DG024_Q7,logical
+GLM-5.3-Flash,DG025_Q1,logical
+GLM-5.3-Flash,DG025_Q4,logical
+GLM-5.3-Flash,DG025_Q6,other
+GLM-5.3-Flash,DG025_Q7,logical
+GLM-5.3-Flash,DG025_Q8,logical
+GLM-5.3-Flash,DG026_Q3,perceptual
+GLM-5.3-Flash,DG026_Q4,logical
+GLM-5.3-Flash,DG026_Q5,logical
+GLM-5.3-Flash,DG026_Q6,logical
+GLM-5.3-Flash,DG026_Q7,logical
+GLM-5.3-Flash,DG026_Q8,logical
+GLM-5.3-Flash,DG027_Q1,perceptual
+GLM-5.3-Flash,DG027_Q2,logical
+GLM-5.3-Flash,DG027_Q3,logical
+GLM-5.3-Flash,DG027_Q4,perceptual
+GLM-5.3-Flash,DG027_Q5,logical
+GLM-5.3-Flash,DG027_Q8,logical
+GLM-5.3-Flash,DG027_Q9,logical
+GLM-5.3-Flash,DG028_Q3,other
+GLM-5.3-Flash,DG029_Q1,logical
+GLM-5.3-Flash,DG029_Q2,hallucination
+GLM-5.3-Flash,DG029_Q3,logical
+GLM-5.3-Flash,DG029_Q4,logical
+GLM-5.3-Flash,DG029_Q5,logical
+GLM-5.3-Flash,DG029_Q6,logical
+GLM-5.3-Flash,DG029_Q7,perceptual
+GLM-5.3-Flash,DG029_Q8,perceptual
+GLM-5.3-Flash,DG030_Q1,logical
+GLM-5.3-Flash,DG030_Q2,logical
+GLM-5.3-Flash,DG030_Q3,logical
+GLM-5.3-Flash,DG030_Q4,logical
+GLM-5.3-Flash,DG030_Q6,logical
+GLM-5.3-Flash,DG031_Q2,logical
+GLM-5.3-Flash,DG031_Q3,logical
+GLM-5.3-Flash,DG032_Q2,perceptual
+GLM-5.3-Flash,DG032_Q5,logical
+GLM-5.3-Flash,DG032_Q7,logical
+GLM-5.3-Flash,DG032_Q8,logical
+GLM-5.3-Flash,DG032_Q9,other
+GLM-5.3-Flash,DG032_Q10,logical
+GLM-5.3-Flash,DG033_Q1,logical
+GLM-5.3-Flash,DG033_Q3,logical
+GLM-5.3-Flash,DG033_Q4,perceptual
+GLM-5.3-Flash,DG033_Q5,logical
+GLM-5.3-Flash,DG033_Q7,perceptual
+GLM-5.3-Flash,DG034_Q5,logical
+GLM-5.3-Flash,DG035_Q3,logical
+GLM-5.3-Flash,DG035_Q7,logical
+GLM-5.3-Flash,DG036_Q5,logical
+GLM-5.3-Flash,DG036_Q6,logical
+GLM-5.3-Flash,DG037_Q1,other
+GLM-5.3-Flash,DG037_Q6,logical
+GLM-5.3-Flash,DG037_Q7,logical
+GLM-5.3-Flash,DG037_Q8,logical
+GLM-5.3-Flash,DG038_Q3,logical
+GLM-5.3-Flash,DG038_Q5,logical
+GLM-5.3-Flash,DG038_Q7,logical
+GLM-5.3-Flash,DG039_Q1,logical
+GLM-5.3-Flash,DG039_Q2,logical
+GLM-5.3-Flash,DG039_Q3,logical
+GLM-5.3-Flash,DG039_Q5,logical
+GLM-5.3-Flash,DG039_Q6,logical
+GLM-5.3-Flash,DG039_Q7,logical
+GLM-5.3-Flash,DG040_Q4,logical
+GLM-5.3-Flash,DG040_Q8,logical
+GLM-5.3-Flash,DG041_Q1,logical
+GLM-5.3-Flash,DG041_Q5,logical
+GLM-5.3-Flash,DG041_Q6,logical
+GLM-5.3-Flash,DG042_Q1,logical
+GLM-5.3-Flash,DG042_Q2,hallucination
+GLM-5.3-Flash,DG042_Q3,logical
+GLM-5.3-Flash,DG042_Q4,logical
+GLM-5.3-Flash,DG042_Q5,perceptual
+GLM-5.3-Flash,DG042_Q6,logical
+GLM-5.3-Flash,DG042_Q7,logical
+GLM-5.3-Flash,DG042_Q8,logical
+GLM-5.3-Flash,DG042_Q9,logical
+GLM-5.3-Flash,DG043_Q1,logical
+GLM-5.3-Flash,DG043_Q2,logical
+GLM-5.3-Flash,DG043_Q4,logical
+GLM-5.3-Flash,DG044_Q3,logical
+GLM-5.3-Flash,DG044_Q5,logical
+GLM-5.3-Flash,DG045_Q1,logical
+GLM-5.3-Flash,DG045_Q2,logical
+GLM-5.3-Flash,DG045_Q3,logical
+GLM-5.3-Flash,DG045_Q6,logical
+GLM-5.3-Flash,DG045_Q7,logical
+GLM-5.3-Flash,DG046_Q1,perceptual
+GLM-5.3-Flash,DG046_Q2,logical
+GLM-5.3-Flash,DG046_Q4,logical
+GLM-5.3-Flash,DG046_Q5,logical
+GLM-5.3-Flash,DG046_Q6,perceptual
+GLM-5.3-Flash,DG046_Q7,perceptual
+GLM-5.3-Flash,DG047_Q1,logical
+GLM-5.3-Flash,DG047_Q3,logical
+GLM-5.3-Flash,DG047_Q4,perceptual
+GLM-5.3-Flash,DG047_Q5,perceptual
+GLM-5.3-Flash,DG047_Q6,logical
+GLM-5.3-Flash,DG047_Q7,logical
+GLM-5.3-Flash,DG048_Q7,logical
+GLM-5.3-Flash,DG048_Q8,logical
+GLM-5.3-Flash,DG049_Q1,perceptual
+GLM-5.3-Flash,DG049_Q10,logical
+GLM-5.3-Flash,DG050_Q5,other
+GLM-5.3-Flash,DG050_Q10,logical
+GLM-5.3-Flash,DG051_Q1,logical
+GLM-5.3-Flash,DG051_Q3,logical
+GLM-5.3-Flash,DG051_Q5,logical
+GLM-5.3-Flash,DG051_Q6,logical
+GLM-5.3-Flash,DG051_Q7,hallucination
+GLM-5.3-Flash,DG051_Q8,logical
+GLM-5.3-Flash,DG052_Q1,perceptual
+GLM-5.3-Flash,DG052_Q3,logical
+GLM-5.3-Flash,DG052_Q5,perceptual
+GLM-5.3-Flash,DG052_Q6,perceptual
+GLM-5.3-Flash,DG053_Q1,perceptual
+GLM-5.3-Flash,DG053_Q5,logical
+GLM-5.3-Flash,DG053_Q8,logical
+GLM-5.3-Flash,DG054_Q5,logical
+GLM-5.3-Flash,DG054_Q6,perceptual
+GLM-5.3-Flash,DG054_Q10,logical
+GLM-5.3-Flash,DG055_Q1,logical
+GLM-5.3-Flash,DG055_Q3,logical
+GLM-5.3-Flash,DG055_Q4,logical
+GLM-5.3-Flash,DG056_Q3,logical
+GLM-5.3-Flash,DG056_Q5,logical
+GLM-5.3-Flash,DG056_Q8,logical
+GLM-5.3-Flash,DG057_Q3,other
+GLM-5.3-Flash,DG057_Q7,logical
+GLM-5.3-Flash,DG058_Q1,logical
+GLM-5.3-Flash,DG058_Q3,perceptual
+GLM-5.3-Flash,DG058_Q4,other
+GLM-5.3-Flash,DG058_Q5,perceptual
+GLM-5.3-Flash,DG058_Q6,logical
+GLM-5.3-Flash,DG058_Q7,perceptual
+GLM-5.3-Flash,DG059_Q2,logical
+GLM-5.3-Flash,DG059_Q3,perceptual
+GLM-5.3-Flash,DG059_Q5,logical
+GLM-5.3-Flash,DG059_Q8,perceptual
+GLM-5.3-Flash,DG060_Q1,logical
+GLM-5.3-Flash,DG060_Q2,logical
+GLM-5.3-Flash,DG060_Q4,logical
+GLM-5.3-Flash,DG060_Q5,perceptual
+GLM-5.3-Flash,DG060_Q6,perceptual
+GLM-5.3-Flash,DG060_Q7,perceptual
+GLM-5.3-Flash,DG060_Q8,logical
+GLM-5.3-Flash,DG061_Q1,logical
+GLM-5.3-Flash,DG061_Q2,logical
+GLM-5.3-Flash,DG061_Q3,logical
+GLM-5.3-Flash,DG061_Q6,logical
+GLM-5.3-Flash,DG061_Q7,logical
+GLM-5.3-Flash,DG061_Q9,other
+GLM-5.3-Flash,DG062_Q5,logical
+GLM-5.3-Flash,DG063_Q3,logical
+GLM-5.3-Flash,DG063_Q4,logical
+GLM-5.3-Flash,DG063_Q5,perceptual
+GLM-5.3-Flash,DG063_Q6,logical
+GLM-5.3-Flash,DG063_Q7,logical
+GLM-5.3-Flash,DG064_Q1,perceptual
+GLM-5.3-Flash,DG064_Q2,logical
+GLM-5.3-Flash,DG064_Q3,logical
+GLM-5.3-Flash,DG064_Q4,logical
+GLM-5.3-Flash,DG064_Q5,logical
+GLM-5.3-Flash,DG065_Q1,logical
+GLM-5.3-Flash,DG065_Q2,logical
+GLM-5.3-Flash,DG065_Q3,logical
+GLM-5.3-Flash,DG065_Q4,logical
+GLM-5.3-Flash,DG066_Q1,perceptual
+GLM-5.3-Flash,DG066_Q2,logical
+GLM-5.3-Flash,DG066_Q3,logical
+GLM-5.3-Flash,DG066_Q4,logical
+GLM-5.3-Flash,DG066_Q6,logical
+GLM-5.3-Flash,DG067_Q2,hallucination
+GLM-5.3-Flash,DG067_Q3,logical
+GLM-5.3-Flash,DG067_Q4,logical
+GLM-5.3-Flash,DG067_Q5,logical
+GLM-5.3-Flash,DG067_Q6,logical
+GLM-5.3-Flash,DG067_Q8,hallucination
+GLM-5.3-Flash,DG068_Q1,logical
+GLM-5.3-Flash,DG068_Q4,logical
+GLM-5.3-Flash,DG068_Q5,perceptual
+GLM-5.3-Flash,DG068_Q6,logical
+GLM-5.3-Flash,DG069_Q1,other
+GLM-5.3-Flash,DG069_Q2,logical
+GLM-5.3-Flash,DG069_Q3,perceptual
+GLM-5.3-Flash,DG069_Q4,perceptual
+GLM-5.3-Flash,DG070_Q3,logical
+GLM-5.3-Flash,DG070_Q4,logical
+GLM-5.3-Flash,DG070_Q6,logical
+GLM-5.3-Flash,DG071_Q2,perceptual
+GLM-5.3-Flash,DG071_Q4,logical
+GLM-5.3-Flash,DG071_Q5,logical
+GLM-5.3-Flash,DG072_Q1,logical
+GLM-5.3-Flash,DG072_Q3,logical
+GLM-5.3-Flash,DG072_Q4,logical
+GLM-5.3-Flash,DG072_Q5,other
+GLM-5.3-Flash,DG072_Q6,logical
+GLM-5.3-Flash,DG073_Q1,logical
+GLM-5.3-Flash,DG073_Q2,logical
+GLM-5.3-Flash,DG073_Q3,logical
+GLM-5.3-Flash,DG073_Q4,logical
+GLM-5.3-Flash,DG073_Q5,hallucination
+GLM-5.3-Flash,DG073_Q6,logical
+GLM-5.3-Flash,DG073_Q7,logical
+GLM-5.3-Flash,DG074_Q1,logical
+GLM-5.3-Flash,DG074_Q2,logical
+GLM-5.3-Flash,DG074_Q3,perceptual
+GLM-5.3-Flash,DG074_Q4,logical
+GLM-5.3-Flash,DG074_Q5,logical
+GLM-5.3-Flash,DG074_Q6,perceptual
+GLM-5.3-Flash,DG075_Q1,logical
+GLM-5.3-Flash,DG075_Q2,perceptual
+GLM-5.3-Flash,DG075_Q4,perceptual
+GLM-5.3-Flash,DG075_Q6,logical
+GLM-5.3-Flash,DG076_Q1,logical
+GLM-5.3-Flash,DG076_Q2,logical
+GLM-5.3-Flash,DG076_Q3,logical
+GLM-5.3-Flash,DG076_Q4,logical
+GLM-5.3-Flash,DG076_Q5,logical
+GLM-5.3-Flash,DG076_Q6,logical
+GLM-5.3-Flash,DG077_Q2,hallucination
+GLM-5.3-Flash,DG077_Q3,hallucination
+GLM-5.3-Flash,DG077_Q4,logical
+GLM-5.3-Flash,DG077_Q7,logical
+GLM-5.3-Flash,DG077_Q8,logical
+GLM-5.3-Flash,DG078_Q1,logical
+GLM-5.3-Flash,DG078_Q6,logical
+GLM-5.3-Flash,DG079_Q1,logical
+GLM-5.3-Flash,DG079_Q2,logical
+GLM-5.3-Flash,DG080_Q3,logical
+GLM-5.3-Flash,DG080_Q4,logical
+GLM-5.3-Flash,DG080_Q8,other
+GLM-5.3-Flash,DG081_Q4,logical
+GLM-5.3-Flash,DG082_Q2,logical
+GLM-5.3-Flash,DG082_Q3,other
+GLM-5.3-Flash,DG082_Q4,logical
+GLM-5.3-Flash,DG083_Q1,logical
+GLM-5.3-Flash,DG083_Q2,logical
+GLM-5.3-Flash,DG083_Q3,perceptual
+GLM-5.3-Flash,DG083_Q4,logical
+GLM-5.3-Flash,DG083_Q5,logical
+GLM-5.3-Flash,DG083_Q6,logical
+GLM-5.3-Flash,DG083_Q7,logical
+GLM-5.3-Flash,DG084_Q1,logical
+GLM-5.3-Flash,DG084_Q2,perceptual
+GLM-5.3-Flash,DG084_Q4,logical
+GLM-5.3-Flash,DG085_Q1,logical
+GLM-5.3-Flash,DG085_Q2,logical
+GLM-5.3-Flash,DG085_Q3,logical
+GLM-5.3-Flash,DG085_Q4,perceptual
+GLM-5.3-Flash,DG085_Q5,logical
+GLM-5.3-Flash,DG085_Q6,logical
+GLM-5.3-Flash,DG086_Q1,logical
+GLM-5.3-Flash,DG086_Q2,other
+GLM-5.3-Flash,DG086_Q3,perceptual
+GLM-5.3-Flash,DG086_Q4,logical
+GLM-5.3-Flash,DG086_Q5,logical
+GLM-5.3-Flash,DG086_Q6,logical
+GLM-5.3-Flash,DG086_Q7,perceptual
+GLM-5.3-Flash,DG087_Q1,logical
+GLM-5.3-Flash,DG087_Q3,other
+GLM-5.3-Flash,DG088_Q1,logical
+GLM-5.3-Flash,DG088_Q2,logical
+GLM-5.3-Flash,DG088_Q3,other
+GLM-5.3-Flash,DG088_Q4,logical
+GLM-5.3-Flash,DG088_Q5,logical
+GLM-5.3-Flash,DG088_Q6,other
+GLM-5.3-Flash,DG089_Q2,other
+GLM-5.3-Flash,DG089_Q4,logical
+GLM-5.3-Flash,DG090_Q1,hallucination
+GLM-5.3-Flash,DG090_Q2,logical
+GLM-5.3-Flash,DG090_Q3,logical
+GLM-5.3-Flash,DG090_Q4,logical
+GLM-5.3-Flash,DG090_Q5,logical
+GLM-5.3-Flash,DG090_Q6,logical
+GLM-5.3-Flash,DG091_Q1,perceptual
+GLM-5.3-Flash,DG091_Q2,logical
+GLM-5.3-Flash,DG091_Q3,logical
+GLM-5.3-Flash,DG091_Q5,other
+GLM-5.3-Flash,DG092_Q2,logical
+GLM-5.3-Flash,DG092_Q5,other
+GLM-5.3-Flash,DG093_Q4,logical
+GLM-5.3-Flash,DG093_Q5,logical
+GLM-5.3-Flash,DG094_Q4,logical
+GLM-5.3-Flash,DG094_Q6,other
+GLM-5.3-Flash,DG095_Q3,logical
+GLM-5.3-Flash,DG095_Q6,logical
+GLM-5.3-Flash,DG095_Q7,other
+GLM-5.3-Flash,DG096_Q7,perceptual
+GLM-5.3-Flash,DG096_Q8,logical
+GLM-5.3-Flash,DG097_Q5,perceptual
+GLM-5.3-Flash,DG098_Q1,logical
+GLM-5.3-Flash,DG098_Q2,other
+GLM-5.3-Flash,DG098_Q4,logical
+GLM-5.3-Flash,DG098_Q5,perceptual
+GLM-5.3-Flash,DG098_Q6,logical
+GLM-5.3-Flash,DG099_Q2,logical
+GLM-5.3-Flash,DG099_Q3,logical
+GLM-5.3-Flash,DG100_Q1,other
+GLM-5.3-Flash,DG100_Q5,perceptual
+GLM-5.3-Flash,DG102_Q1,logical
+GLM-5.3-Flash,DG102_Q8,logical
+GLM-5.3-Flash,DG103_Q2,logical
+GLM-5.3-Flash,DG104_Q7,perceptual
+GLM-5.3-Flash,DG104_Q8,logical
+GLM-5.3-Flash,DG105_Q7,logical
+GLM-5.3-Flash,DG106_Q3,logical
+GLM-5.3-Flash,DG106_Q4,logical
+GLM-5.3-Flash,DG106_Q6,logical
+GLM-5.3-Flash,DG107_Q4,other
+GLM-5.3-Flash,DG107_Q6,logical
+GLM-5.3-Flash,DG107_Q8,logical
+GLM-5.3-Flash,DG108_Q6,logical
+GLM-5.3-Flash,DG108_Q8,logical
+GLM-5.3-Flash,DG109_Q2,logical
+GLM-5.3-Flash,DG109_Q5,logical
+GLM-5.3-Flash,DG110_Q2,logical
+GLM-5.3-Flash,DG110_Q3,logical
+GLM-5.3-Flash,DG110_Q4,logical
+GLM-5.3-Flash,DG110_Q6,perceptual
+GLM-5.3-Flash,DG111_Q4,logical
+GLM-5.3-Flash,DG112_Q1,logical
+GLM-5.3-Flash,DG112_Q2,logical
+GLM-5.3-Flash,DG112_Q4,logical
+GLM-5.3-Flash,DG112_Q5,logical
+GLM-5.3-Flash,DG112_Q8,logical
+GLM-5.3-Flash,DG113_Q1,other
+GLM-5.3-Flash,DG113_Q3,logical
+GLM-5.3-Flash,DG113_Q5,perceptual
+GLM-5.3-Flash,DG113_Q6,other
+GLM-5.3-Flash,DG113_Q8,perceptual
+GLM-5.3-Flash,DG114_Q1,logical
+GLM-5.3-Flash,DG114_Q2,perceptual
+GLM-5.3-Flash,DG114_Q8,logical
+GLM-5.3-Flash,DG115_Q1,logical
+GLM-5.3-Flash,DG115_Q3,logical
+GLM-5.3-Flash,DG115_Q4,logical
+GLM-5.3-Flash,DG115_Q5,logical
+GLM-5.3-Flash,DG115_Q6,logical
+GLM-5.3-Flash,DG115_Q7,logical
+GLM-5.3-Flash,DG115_Q8,logical
+GLM-5.3-Flash,DG116_Q2,other
+GLM-5.3-Flash,DG116_Q3,logical
+GLM-5.3-Flash,DG116_Q5,logical
+GLM-5.3-Flash,DG116_Q6,other
+GLM-5.3-Flash,DG116_Q7,other
+GLM-5.3-Flash,DG117_Q2,perceptual
+GLM-5.3-Flash,DG117_Q3,logical
+GLM-5.3-Flash,DG117_Q8,logical
+GLM-5.3-Flash,DG118_Q5,logical
+GLM-5.3-Flash,DG118_Q6,logical
+GLM-5.3-Flash,DG118_Q7,logical
+GLM-5.3-Flash,DG118_Q8,logical
+GLM-5.3-Flash,DG119_Q1,logical
+GLM-5.3-Flash,DG119_Q2,logical
+GLM-5.3-Flash,DG119_Q3,logical
+GLM-5.3-Flash,DG119_Q4,logical
+GLM-5.3-Flash,DG119_Q7,logical
+GLM-5.3-Flash,DG119_Q8,logical
+GLM-5.3-Flash,DG120_Q5,perceptual
+GLM-5.3-Flash,DG120_Q6,perceptual
+GLM-5.3-Flash,DG120_Q8,logical
+MiMo-V2.6-Pro,DG001_Q1,logical
+MiMo-V2.6-Pro,DG001_Q2,logical
+MiMo-V2.6-Pro,DG001_Q3,logical
+MiMo-V2.6-Pro,DG001_Q4,logical
+MiMo-V2.6-Pro,DG001_Q5,hallucination
+MiMo-V2.6-Pro,DG001_Q6,logical
+MiMo-V2.6-Pro,DG002_Q1,logical
+MiMo-V2.6-Pro,DG002_Q3,other
+MiMo-V2.6-Pro,DG002_Q5,logical
+MiMo-V2.6-Pro,DG002_Q6,perceptual
+MiMo-V2.6-Pro,DG004_Q5,logical
+MiMo-V2.6-Pro,DG005_Q1,logical
+MiMo-V2.6-Pro,DG005_Q2,logical
+MiMo-V2.6-Pro,DG005_Q3,other
+MiMo-V2.6-Pro,DG005_Q4,logical
+MiMo-V2.6-Pro,DG005_Q5,logical
+MiMo-V2.6-Pro,DG005_Q6,other
+MiMo-V2.6-Pro,DG005_Q7,logical
+MiMo-V2.6-Pro,DG005_Q9,other
+MiMo-V2.6-Pro,DG005_Q10,logical
+MiMo-V2.6-Pro,DG006_Q1,perceptual
+MiMo-V2.6-Pro,DG006_Q2,perceptual
+MiMo-V2.6-Pro,DG006_Q3,logical
+MiMo-V2.6-Pro,DG006_Q4,perceptual
+MiMo-V2.6-Pro,DG006_Q6,perceptual
+MiMo-V2.6-Pro,DG007_Q2,logical
+MiMo-V2.6-Pro,DG007_Q4,other
+MiMo-V2.6-Pro,DG007_Q5,other
+MiMo-V2.6-Pro,DG007_Q7,logical
+MiMo-V2.6-Pro,DG008_Q3,logical
+MiMo-V2.6-Pro,DG008_Q4,logical
+MiMo-V2.6-Pro,DG008_Q7,perceptual
+MiMo-V2.6-Pro,DG008_Q8,logical
+MiMo-V2.6-Pro,DG009_Q1,other
+MiMo-V2.6-Pro,DG009_Q7,logical
+MiMo-V2.6-Pro,DG010_Q1,logical
+MiMo-V2.6-Pro,DG010_Q3,logical
+MiMo-V2.6-Pro,DG010_Q4,logical
+MiMo-V2.6-Pro,DG010_Q5,logical
+MiMo-V2.6-Pro,DG010_Q7,logical
+MiMo-V2.6-Pro,DG010_Q8,logical
+MiMo-V2.6-Pro,DG010_Q9,other
+MiMo-V2.6-Pro,DG010_Q10,other
+MiMo-V2.6-Pro,DG010_Q11,perceptual
+MiMo-V2.6-Pro,DG010_Q12,perceptual
+MiMo-V2.6-Pro,DG011_Q1,other
+MiMo-V2.6-Pro,DG011_Q2,perceptual
+MiMo-V2.6-Pro,DG011_Q3,logical
+MiMo-V2.6-Pro,DG011_Q4,logical
+MiMo-V2.6-Pro,DG011_Q5,hallucination
+MiMo-V2.6-Pro,DG011_Q6,logical
+MiMo-V2.6-Pro,DG011_Q7,hallucination
+MiMo-V2.6-Pro,DG011_Q8,hallucination
+MiMo-V2.6-Pro,DG011_Q9,logical
+MiMo-V2.6-Pro,DG012_Q1,logical
+MiMo-V2.6-Pro,DG012_Q2,logical
+MiMo-V2.6-Pro,DG012_Q3,logical
+MiMo-V2.6-Pro,DG012_Q4,other
+MiMo-V2.6-Pro,DG012_Q5,logical
+MiMo-V2.6-Pro,DG012_Q9,logical
+MiMo-V2.6-Pro,DG013_Q3,logical
+MiMo-V2.6-Pro,DG013_Q4,logical
+MiMo-V2.6-Pro,DG013_Q6,logical
+MiMo-V2.6-Pro,DG013_Q11,logical
+MiMo-V2.6-Pro,DG014_Q1,logical
+MiMo-V2.6-Pro,DG014_Q2,logical
+MiMo-V2.6-Pro,DG014_Q3,logical
+MiMo-V2.6-Pro,DG014_Q5,perceptual
+MiMo-V2.6-Pro,DG015_Q1,logical
+MiMo-V2.6-Pro,DG015_Q2,logical
+MiMo-V2.6-Pro,DG015_Q3,logical
+MiMo-V2.6-Pro,DG015_Q4,logical
+MiMo-V2.6-Pro,DG015_Q5,logical
+MiMo-V2.6-Pro,DG015_Q6,other
+MiMo-V2.6-Pro,DG015_Q7,other
+MiMo-V2.6-Pro,DG016_Q1,other
+MiMo-V2.6-Pro,DG016_Q3,perceptual
+MiMo-V2.6-Pro,DG016_Q6,logical
+MiMo-V2.6-Pro,DG017_Q4,other
+MiMo-V2.6-Pro,DG017_Q5,logical
+MiMo-V2.6-Pro,DG017_Q6,logical
+MiMo-V2.6-Pro,DG017_Q7,logical
+MiMo-V2.6-Pro,DG017_Q8,logical
+MiMo-V2.6-Pro,DG018_Q3,other
+MiMo-V2.6-Pro,DG018_Q6,other
+MiMo-V2.6-Pro,DG019_Q2,logical
+MiMo-V2.6-Pro,DG019_Q4,logical
+MiMo-V2.6-Pro,DG019_Q7,logical
+MiMo-V2.6-Pro,DG020_Q1,logical
+MiMo-V2.6-Pro,DG020_Q5,logical
+MiMo-V2.6-Pro,DG020_Q6,other
+MiMo-V2.6-Pro,DG020_Q8,logical
+MiMo-V2.6-Pro,DG021_Q1,hallucination
+MiMo-V2.6-Pro,DG021_Q2,perceptual
+MiMo-V2.6-Pro,DG021_Q3,other
+MiMo-V2.6-Pro,DG021_Q5,perceptual
+MiMo-V2.6-Pro,DG021_Q7,logical
+MiMo-V2.6-Pro,DG021_Q8,hallucination
+MiMo-V2.6-Pro,DG021_Q9,perceptual
+MiMo-V2.6-Pro,DG022_Q1,logical
+MiMo-V2.6-Pro,DG022_Q5,logical
+MiMo-V2.6-Pro,DG023_Q1,logical
+MiMo-V2.6-Pro,DG023_Q2,hallucination
+MiMo-V2.6-Pro,DG023_Q3,other
+MiMo-V2.6-Pro,DG023_Q4,logical
+MiMo-V2.6-Pro,DG023_Q5,logical
+MiMo-V2.6-Pro,DG023_Q6,perceptual
+MiMo-V2.6-Pro,DG023_Q7,logical
+MiMo-V2.6-Pro,DG023_Q8,logical
+MiMo-V2.6-Pro,DG023_Q9,logical
+MiMo-V2.6-Pro,DG023_Q10,logical
+MiMo-V2.6-Pro,DG023_Q11,logical
+MiMo-V2.6-Pro,DG023_Q13,logical
+MiMo-V2.6-Pro,DG023_Q14,other
+MiMo-V2.6-Pro,DG023_Q15,logical
+MiMo-V2.6-Pro,DG024_Q1,logical
+MiMo-V2.6-Pro,DG024_Q2,other
+MiMo-V2.6-Pro,DG024_Q5,hallucination
+MiMo-V2.6-Pro,DG024_Q7,logical
+MiMo-V2.6-Pro,DG025_Q1,perceptual
+MiMo-V2.6-Pro,DG025_Q2,other
+MiMo-V2.6-Pro,DG025_Q4,other
+MiMo-V2.6-Pro,DG025_Q6,logical
+MiMo-V2.6-Pro,DG025_Q8,other
+MiMo-V2.6-Pro,DG026_Q1,hallucination
+MiMo-V2.6-Pro,DG026_Q2,logical
+MiMo-V2.6-Pro,DG026_Q3,perceptual
+MiMo-V2.6-Pro,DG026_Q4,logical
+MiMo-V2.6-Pro,DG026_Q5,logical
+MiMo-V2.6-Pro,DG026_Q7,logical
+MiMo-V2.6-Pro,DG026_Q8,other
+MiMo-V2.6-Pro,DG027_Q1,logical
+MiMo-V2.6-Pro,DG027_Q2,logical
+MiMo-V2.6-Pro,DG027_Q3,logical
+MiMo-V2.6-Pro,DG027_Q4,perceptual
+MiMo-V2.6-Pro,DG027_Q5,logical
+MiMo-V2.6-Pro,DG027_Q9,logical
+MiMo-V2.6-Pro,DG028_Q3,perceptual
+MiMo-V2.6-Pro,DG029_Q1,other
+MiMo-V2.6-Pro,DG029_Q2,logical
+MiMo-V2.6-Pro,DG029_Q3,logical
+MiMo-V2.6-Pro,DG029_Q4,other
+MiMo-V2.6-Pro,DG029_Q5,logical
+MiMo-V2.6-Pro,DG029_Q6,other
+MiMo-V2.6-Pro,DG029_Q7,logical
+MiMo-V2.6-Pro,DG029_Q8,other
+MiMo-V2.6-Pro,DG030_Q1,other
+MiMo-V2.6-Pro,DG030_Q6,logical
+MiMo-V2.6-Pro,DG030_Q8,other
+MiMo-V2.6-Pro,DG031_Q5,logical
+MiMo-V2.6-Pro,DG032_Q2,logical
+MiMo-V2.6-Pro,DG032_Q3,other
+MiMo-V2.6-Pro,DG032_Q5,perceptual
+MiMo-V2.6-Pro,DG032_Q7,logical
+MiMo-V2.6-Pro,DG032_Q8,other
+MiMo-V2.6-Pro,DG032_Q9,logical
+MiMo-V2.6-Pro,DG032_Q10,logical
+MiMo-V2.6-Pro,DG033_Q1,other
+MiMo-V2.6-Pro,DG033_Q2,logical
+MiMo-V2.6-Pro,DG033_Q5,perceptual
+MiMo-V2.6-Pro,DG034_Q1,logical
+MiMo-V2.6-Pro,DG034_Q4,logical
+MiMo-V2.6-Pro,DG035_Q3,logical
+MiMo-V2.6-Pro,DG035_Q7,logical
+MiMo-V2.6-Pro,DG035_Q8,other
+MiMo-V2.6-Pro,DG036_Q1,other
+MiMo-V2.6-Pro,DG036_Q2,logical
+MiMo-V2.6-Pro,DG036_Q4,other
+MiMo-V2.6-Pro,DG036_Q5,other
+MiMo-V2.6-Pro,DG036_Q7,logical
+MiMo-V2.6-Pro,DG037_Q1,logical
+MiMo-V2.6-Pro,DG037_Q3,logical
+MiMo-V2.6-Pro,DG037_Q6,logical
+MiMo-V2.6-Pro,DG037_Q7,logical
+MiMo-V2.6-Pro,DG037_Q8,logical
+MiMo-V2.6-Pro,DG038_Q2,perceptual
+MiMo-V2.6-Pro,DG038_Q3,logical
+MiMo-V2.6-Pro,DG038_Q4,logical
+MiMo-V2.6-Pro,DG038_Q6,logical
+MiMo-V2.6-Pro,DG039_Q1,logical
+MiMo-V2.6-Pro,DG039_Q2,logical
+MiMo-V2.6-Pro,DG039_Q3,logical
+MiMo-V2.6-Pro,DG039_Q5,logical
+MiMo-V2.6-Pro,DG039_Q6,logical
+MiMo-V2.6-Pro,DG039_Q7,other
+MiMo-V2.6-Pro,DG039_Q8,other
+MiMo-V2.6-Pro,DG040_Q1,perceptual
+MiMo-V2.6-Pro,DG040_Q4,logical
+MiMo-V2.6-Pro,DG040_Q8,logical
+MiMo-V2.6-Pro,DG041_Q1,logical
+MiMo-V2.6-Pro,DG041_Q2,perceptual
+MiMo-V2.6-Pro,DG041_Q5,logical
+MiMo-V2.6-Pro,DG041_Q6,logical
+MiMo-V2.6-Pro,DG042_Q1,logical
+MiMo-V2.6-Pro,DG042_Q2,logical
+MiMo-V2.6-Pro,DG042_Q3,logical
+MiMo-V2.6-Pro,DG042_Q4,other
+MiMo-V2.6-Pro,DG042_Q5,logical
+MiMo-V2.6-Pro,DG042_Q6,logical
+MiMo-V2.6-Pro,DG042_Q7,logical
+MiMo-V2.6-Pro,DG042_Q8,logical
+MiMo-V2.6-Pro,DG043_Q1,logical
+MiMo-V2.6-Pro,DG043_Q2,logical
+MiMo-V2.6-Pro,DG043_Q3,logical
+MiMo-V2.6-Pro,DG043_Q4,logical
+MiMo-V2.6-Pro,DG044_Q3,logical
+MiMo-V2.6-Pro,DG044_Q6,logical
+MiMo-V2.6-Pro,DG045_Q2,logical
+MiMo-V2.6-Pro,DG045_Q3,logical
+MiMo-V2.6-Pro,DG045_Q4,logical
+MiMo-V2.6-Pro,DG045_Q8,other
+MiMo-V2.6-Pro,DG046_Q1,perceptual
+MiMo-V2.6-Pro,DG046_Q2,logical
+MiMo-V2.6-Pro,DG046_Q4,logical
+MiMo-V2.6-Pro,DG046_Q5,logical
+MiMo-V2.6-Pro,DG046_Q6,perceptual
+MiMo-V2.6-Pro,DG046_Q8,perceptual
+MiMo-V2.6-Pro,DG047_Q1,logical
+MiMo-V2.6-Pro,DG047_Q5,hallucination
+MiMo-V2.6-Pro,DG047_Q9,perceptual
+MiMo-V2.6-Pro,DG049_Q2,logical
+MiMo-V2.6-Pro,DG049_Q6,logical
+MiMo-V2.6-Pro,DG049_Q9,perceptual
+MiMo-V2.6-Pro,DG050_Q3,perceptual
+MiMo-V2.6-Pro,DG050_Q4,perceptual
+MiMo-V2.6-Pro,DG050_Q5,perceptual
+MiMo-V2.6-Pro,DG050_Q7,logical
+MiMo-V2.6-Pro,DG051_Q3,logical
+MiMo-V2.6-Pro,DG051_Q5,logical
+MiMo-V2.6-Pro,DG051_Q6,logical
+MiMo-V2.6-Pro,DG052_Q1,other
+MiMo-V2.6-Pro,DG052_Q5,perceptual
+MiMo-V2.6-Pro,DG052_Q6,logical
+MiMo-V2.6-Pro,DG052_Q7,logical
+MiMo-V2.6-Pro,DG052_Q8,other
+MiMo-V2.6-Pro,DG053_Q1,logical
+MiMo-V2.6-Pro,DG053_Q5,perceptual
+MiMo-V2.6-Pro,DG054_Q6,perceptual
+MiMo-V2.6-Pro,DG054_Q8,logical
+MiMo-V2.6-Pro,DG055_Q1,other
+MiMo-V2.6-Pro,DG056_Q1,other
+MiMo-V2.6-Pro,DG056_Q3,logical
+MiMo-V2.6-Pro,DG056_Q5,logical
+MiMo-V2.6-Pro,DG056_Q8,other
+MiMo-V2.6-Pro,DG057_Q1,other
+MiMo-V2.6-Pro,DG057_Q5,other
+MiMo-V2.6-Pro,DG057_Q7,other
+MiMo-V2.6-Pro,DG058_Q1,logical
+MiMo-V2.6-Pro,DG058_Q5,perceptual
+MiMo-V2.6-Pro,DG058_Q6,logical
+MiMo-V2.6-Pro,DG058_Q7,perceptual
+MiMo-V2.6-Pro,DG058_Q8,logical
+MiMo-V2.6-Pro,DG059_Q3,other
+MiMo-V2.6-Pro,DG059_Q8,logical
+MiMo-V2.6-Pro,DG060_Q1,logical
+MiMo-V2.6-Pro,DG060_Q2,logical
+MiMo-V2.6-Pro,DG060_Q4,logical
+MiMo-V2.6-Pro,DG060_Q5,logical
+MiMo-V2.6-Pro,DG060_Q7,perceptual
+MiMo-V2.6-Pro,DG060_Q8,perceptual
+MiMo-V2.6-Pro,DG061_Q2,perceptual
+MiMo-V2.6-Pro,DG061_Q5,logical
+MiMo-V2.6-Pro,DG061_Q6,logical
+MiMo-V2.6-Pro,DG061_Q7,logical
+MiMo-V2.6-Pro,DG061_Q9,logical
+MiMo-V2.6-Pro,DG062_Q5,logical
+MiMo-V2.6-Pro,DG063_Q2,other
+MiMo-V2.6-Pro,DG063_Q3,logical
+MiMo-V2.6-Pro,DG063_Q4,perceptual
+MiMo-V2.6-Pro,DG063_Q5,perceptual
+MiMo-V2.6-Pro,DG063_Q6,perceptual
+MiMo-V2.6-Pro,DG063_Q7,perceptual
+MiMo-V2.6-Pro,DG064_Q1,perceptual
+MiMo-V2.6-Pro,DG064_Q2,logical
+MiMo-V2.6-Pro,DG064_Q4,logical
+MiMo-V2.6-Pro,DG065_Q3,logical
+MiMo-V2.6-Pro,DG065_Q4,logical
+MiMo-V2.6-Pro,DG065_Q6,logical
+MiMo-V2.6-Pro,DG066_Q2,logical
+MiMo-V2.6-Pro,DG066_Q3,logical
+MiMo-V2.6-Pro,DG066_Q4,perceptual
+MiMo-V2.6-Pro,DG066_Q6,logical
+MiMo-V2.6-Pro,DG067_Q2,hallucination
+MiMo-V2.6-Pro,DG067_Q3,perceptual
+MiMo-V2.6-Pro,DG067_Q4,other
+MiMo-V2.6-Pro,DG067_Q5,logical
+MiMo-V2.6-Pro,DG067_Q6,perceptual
+MiMo-V2.6-Pro,DG067_Q7,logical
+MiMo-V2.6-Pro,DG067_Q8,perceptual
+MiMo-V2.6-Pro,DG068_Q1,logical
+MiMo-V2.6-Pro,DG068_Q3,logical
+MiMo-V2.6-Pro,DG068_Q4,logical
+MiMo-V2.6-Pro,DG068_Q5,perceptual
+MiMo-V2.6-Pro,DG068_Q6,logical
+MiMo-V2.6-Pro,DG069_Q1,logical
+MiMo-V2.6-Pro,DG069_Q2,logical
+MiMo-V2.6-Pro,DG069_Q3,other
+MiMo-V2.6-Pro,DG069_Q4,logical
+MiMo-V2.6-Pro,DG069_Q6,logical
+MiMo-V2.6-Pro,DG070_Q3,logical
+MiMo-V2.6-Pro,DG070_Q5,logical
+MiMo-V2.6-Pro,DG070_Q6,perceptual
+MiMo-V2.6-Pro,DG071_Q2,other
+MiMo-V2.6-Pro,DG071_Q6,logical
+MiMo-V2.6-Pro,DG072_Q1,other
+MiMo-V2.6-Pro,DG072_Q3,logical
+MiMo-V2.6-Pro,DG072_Q4,logical
+MiMo-V2.6-Pro,DG072_Q5,logical
+MiMo-V2.6-Pro,DG072_Q6,perceptual
+MiMo-V2.6-Pro,DG073_Q1,perceptual
+MiMo-V2.6-Pro,DG073_Q2,other
+MiMo-V2.6-Pro,DG073_Q3,logical
+MiMo-V2.6-Pro,DG073_Q4,perceptual
+MiMo-V2.6-Pro,DG073_Q5,logical
+MiMo-V2.6-Pro,DG073_Q7,logical
+MiMo-V2.6-Pro,DG074_Q1,logical
+MiMo-V2.6-Pro,DG074_Q2,logical
+MiMo-V2.6-Pro,DG074_Q4,logical
+MiMo-V2.6-Pro,DG074_Q5,logical
+MiMo-V2.6-Pro,DG074_Q6,perceptual
+MiMo-V2.6-Pro,DG075_Q1,logical
+MiMo-V2.6-Pro,DG075_Q2,perceptual
+MiMo-V2.6-Pro,DG075_Q4,logical
+MiMo-V2.6-Pro,DG075_Q5,logical
+MiMo-V2.6-Pro,DG075_Q6,logical
+MiMo-V2.6-Pro,DG076_Q1,other
+MiMo-V2.6-Pro,DG076_Q2,other
+MiMo-V2.6-Pro,DG076_Q3,logical
+MiMo-V2.6-Pro,DG076_Q4,other
+MiMo-V2.6-Pro,DG076_Q5,logical
+MiMo-V2.6-Pro,DG076_Q6,other
+MiMo-V2.6-Pro,DG077_Q1,other
+MiMo-V2.6-Pro,DG077_Q2,logical
+MiMo-V2.6-Pro,DG077_Q3,logical
+MiMo-V2.6-Pro,DG077_Q4,other
+MiMo-V2.6-Pro,DG077_Q5,other
+MiMo-V2.6-Pro,DG077_Q6,logical
+MiMo-V2.6-Pro,DG077_Q7,logical
+MiMo-V2.6-Pro,DG077_Q8,logical
+MiMo-V2.6-Pro,DG078_Q1,logical
+MiMo-V2.6-Pro,DG078_Q4,other
+MiMo-V2.6-Pro,DG079_Q2,logical
+MiMo-V2.6-Pro,DG080_Q2,logical
+MiMo-V2.6-Pro,DG080_Q3,other
+MiMo-V2.6-Pro,DG080_Q4,logical
+MiMo-V2.6-Pro,DG081_Q4,logical
+MiMo-V2.6-Pro,DG082_Q3,other
+MiMo-V2.6-Pro,DG083_Q1,logical
+MiMo-V2.6-Pro,DG083_Q2,logical
+MiMo-V2.6-Pro,DG083_Q3,logical
+MiMo-V2.6-Pro,DG083_Q4,logical
+MiMo-V2.6-Pro,DG083_Q5,logical
+MiMo-V2.6-Pro,DG083_Q6,hallucination
+MiMo-V2.6-Pro,DG083_Q7,logical
+MiMo-V2.6-Pro,DG084_Q1,logical
+MiMo-V2.6-Pro,DG084_Q2,perceptual
+MiMo-V2.6-Pro,DG084_Q4,logical
+MiMo-V2.6-Pro,DG085_Q1,other
+MiMo-V2.6-Pro,DG085_Q2,logical
+MiMo-V2.6-Pro,DG085_Q3,perceptual
+MiMo-V2.6-Pro,DG085_Q4,logical
+MiMo-V2.6-Pro,DG085_Q5,logical
+MiMo-V2.6-Pro,DG085_Q6,hallucination
+MiMo-V2.6-Pro,DG086_Q2,perceptual
+MiMo-V2.6-Pro,DG086_Q3,perceptual
+MiMo-V2.6-Pro,DG086_Q4,logical
+MiMo-V2.6-Pro,DG086_Q5,other
+MiMo-V2.6-Pro,DG086_Q6,perceptual
+MiMo-V2.6-Pro,DG086_Q7,logical
+MiMo-V2.6-Pro,DG088_Q1,logical
+MiMo-V2.6-Pro,DG088_Q2,logical
+MiMo-V2.6-Pro,DG088_Q4,logical
+MiMo-V2.6-Pro,DG088_Q5,logical
+MiMo-V2.6-Pro,DG089_Q2,perceptual
+MiMo-V2.6-Pro,DG089_Q3,logical
+MiMo-V2.6-Pro,DG089_Q4,logical
+MiMo-V2.6-Pro,DG090_Q1,other
+MiMo-V2.6-Pro,DG090_Q3,logical
+MiMo-V2.6-Pro,DG090_Q4,perceptual
+MiMo-V2.6-Pro,DG090_Q5,logical
+MiMo-V2.6-Pro,DG090_Q6,other
+MiMo-V2.6-Pro,DG091_Q2,logical
+MiMo-V2.6-Pro,DG091_Q3,other
+MiMo-V2.6-Pro,DG091_Q4,other
+MiMo-V2.6-Pro,DG092_Q4,other
+MiMo-V2.6-Pro,DG093_Q1,logical
+MiMo-V2.6-Pro,DG093_Q5,logical
+MiMo-V2.6-Pro,DG095_Q7,logical
+MiMo-V2.6-Pro,DG096_Q5,other
+MiMo-V2.6-Pro,DG096_Q8,logical
+MiMo-V2.6-Pro,DG097_Q8,perceptual
+MiMo-V2.6-Pro,DG098_Q1,perceptual
+MiMo-V2.6-Pro,DG098_Q6,other
+MiMo-V2.6-Pro,DG098_Q7,logical
+MiMo-V2.6-Pro,DG100_Q5,perceptual
+MiMo-V2.6-Pro,DG100_Q7,logical
+MiMo-V2.6-Pro,DG100_Q8,logical
+MiMo-V2.6-Pro,DG102_Q1,logical
+MiMo-V2.6-Pro,DG102_Q8,logical
+MiMo-V2.6-Pro,DG103_Q1,other
+MiMo-V2.6-Pro,DG103_Q3,logical
+MiMo-V2.6-Pro,DG103_Q6,perceptual
+MiMo-V2.6-Pro,DG104_Q8,logical
+MiMo-V2.6-Pro,DG106_Q3,logical
+MiMo-V2.6-Pro,DG106_Q4,other
+MiMo-V2.6-Pro,DG106_Q7,logical
+MiMo-V2.6-Pro,DG107_Q6,logical
+MiMo-V2.6-Pro,DG107_Q7,other
+MiMo-V2.6-Pro,DG107_Q8,logical
+MiMo-V2.6-Pro,DG108_Q4,other
+MiMo-V2.6-Pro,DG108_Q5,hallucination
+MiMo-V2.6-Pro,DG108_Q6,hallucination
+MiMo-V2.6-Pro,DG109_Q2,logical
+MiMo-V2.6-Pro,DG109_Q4,logical
+MiMo-V2.6-Pro,DG109_Q5,logical
+MiMo-V2.6-Pro,DG109_Q8,other
+MiMo-V2.6-Pro,DG110_Q2,other
+MiMo-V2.6-Pro,DG110_Q3,logical
+MiMo-V2.6-Pro,DG110_Q4,other
+MiMo-V2.6-Pro,DG110_Q5,logical
+MiMo-V2.6-Pro,DG110_Q6,logical
+MiMo-V2.6-Pro,DG110_Q7,logical
+MiMo-V2.6-Pro,DG110_Q8,logical
+MiMo-V2.6-Pro,DG111_Q7,logical
+MiMo-V2.6-Pro,DG112_Q1,logical
+MiMo-V2.6-Pro,DG112_Q2,logical
+MiMo-V2.6-Pro,DG112_Q4,logical
+MiMo-V2.6-Pro,DG112_Q5,logical
+MiMo-V2.6-Pro,DG112_Q6,perceptual
+MiMo-V2.6-Pro,DG112_Q7,logical
+MiMo-V2.6-Pro,DG113_Q1,other
+MiMo-V2.6-Pro,DG113_Q5,perceptual
+MiMo-V2.6-Pro,DG113_Q6,other
+MiMo-V2.6-Pro,DG114_Q1,other
+MiMo-V2.6-Pro,DG114_Q8,logical
+MiMo-V2.6-Pro,DG115_Q1,other
+MiMo-V2.6-Pro,DG115_Q2,logical
+MiMo-V2.6-Pro,DG115_Q3,other
+MiMo-V2.6-Pro,DG115_Q4,logical
+MiMo-V2.6-Pro,DG115_Q5,logical
+MiMo-V2.6-Pro,DG115_Q7,logical
+MiMo-V2.6-Pro,DG115_Q8,logical
+MiMo-V2.6-Pro,DG116_Q1,other
+MiMo-V2.6-Pro,DG116_Q2,logical
+MiMo-V2.6-Pro,DG116_Q3,logical
+MiMo-V2.6-Pro,DG116_Q4,other
+MiMo-V2.6-Pro,DG116_Q5,logical
+MiMo-V2.6-Pro,DG116_Q6,logical
+MiMo-V2.6-Pro,DG116_Q7,other
+MiMo-V2.6-Pro,DG116_Q8,logical
+MiMo-V2.6-Pro,DG117_Q1,logical
+MiMo-V2.6-Pro,DG117_Q2,perceptual
+MiMo-V2.6-Pro,DG117_Q3,other
+MiMo-V2.6-Pro,DG117_Q4,logical
+MiMo-V2.6-Pro,DG117_Q5,perceptual
+MiMo-V2.6-Pro,DG117_Q6,logical
+MiMo-V2.6-Pro,DG117_Q7,logical
+MiMo-V2.6-Pro,DG118_Q1,logical
+MiMo-V2.6-Pro,DG118_Q5,other
+MiMo-V2.6-Pro,DG118_Q6,logical
+MiMo-V2.6-Pro,DG118_Q8,logical
+MiMo-V2.6-Pro,DG119_Q1,logical
+MiMo-V2.6-Pro,DG119_Q2,perceptual
+MiMo-V2.6-Pro,DG119_Q3,logical
+MiMo-V2.6-Pro,DG119_Q4,logical
+MiMo-V2.6-Pro,DG119_Q5,logical
+MiMo-V2.6-Pro,DG119_Q6,logical
+MiMo-V2.6-Pro,DG119_Q7,other
+MiMo-V2.6-Pro,DG119_Q8,other
+MiMo-V2.6-Pro,DG120_Q1,logical
+MiMo-V2.6-Pro,DG120_Q5,perceptual
+MiMo-V2.6-Pro,DG120_Q6,perceptual
+MiMo-V2.6-Pro,DG120_Q8,logical
+Ling-3.2-Flash,DG001_Q1,other
+Ling-3.2-Flash,DG001_Q2,other
+Ling-3.2-Flash,DG001_Q3,other
+Ling-3.2-Flash,DG001_Q4,other
+Ling-3.2-Flash,DG001_Q5,other
+Ling-3.2-Flash,DG001_Q6,other
+Ling-3.2-Flash,DG002_Q1,logical
+Ling-3.2-Flash,DG003_Q3,logical
+Ling-3.2-Flash,DG003_Q4,other
+Ling-3.2-Flash,DG004_Q1,other
+Ling-3.2-Flash,DG004_Q3,other
+Ling-3.2-Flash,DG004_Q5,logical
+Ling-3.2-Flash,DG004_Q6,logical
+Ling-3.2-Flash,DG005_Q1,logical
+Ling-3.2-Flash,DG005_Q2,logical
+Ling-3.2-Flash,DG005_Q3,logical
+Ling-3.2-Flash,DG005_Q4,hallucination
+Ling-3.2-Flash,DG005_Q5,perceptual
+Ling-3.2-Flash,DG005_Q7,logical
+Ling-3.2-Flash,DG005_Q9,logical
+Ling-3.2-Flash,DG005_Q10,logical
+Ling-3.2-Flash,DG006_Q1,perceptual
+Ling-3.2-Flash,DG006_Q4,other
+Ling-3.2-Flash,DG006_Q6,other
+Ling-3.2-Flash,DG007_Q2,logical
+Ling-3.2-Flash,DG007_Q3,logical
+Ling-3.2-Flash,DG007_Q4,logical
+Ling-3.2-Flash,DG007_Q5,other
+Ling-3.2-Flash,DG008_Q1,perceptual
+Ling-3.2-Flash,DG008_Q2,other
+Ling-3.2-Flash,DG008_Q3,hallucination
+Ling-3.2-Flash,DG008_Q4,logical
+Ling-3.2-Flash,DG008_Q6,perceptual
+Ling-3.2-Flash,DG008_Q8,other
+Ling-3.2-Flash,DG009_Q1,logical
+Ling-3.2-Flash,DG010_Q1,logical
+Ling-3.2-Flash,DG010_Q2,other
+Ling-3.2-Flash,DG010_Q4,other
+Ling-3.2-Flash,DG010_Q5,other
+Ling-3.2-Flash,DG010_Q7,logical
+Ling-3.2-Flash,DG010_Q8,logical
+Ling-3.2-Flash,DG010_Q9,other
+Ling-3.2-Flash,DG010_Q10,other
+Ling-3.2-Flash,DG010_Q11,logical
+Ling-3.2-Flash,DG010_Q12,other
+Ling-3.2-Flash,DG011_Q1,hallucination
+Ling-3.2-Flash,DG011_Q2,hallucination
+Ling-3.2-Flash,DG011_Q3,hallucination
+Ling-3.2-Flash,DG011_Q4,hallucination
+Ling-3.2-Flash,DG011_Q5,hallucination
+Ling-3.2-Flash,DG011_Q6,perceptual
+Ling-3.2-Flash,DG011_Q7,hallucination
+Ling-3.2-Flash,DG011_Q8,hallucination
+Ling-3.2-Flash,DG012_Q4,other
+Ling-3.2-Flash,DG012_Q5,logical
+Ling-3.2-Flash,DG012_Q6,perceptual
+Ling-3.2-Flash,DG013_Q2,other
+Ling-3.2-Flash,DG013_Q7,other
+Ling-3.2-Flash,DG013_Q9,logical
+Ling-3.2-Flash,DG013_Q11,other
+Ling-3.2-Flash,DG014_Q1,logical
+Ling-3.2-Flash,DG014_Q2,other
+Ling-3.2-Flash,DG014_Q6,logical
+Ling-3.2-Flash,DG015_Q1,logical
+Ling-3.2-Flash,DG015_Q2,other
+Ling-3.2-Flash,DG015_Q3,logical
+Ling-3.2-Flash,DG015_Q4,other
+Ling-3.2-Flash,DG015_Q5,logical
+Ling-3.2-Flash,DG015_Q6,logical
+Ling-3.2-Flash,DG015_Q7,logical
+Ling-3.2-Flash,DG016_Q1,logical
+Ling-3.2-Flash,DG016_Q3,other
+Ling-3.2-Flash,DG017_Q3,logical
+Ling-3.2-Flash,DG017_Q4,other
+Ling-3.2-Flash,DG017_Q5,other
+Ling-3.2-Flash,DG017_Q6,logical
+Ling-3.2-Flash,DG017_Q7,logical
+Ling-3.2-Flash,DG017_Q8,other
+Ling-3.2-Flash,DG018_Q1,logical
+Ling-3.2-Flash,DG019_Q4,logical
+Ling-3.2-Flash,DG020_Q1,logical
+Ling-3.2-Flash,DG020_Q3,other
+Ling-3.2-Flash,DG020_Q4,other
+Ling-3.2-Flash,DG020_Q6,other
+Ling-3.2-Flash,DG020_Q8,logical
+Ling-3.2-Flash,DG022_Q1,logical
+Ling-3.2-Flash,DG023_Q1,other
+Ling-3.2-Flash,DG023_Q2,other
+Ling-3.2-Flash,DG023_Q3,logical
+Ling-3.2-Flash,DG023_Q4,hallucination
+Ling-3.2-Flash,DG023_Q5,other
+Ling-3.2-Flash,DG023_Q6,other
+Ling-3.2-Flash,DG023_Q7,other
+Ling-3.2-Flash,DG023_Q8,other
+Ling-3.2-Flash,DG023_Q9,logical
+Ling-3.2-Flash,DG023_Q10,logical
+Ling-3.2-Flash,DG023_Q11,other
+Ling-3.2-Flash,DG023_Q13,other
+Ling-3.2-Flash,DG023_Q14,other
+Ling-3.2-Flash,DG023_Q15,logical
+Ling-3.2-Flash,DG024_Q1,logical
+Ling-3.2-Flash,DG024_Q6,other
+Ling-3.2-Flash,DG024_Q7,logical
+Ling-3.2-Flash,DG025_Q1,other
+Ling-3.2-Flash,DG025_Q2,perceptual
+Ling-3.2-Flash,DG025_Q4,logical
+Ling-3.2-Flash,DG025_Q5,logical
+Ling-3.2-Flash,DG025_Q6,perceptual
+Ling-3.2-Flash,DG025_Q9,other
+Ling-3.2-Flash,DG026_Q1,other
+Ling-3.2-Flash,DG026_Q2,other
+Ling-3.2-Flash,DG026_Q3,logical
+Ling-3.2-Flash,DG026_Q4,logical
+Ling-3.2-Flash,DG026_Q5,logical
+Ling-3.2-Flash,DG026_Q6,other
+Ling-3.2-Flash,DG026_Q7,hallucination
+Ling-3.2-Flash,DG026_Q8,logical
+Ling-3.2-Flash,DG027_Q1,logical
+Ling-3.2-Flash,DG027_Q2,other
+Ling-3.2-Flash,DG027_Q3,perceptual
+Ling-3.2-Flash,DG027_Q4,logical
+Ling-3.2-Flash,DG027_Q5,other
+Ling-3.2-Flash,DG027_Q6,logical
+Ling-3.2-Flash,DG027_Q7,perceptual
+Ling-3.2-Flash,DG027_Q8,other
+Ling-3.2-Flash,DG028_Q3,other
+Ling-3.2-Flash,DG028_Q6,other
+Ling-3.2-Flash,DG028_Q9,other
+Ling-3.2-Flash,DG029_Q1,hallucination
+Ling-3.2-Flash,DG029_Q2,hallucination
+Ling-3.2-Flash,DG029_Q3,hallucination
+Ling-3.2-Flash,DG029_Q4,logical
+Ling-3.2-Flash,DG029_Q5,hallucination
+Ling-3.2-Flash,DG029_Q6,other
+Ling-3.2-Flash,DG029_Q7,other
+Ling-3.2-Flash,DG029_Q8,other
+Ling-3.2-Flash,DG030_Q1,other
+Ling-3.2-Flash,DG030_Q3,other
+Ling-3.2-Flash,DG030_Q4,hallucination
+Ling-3.2-Flash,DG030_Q6,logical
+Ling-3.2-Flash,DG030_Q8,other
+Ling-3.2-Flash,DG031_Q1,other
+Ling-3.2-Flash,DG032_Q1,other
+Ling-3.2-Flash,DG032_Q2,perceptual
+Ling-3.2-Flash,DG032_Q3,logical
+Ling-3.2-Flash,DG032_Q5,other
+Ling-3.2-Flash,DG032_Q6,logical
+Ling-3.2-Flash,DG032_Q7,logical
+Ling-3.2-Flash,DG032_Q8,hallucination
+Ling-3.2-Flash,DG032_Q9,hallucination
+Ling-3.2-Flash,DG032_Q10,logical
+Ling-3.2-Flash,DG033_Q1,other
+Ling-3.2-Flash,DG033_Q3,hallucination
+Ling-3.2-Flash,DG033_Q4,logical
+Ling-3.2-Flash,DG034_Q1,other
+Ling-3.2-Flash,DG034_Q2,other
+Ling-3.2-Flash,DG034_Q3,hallucination
+Ling-3.2-Flash,DG034_Q4,other
+Ling-3.2-Flash,DG034_Q5,hallucination
+Ling-3.2-Flash,DG035_Q1,other
+Ling-3.2-Flash,DG035_Q2,hallucination
+Ling-3.2-Flash,DG035_Q3,logical
+Ling-3.2-Flash,DG035_Q7,other
+Ling-3.2-Flash,DG035_Q8,logical
+Ling-3.2-Flash,DG036_Q1,logical
+Ling-3.2-Flash,DG036_Q2,logical
+Ling-3.2-Flash,DG036_Q3,other
+Ling-3.2-Flash,DG036_Q4,perceptual
+Ling-3.2-Flash,DG036_Q5,logical
+Ling-3.2-Flash,DG036_Q7,other
+Ling-3.2-Flash,DG036_Q8,other
+Ling-3.2-Flash,DG037_Q1,logical
+Ling-3.2-Flash,DG037_Q6,logical
+Ling-3.2-Flash,DG037_Q7,other
+Ling-3.2-Flash,DG037_Q8,logical
+Ling-3.2-Flash,DG038_Q1,logical
+Ling-3.2-Flash,DG038_Q2,other
+Ling-3.2-Flash,DG038_Q4,logical
+Ling-3.2-Flash,DG038_Q5,other
+Ling-3.2-Flash,DG038_Q8,other
+Ling-3.2-Flash,DG039_Q2,logical
+Ling-3.2-Flash,DG039_Q3,other
+Ling-3.2-Flash,DG039_Q4,other
+Ling-3.2-Flash,DG039_Q5,hallucination
+Ling-3.2-Flash,DG039_Q8,logical
+Ling-3.2-Flash,DG040_Q1,logical
+Ling-3.2-Flash,DG040_Q2,other
+Ling-3.2-Flash,DG040_Q4,logical
+Ling-3.2-Flash,DG040_Q5,logical
+Ling-3.2-Flash,DG041_Q1,other
+Ling-3.2-Flash,DG041_Q2,other
+Ling-3.2-Flash,DG041_Q4,other
+Ling-3.2-Flash,DG041_Q5,other
+Ling-3.2-Flash,DG041_Q6,other
+Ling-3.2-Flash,DG042_Q1,other
+Ling-3.2-Flash,DG042_Q2,hallucination
+Ling-3.2-Flash,DG042_Q3,logical
+Ling-3.2-Flash,DG042_Q4,logical
+Ling-3.2-Flash,DG042_Q5,perceptual
+Ling-3.2-Flash,DG042_Q6,hallucination
+Ling-3.2-Flash,DG042_Q7,logical
+Ling-3.2-Flash,DG042_Q8,logical
+Ling-3.2-Flash,DG042_Q9,logical
+Ling-3.2-Flash,DG043_Q1,logical
+Ling-3.2-Flash,DG043_Q2,logical
+Ling-3.2-Flash,DG043_Q3,hallucination
+Ling-3.2-Flash,DG043_Q4,logical
+Ling-3.2-Flash,DG044_Q2,other
+Ling-3.2-Flash,DG044_Q3,hallucination
+Ling-3.2-Flash,DG044_Q5,logical
+Ling-3.2-Flash,DG044_Q6,other
+Ling-3.2-Flash,DG045_Q1,logical
+Ling-3.2-Flash,DG045_Q3,logical
+Ling-3.2-Flash,DG045_Q4,other
+Ling-3.2-Flash,DG045_Q6,other
+Ling-3.2-Flash,DG045_Q7,other
+Ling-3.2-Flash,DG046_Q1,other
+Ling-3.2-Flash,DG046_Q2,logical
+Ling-3.2-Flash,DG046_Q4,perceptual
+Ling-3.2-Flash,DG046_Q5,logical
+Ling-3.2-Flash,DG046_Q7,logical
+Ling-3.2-Flash,DG046_Q8,other
+Ling-3.2-Flash,DG047_Q1,other
+Ling-3.2-Flash,DG047_Q3,logical
+Ling-3.2-Flash,DG047_Q7,other
+Ling-3.2-Flash,DG048_Q3,perceptual
+Ling-3.2-Flash,DG048_Q4,perceptual
+Ling-3.2-Flash,DG048_Q8,hallucination
+Ling-3.2-Flash,DG050_Q1,logical
+Ling-3.2-Flash,DG050_Q2,logical
+Ling-3.2-Flash,DG050_Q5,other
+Ling-3.2-Flash,DG050_Q10,other
+Ling-3.2-Flash,DG051_Q1,logical
+Ling-3.2-Flash,DG051_Q3,perceptual
+Ling-3.2-Flash,DG051_Q4,other
+Ling-3.2-Flash,DG051_Q6,logical
+Ling-3.2-Flash,DG051_Q8,logical
+Ling-3.2-Flash,DG052_Q1,perceptual
+Ling-3.2-Flash,DG052_Q4,perceptual
+Ling-3.2-Flash,DG052_Q5,perceptual
+Ling-3.2-Flash,DG052_Q6,perceptual
+Ling-3.2-Flash,DG052_Q7,other
+Ling-3.2-Flash,DG052_Q8,other
+Ling-3.2-Flash,DG053_Q1,other
+Ling-3.2-Flash,DG053_Q2,hallucination
+Ling-3.2-Flash,DG053_Q3,logical
+Ling-3.2-Flash,DG053_Q4,hallucination
+Ling-3.2-Flash,DG053_Q5,other
+Ling-3.2-Flash,DG053_Q6,other
+Ling-3.2-Flash,DG053_Q7,hallucination
+Ling-3.2-Flash,DG053_Q8,hallucination
+Ling-3.2-Flash,DG054_Q2,logical
+Ling-3.2-Flash,DG054_Q3,logical
+Ling-3.2-Flash,DG054_Q4,logical
+Ling-3.2-Flash,DG054_Q6,logical
+Ling-3.2-Flash,DG054_Q7,hallucination
+Ling-3.2-Flash,DG054_Q8,hallucination
+Ling-3.2-Flash,DG054_Q9,hallucination
+Ling-3.2-Flash,DG054_Q10,logical
+Ling-3.2-Flash,DG055_Q1,hallucination
+Ling-3.2-Flash,DG055_Q2,logical
+Ling-3.2-Flash,DG055_Q3,logical
+Ling-3.2-Flash,DG055_Q4,hallucination
+Ling-3.2-Flash,DG055_Q5,logical
+Ling-3.2-Flash,DG055_Q6,other
+Ling-3.2-Flash,DG055_Q7,hallucination
+Ling-3.2-Flash,DG055_Q8,other
+Ling-3.2-Flash,DG056_Q3,logical
+Ling-3.2-Flash,DG056_Q5,logical
+Ling-3.2-Flash,DG057_Q3,logical
+Ling-3.2-Flash,DG057_Q7,perceptual
+Ling-3.2-Flash,DG058_Q3,other
+Ling-3.2-Flash,DG058_Q5,perceptual
+Ling-3.2-Flash,DG058_Q6,logical
+Ling-3.2-Flash,DG058_Q8,logical
+Ling-3.2-Flash,DG059_Q3,other
+Ling-3.2-Flash,DG059_Q6,perceptual
+Ling-3.2-Flash,DG059_Q7,logical
+Ling-3.2-Flash,DG060_Q1,other
+Ling-3.2-Flash,DG060_Q2,logical
+Ling-3.2-Flash,DG060_Q3,logical
+Ling-3.2-Flash,DG060_Q5,perceptual
+Ling-3.2-Flash,DG060_Q6,other
+Ling-3.2-Flash,DG060_Q7,other
+Ling-3.2-Flash,DG061_Q2,logical
+Ling-3.2-Flash,DG061_Q6,logical
+Ling-3.2-Flash,DG061_Q9,logical
+Ling-3.2-Flash,DG062_Q5,logical
+Ling-3.2-Flash,DG063_Q3,logical
+Ling-3.2-Flash,DG063_Q4,perceptual
+Ling-3.2-Flash,DG063_Q5,logical
+Ling-3.2-Flash,DG063_Q7,hallucination
+Ling-3.2-Flash,DG064_Q1,perceptual
+Ling-3.2-Flash,DG064_Q3,logical
+Ling-3.2-Flash,DG064_Q4,other
+Ling-3.2-Flash,DG064_Q5,logical
+Ling-3.2-Flash,DG065_Q1,logical
+Ling-3.2-Flash,DG065_Q3,logical
+Ling-3.2-Flash,DG065_Q4,logical
+Ling-3.2-Flash,DG065_Q6,logical
+Ling-3.2-Flash,DG066_Q1,other
+Ling-3.2-Flash,DG066_Q2,other
+Ling-3.2-Flash,DG066_Q3,logical
+Ling-3.2-Flash,DG066_Q6,hallucination
+Ling-3.2-Flash,DG067_Q2,hallucination
+Ling-3.2-Flash,DG067_Q3,perceptual
+Ling-3.2-Flash,DG067_Q4,logical
+Ling-3.2-Flash,DG067_Q5,hallucination
+Ling-3.2-Flash,DG067_Q6,hallucination
+Ling-3.2-Flash,DG067_Q7,logical
+Ling-3.2-Flash,DG067_Q8,hallucination
+Ling-3.2-Flash,DG068_Q1,logical
+Ling-3.2-Flash,DG068_Q3,other
+Ling-3.2-Flash,DG068_Q4,hallucination
+Ling-3.2-Flash,DG068_Q5,other
+Ling-3.2-Flash,DG069_Q2,perceptual
+Ling-3.2-Flash,DG069_Q4,logical
+Ling-3.2-Flash,DG070_Q1,perceptual
+Ling-3.2-Flash,DG070_Q3,logical
+Ling-3.2-Flash,DG070_Q6,perceptual
+Ling-3.2-Flash,DG071_Q2,other
+Ling-3.2-Flash,DG071_Q4,other
+Ling-3.2-Flash,DG071_Q5,logical
+Ling-3.2-Flash,DG071_Q6,other
+Ling-3.2-Flash,DG072_Q1,other
+Ling-3.2-Flash,DG072_Q2,logical
+Ling-3.2-Flash,DG072_Q3,other
+Ling-3.2-Flash,DG072_Q4,hallucination
+Ling-3.2-Flash,DG072_Q5,hallucination
+Ling-3.2-Flash,DG072_Q6,logical
+Ling-3.2-Flash,DG073_Q1,other
+Ling-3.2-Flash,DG073_Q2,logical
+Ling-3.2-Flash,DG073_Q3,logical
+Ling-3.2-Flash,DG073_Q4,hallucination
+Ling-3.2-Flash,DG073_Q5,perceptual
+Ling-3.2-Flash,DG073_Q6,logical
+Ling-3.2-Flash,DG073_Q7,logical
+Ling-3.2-Flash,DG074_Q1,perceptual
+Ling-3.2-Flash,DG074_Q2,perceptual
+Ling-3.2-Flash,DG074_Q4,other
+Ling-3.2-Flash,DG074_Q6,other
+Ling-3.2-Flash,DG075_Q1,hallucination
+Ling-3.2-Flash,DG075_Q2,other
+Ling-3.2-Flash,DG075_Q4,perceptual
+Ling-3.2-Flash,DG076_Q1,hallucination
+Ling-3.2-Flash,DG076_Q2,logical
+Ling-3.2-Flash,DG076_Q3,hallucination
+Ling-3.2-Flash,DG076_Q4,logical
+Ling-3.2-Flash,DG076_Q5,other
+Ling-3.2-Flash,DG076_Q6,hallucination
+Ling-3.2-Flash,DG077_Q2,other
+Ling-3.2-Flash,DG077_Q3,hallucination
+Ling-3.2-Flash,DG077_Q4,hallucination
+Ling-3.2-Flash,DG077_Q7,logical
+Ling-3.2-Flash,DG077_Q8,other
+Ling-3.2-Flash,DG078_Q1,logical
+Ling-3.2-Flash,DG078_Q3,other
+Ling-3.2-Flash,DG078_Q5,logical
+Ling-3.2-Flash,DG079_Q1,hallucination
+Ling-3.2-Flash,DG079_Q2,logical
+Ling-3.2-Flash,DG081_Q4,logical
+Ling-3.2-Flash,DG082_Q3,other
+Ling-3.2-Flash,DG082_Q4,other
+Ling-3.2-Flash,DG083_Q1,other
+Ling-3.2-Flash,DG083_Q2,logical
+Ling-3.2-Flash,DG083_Q3,other
+Ling-3.2-Flash,DG083_Q4,logical
+Ling-3.2-Flash,DG083_Q5,logical
+Ling-3.2-Flash,DG083_Q6,hallucination
+Ling-3.2-Flash,DG083_Q7,logical
+Ling-3.2-Flash,DG084_Q1,logical
+Ling-3.2-Flash,DG084_Q2,perceptual
+Ling-3.2-Flash,DG084_Q4,logical
+Ling-3.2-Flash,DG084_Q5,other
+Ling-3.2-Flash,DG084_Q6,hallucination
+Ling-3.2-Flash,DG085_Q1,logical
+Ling-3.2-Flash,DG085_Q2,hallucination
+Ling-3.2-Flash,DG085_Q3,logical
+Ling-3.2-Flash,DG085_Q4,logical
+Ling-3.2-Flash,DG085_Q5,hallucination
+Ling-3.2-Flash,DG086_Q2,hallucination
+Ling-3.2-Flash,DG086_Q3,other
+Ling-3.2-Flash,DG086_Q4,logical
+Ling-3.2-Flash,DG086_Q5,logical
+Ling-3.2-Flash,DG086_Q6,logical
+Ling-3.2-Flash,DG086_Q7,other
+Ling-3.2-Flash,DG087_Q2,other
+Ling-3.2-Flash,DG088_Q1,logical
+Ling-3.2-Flash,DG088_Q2,other
+Ling-3.2-Flash,DG088_Q3,other
+Ling-3.2-Flash,DG088_Q4,logical
+Ling-3.2-Flash,DG088_Q5,other
+Ling-3.2-Flash,DG088_Q6,other
+Ling-3.2-Flash,DG089_Q2,hallucination
+Ling-3.2-Flash,DG089_Q3,logical
+Ling-3.2-Flash,DG089_Q4,logical
+Ling-3.2-Flash,DG090_Q1,logical
+Ling-3.2-Flash,DG090_Q2,logical
+Ling-3.2-Flash,DG090_Q3,perceptual
+Ling-3.2-Flash,DG090_Q4,logical
+Ling-3.2-Flash,DG090_Q5,logical
+Ling-3.2-Flash,DG090_Q6,logical
+Ling-3.2-Flash,DG091_Q1,other
+Ling-3.2-Flash,DG091_Q2,hallucination
+Ling-3.2-Flash,DG091_Q3,logical
+Ling-3.2-Flash,DG092_Q2,logical
+Ling-3.2-Flash,DG092_Q5,logical
+Ling-3.2-Flash,DG093_Q5,other
+Ling-3.2-Flash,DG094_Q4,other
+Ling-3.2-Flash,DG096_Q5,other
+Ling-3.2-Flash,DG096_Q8,hallucination
+Ling-3.2-Flash,DG097_Q7,other
+Ling-3.2-Flash,DG097_Q8,other
+Ling-3.2-Flash,DG098_Q1,logical
+Ling-3.2-Flash,DG098_Q2,logical
+Ling-3.2-Flash,DG098_Q6,logical
+Ling-3.2-Flash,DG098_Q7,other
+Ling-3.2-Flash,DG099_Q5,logical
+Ling-3.2-Flash,DG102_Q8,other
+Ling-3.2-Flash,DG103_Q2,perceptual
+Ling-3.2-Flash,DG103_Q3,logical
+Ling-3.2-Flash,DG103_Q4,hallucination
+Ling-3.2-Flash,DG103_Q7,other
+Ling-3.2-Flash,DG103_Q8,other
+Ling-3.2-Flash,DG104_Q1,hallucination
+Ling-3.2-Flash,DG104_Q2,perceptual
+Ling-3.2-Flash,DG104_Q3,perceptual
+Ling-3.2-Flash,DG104_Q4,logical
+Ling-3.2-Flash,DG104_Q5,hallucination
+Ling-3.2-Flash,DG104_Q6,logical
+Ling-3.2-Flash,DG104_Q7,logical
+Ling-3.2-Flash,DG104_Q8,hallucination
+Ling-3.2-Flash,DG106_Q8,perceptual
+Ling-3.2-Flash,DG107_Q4,logical
+Ling-3.2-Flash,DG107_Q8,other
+Ling-3.2-Flash,DG108_Q6,logical
+Ling-3.2-Flash,DG109_Q2,logical
+Ling-3.2-Flash,DG109_Q4,logical
+Ling-3.2-Flash,DG109_Q5,other
+Ling-3.2-Flash,DG109_Q6,logical
+Ling-3.2-Flash,DG110_Q3,other
+Ling-3.2-Flash,DG110_Q6,other
+Ling-3.2-Flash,DG110_Q7,logical
+Ling-3.2-Flash,DG111_Q7,logical
+Ling-3.2-Flash,DG112_Q1,logical
+Ling-3.2-Flash,DG112_Q2,logical
+Ling-3.2-Flash,DG112_Q4,other
+Ling-3.2-Flash,DG112_Q5,hallucination
+Ling-3.2-Flash,DG112_Q6,other
+Ling-3.2-Flash,DG112_Q7,other
+Ling-3.2-Flash,DG112_Q8,hallucination
+Ling-3.2-Flash,DG113_Q1,other
+Ling-3.2-Flash,DG113_Q8,other
+Ling-3.2-Flash,DG114_Q1,other
+Ling-3.2-Flash,DG114_Q8,logical
+Ling-3.2-Flash,DG115_Q1,logical
+Ling-3.2-Flash,DG115_Q2,other
+Ling-3.2-Flash,DG115_Q4,logical
+Ling-3.2-Flash,DG115_Q5,logical
+Ling-3.2-Flash,DG115_Q6,logical
+Ling-3.2-Flash,DG115_Q7,logical
+Ling-3.2-Flash,DG115_Q8,logical
+Ling-3.2-Flash,DG116_Q1,logical
+Ling-3.2-Flash,DG116_Q2,perceptual
+Ling-3.2-Flash,DG116_Q3,logical
+Ling-3.2-Flash,DG116_Q5,logical
+Ling-3.2-Flash,DG116_Q8,logical
+Ling-3.2-Flash,DG117_Q4,other
+Ling-3.2-Flash,DG117_Q5,logical
+Ling-3.2-Flash,DG117_Q6,other
+Ling-3.2-Flash,DG117_Q7,other
+Ling-3.2-Flash,DG118_Q1,logical
+Ling-3.2-Flash,DG118_Q2,other
+Ling-3.2-Flash,DG118_Q3,other
+Ling-3.2-Flash,DG118_Q4,logical
+Ling-3.2-Flash,DG118_Q5,other
+Ling-3.2-Flash,DG118_Q6,other
+Ling-3.2-Flash,DG118_Q7,logical
+Ling-3.2-Flash,DG118_Q8,logical
+Ling-3.2-Flash,DG119_Q1,logical
+Ling-3.2-Flash,DG119_Q2,logical
+Ling-3.2-Flash,DG119_Q3,logical
+Ling-3.2-Flash,DG119_Q4,logical
+Ling-3.2-Flash,DG119_Q6,perceptual
+Ling-3.2-Flash,DG119_Q7,logical
+Ling-3.2-Flash,DG119_Q8,perceptual
+Ling-3.2-Flash,DG120_Q2,perceptual
+Ling-3.2-Flash,DG120_Q4,perceptual
+Step 5 Preview,DG001_Q1,logical
+Step 5 Preview,DG001_Q2,logical
+Step 5 Preview,DG001_Q3,logical
+Step 5 Preview,DG001_Q4,logical
+Step 5 Preview,DG001_Q5,logical
+Step 5 Preview,DG001_Q6,logical
+Step 5 Preview,DG002_Q1,logical
+Step 5 Preview,DG002_Q6,logical
+Step 5 Preview,DG003_Q3,logical
+Step 5 Preview,DG003_Q4,logical
+Step 5 Preview,DG003_Q6,logical
+Step 5 Preview,DG004_Q5,perceptual
+Step 5 Preview,DG005_Q1,logical
+Step 5 Preview,DG005_Q2,logical
+Step 5 Preview,DG005_Q3,logical
+Step 5 Preview,DG005_Q4,logical
+Step 5 Preview,DG005_Q5,perceptual
+Step 5 Preview,DG005_Q7,logical
+Step 5 Preview,DG005_Q8,logical
+Step 5 Preview,DG005_Q9,logical
+Step 5 Preview,DG005_Q10,logical
+Step 5 Preview,DG006_Q1,perceptual
+Step 5 Preview,DG006_Q4,perceptual
+Step 5 Preview,DG007_Q2,logical
+Step 5 Preview,DG007_Q4,logical
+Step 5 Preview,DG007_Q5,logical
+Step 5 Preview,DG007_Q7,logical
+Step 5 Preview,DG008_Q1,logical
+Step 5 Preview,DG008_Q2,perceptual
+Step 5 Preview,DG008_Q3,perceptual
+Step 5 Preview,DG008_Q4,logical
+Step 5 Preview,DG008_Q6,perceptual
+Step 5 Preview,DG008_Q7,other
+Step 5 Preview,DG008_Q8,logical
+Step 5 Preview,DG009_Q1,logical
+Step 5 Preview,DG009_Q3,logical
+Step 5 Preview,DG009_Q5,perceptual
+Step 5 Preview,DG009_Q11,perceptual
+Step 5 Preview,DG010_Q1,logical
+Step 5 Preview,DG010_Q4,logical
+Step 5 Preview,DG010_Q5,logical
+Step 5 Preview,DG010_Q7,logical
+Step 5 Preview,DG010_Q8,other
+Step 5 Preview,DG010_Q10,logical
+Step 5 Preview,DG010_Q11,logical
+Step 5 Preview,DG010_Q12,logical
+Step 5 Preview,DG011_Q1,other
+Step 5 Preview,DG011_Q2,perceptual
+Step 5 Preview,DG011_Q3,perceptual
+Step 5 Preview,DG011_Q4,perceptual
+Step 5 Preview,DG011_Q5,logical
+Step 5 Preview,DG011_Q6,hallucination
+Step 5 Preview,DG011_Q7,logical
+Step 5 Preview,DG011_Q8,logical
+Step 5 Preview,DG012_Q1,other
+Step 5 Preview,DG012_Q2,logical
+Step 5 Preview,DG013_Q1,logical
+Step 5 Preview,DG014_Q2,logical
+Step 5 Preview,DG014_Q3,logical
+Step 5 Preview,DG014_Q6,perceptual
+Step 5 Preview,DG014_Q7,logical
+Step 5 Preview,DG014_Q9,logical
+Step 5 Preview,DG014_Q11,logical
+Step 5 Preview,DG014_Q12,logical
+Step 5 Preview,DG015_Q1,other
+Step 5 Preview,DG015_Q2,logical
+Step 5 Preview,DG015_Q3,logical
+Step 5 Preview,DG015_Q4,other
+Step 5 Preview,DG015_Q5,logical
+Step 5 Preview,DG015_Q6,logical
+Step 5 Preview,DG015_Q7,other
+Step 5 Preview,DG016_Q1,logical
+Step 5 Preview,DG016_Q2,logical
+Step 5 Preview,DG017_Q3,logical
+Step 5 Preview,DG017_Q4,perceptual
+Step 5 Preview,DG017_Q5,other
+Step 5 Preview,DG017_Q7,logical
+Step 5 Preview,DG017_Q8,perceptual
+Step 5 Preview,DG018_Q3,logical
+Step 5 Preview,DG019_Q4,logical
+Step 5 Preview,DG019_Q7,perceptual
+Step 5 Preview,DG020_Q1,logical
+Step 5 Preview,DG020_Q3,logical
+Step 5 Preview,DG020_Q5,perceptual
+Step 5 Preview,DG020_Q6,logical
+Step 5 Preview,DG020_Q8,logical
+Step 5 Preview,DG021_Q1,perceptual
+Step 5 Preview,DG021_Q2,perceptual
+Step 5 Preview,DG021_Q5,logical
+Step 5 Preview,DG021_Q6,logical
+Step 5 Preview,DG021_Q7,logical
+Step 5 Preview,DG021_Q8,perceptual
+Step 5 Preview,DG022_Q1,logical
+Step 5 Preview,DG022_Q5,logical
+Step 5 Preview,DG022_Q7,logical
+Step 5 Preview,DG023_Q1,logical
+Step 5 Preview,DG023_Q2,logical
+Step 5 Preview,DG023_Q3,logical
+Step 5 Preview,DG023_Q4,logical
+Step 5 Preview,DG023_Q5,logical
+Step 5 Preview,DG023_Q6,logical
+Step 5 Preview,DG023_Q7,logical
+Step 5 Preview,DG023_Q8,logical
+Step 5 Preview,DG023_Q9,logical
+Step 5 Preview,DG023_Q10,logical
+Step 5 Preview,DG023_Q11,logical
+Step 5 Preview,DG023_Q12,logical
+Step 5 Preview,DG023_Q13,logical
+Step 5 Preview,DG023_Q14,logical
+Step 5 Preview,DG023_Q15,logical
+Step 5 Preview,DG024_Q1,logical
+Step 5 Preview,DG024_Q3,logical
+Step 5 Preview,DG024_Q4,other
+Step 5 Preview,DG024_Q5,logical
+Step 5 Preview,DG024_Q7,logical
+Step 5 Preview,DG025_Q1,perceptual
+Step 5 Preview,DG025_Q2,perceptual
+Step 5 Preview,DG025_Q4,logical
+Step 5 Preview,DG025_Q6,perceptual
+Step 5 Preview,DG025_Q8,logical
+Step 5 Preview,DG026_Q1,logical
+Step 5 Preview,DG026_Q2,perceptual
+Step 5 Preview,DG026_Q3,perceptual
+Step 5 Preview,DG026_Q4,perceptual
+Step 5 Preview,DG026_Q5,logical
+Step 5 Preview,DG026_Q6,logical
+Step 5 Preview,DG026_Q7,logical
+Step 5 Preview,DG026_Q8,hallucination
+Step 5 Preview,DG027_Q1,logical
+Step 5 Preview,DG027_Q2,logical
+Step 5 Preview,DG027_Q3,logical
+Step 5 Preview,DG027_Q4,logical
+Step 5 Preview,DG027_Q5,other
+Step 5 Preview,DG027_Q6,logical
+Step 5 Preview,DG027_Q7,logical
+Step 5 Preview,DG027_Q8,logical
+Step 5 Preview,DG027_Q9,logical
+Step 5 Preview,DG028_Q2,perceptual
+Step 5 Preview,DG028_Q3,logical
+Step 5 Preview,DG028_Q4,logical
+Step 5 Preview,DG028_Q5,logical
+Step 5 Preview,DG028_Q6,perceptual
+Step 5 Preview,DG028_Q9,logical
+Step 5 Preview,DG028_Q10,perceptual
+Step 5 Preview,DG029_Q1,logical
+Step 5 Preview,DG029_Q2,logical
+Step 5 Preview,DG029_Q3,logical
+Step 5 Preview,DG029_Q4,logical
+Step 5 Preview,DG029_Q5,logical
+Step 5 Preview,DG029_Q6,other
+Step 5 Preview,DG029_Q7,logical
+Step 5 Preview,DG029_Q8,perceptual
+Step 5 Preview,DG030_Q1,logical
+Step 5 Preview,DG030_Q2,logical
+Step 5 Preview,DG030_Q6,logical
+Step 5 Preview,DG030_Q7,perceptual
+Step 5 Preview,DG031_Q5,perceptual
+Step 5 Preview,DG032_Q1,logical
+Step 5 Preview,DG032_Q2,logical
+Step 5 Preview,DG032_Q3,logical
+Step 5 Preview,DG032_Q4,perceptual
+Step 5 Preview,DG032_Q6,logical
+Step 5 Preview,DG032_Q7,other
+Step 5 Preview,DG032_Q8,logical
+Step 5 Preview,DG032_Q9,logical
+Step 5 Preview,DG032_Q10,logical
+Step 5 Preview,DG033_Q1,logical
+Step 5 Preview,DG033_Q3,other
+Step 5 Preview,DG033_Q4,logical
+Step 5 Preview,DG034_Q1,logical
+Step 5 Preview,DG034_Q2,logical
+Step 5 Preview,DG034_Q3,perceptual
+Step 5 Preview,DG034_Q5,logical
+Step 5 Preview,DG034_Q7,logical
+Step 5 Preview,DG034_Q8,logical
+Step 5 Preview,DG035_Q3,logical
+Step 5 Preview,DG036_Q1,logical
+Step 5 Preview,DG036_Q2,logical
+Step 5 Preview,DG036_Q4,logical
+Step 5 Preview,DG036_Q5,logical
+Step 5 Preview,DG036_Q8,logical
+Step 5 Preview,DG037_Q1,logical
+Step 5 Preview,DG037_Q2,logical
+Step 5 Preview,DG037_Q3,logical
+Step 5 Preview,DG037_Q4,logical
+Step 5 Preview,DG037_Q5,other
+Step 5 Preview,DG037_Q6,logical
+Step 5 Preview,DG037_Q7,logical
+Step 5 Preview,DG037_Q8,logical
+Step 5 Preview,DG038_Q1,logical
+Step 5 Preview,DG038_Q2,logical
+Step 5 Preview,DG038_Q3,logical
+Step 5 Preview,DG038_Q4,logical
+Step 5 Preview,DG038_Q5,other
+Step 5 Preview,DG038_Q7,logical
+Step 5 Preview,DG039_Q1,logical
+Step 5 Preview,DG039_Q2,logical
+Step 5 Preview,DG039_Q3,logical
+Step 5 Preview,DG039_Q5,logical
+Step 5 Preview,DG039_Q6,logical
+Step 5 Preview,DG039_Q7,logical
+Step 5 Preview,DG039_Q8,logical
+Step 5 Preview,DG040_Q1,logical
+Step 5 Preview,DG040_Q4,logical
+Step 5 Preview,DG040_Q5,logical
+Step 5 Preview,DG040_Q8,logical
+Step 5 Preview,DG041_Q1,logical
+Step 5 Preview,DG041_Q2,logical
+Step 5 Preview,DG041_Q3,logical
+Step 5 Preview,DG041_Q4,other
+Step 5 Preview,DG041_Q5,logical
+Step 5 Preview,DG041_Q6,logical
+Step 5 Preview,DG042_Q1,other
+Step 5 Preview,DG042_Q2,logical
+Step 5 Preview,DG042_Q3,logical
+Step 5 Preview,DG042_Q4,logical
+Step 5 Preview,DG042_Q5,perceptual
+Step 5 Preview,DG042_Q6,logical
+Step 5 Preview,DG042_Q7,logical
+Step 5 Preview,DG042_Q8,logical
+Step 5 Preview,DG042_Q9,logical
+Step 5 Preview,DG043_Q1,logical
+Step 5 Preview,DG043_Q2,other
+Step 5 Preview,DG043_Q3,logical
+Step 5 Preview,DG043_Q4,logical
+Step 5 Preview,DG044_Q1,other
+Step 5 Preview,DG044_Q2,logical
+Step 5 Preview,DG044_Q3,logical
+Step 5 Preview,DG044_Q5,other
+Step 5 Preview,DG044_Q6,logical
+Step 5 Preview,DG045_Q1,logical
+Step 5 Preview,DG045_Q2,logical
+Step 5 Preview,DG045_Q3,other
+Step 5 Preview,DG045_Q4,logical
+Step 5 Preview,DG045_Q5,other
+Step 5 Preview,DG045_Q8,logical
+Step 5 Preview,DG046_Q2,logical
+Step 5 Preview,DG046_Q4,logical
+Step 5 Preview,DG046_Q5,logical
+Step 5 Preview,DG046_Q6,perceptual
+Step 5 Preview,DG046_Q8,logical
+Step 5 Preview,DG047_Q1,logical
+Step 5 Preview,DG047_Q3,logical
+Step 5 Preview,DG047_Q5,other
+Step 5 Preview,DG047_Q6,logical
+Step 5 Preview,DG047_Q7,perceptual
+Step 5 Preview,DG047_Q8,logical
+Step 5 Preview,DG047_Q9,perceptual
+Step 5 Preview,DG048_Q5,logical
+Step 5 Preview,DG049_Q5,logical
+Step 5 Preview,DG050_Q1,logical
+Step 5 Preview,DG050_Q5,perceptual
+Step 5 Preview,DG050_Q6,logical
+Step 5 Preview,DG050_Q7,logical
+Step 5 Preview,DG050_Q10,logical
+Step 5 Preview,DG051_Q1,logical
+Step 5 Preview,DG051_Q3,logical
+Step 5 Preview,DG051_Q4,logical
+Step 5 Preview,DG051_Q5,logical
+Step 5 Preview,DG051_Q6,logical
+Step 5 Preview,DG051_Q7,other
+Step 5 Preview,DG051_Q8,logical
+Step 5 Preview,DG052_Q1,logical
+Step 5 Preview,DG052_Q3,perceptual
+Step 5 Preview,DG052_Q5,logical
+Step 5 Preview,DG052_Q6,logical
+Step 5 Preview,DG052_Q7,logical
+Step 5 Preview,DG053_Q1,logical
+Step 5 Preview,DG053_Q2,logical
+Step 5 Preview,DG053_Q5,logical
+Step 5 Preview,DG053_Q6,logical
+Step 5 Preview,DG054_Q4,perceptual
+Step 5 Preview,DG054_Q6,logical
+Step 5 Preview,DG054_Q7,logical
+Step 5 Preview,DG054_Q8,logical
+Step 5 Preview,DG054_Q10,logical
+Step 5 Preview,DG055_Q1,logical
+Step 5 Preview,DG055_Q3,logical
+Step 5 Preview,DG055_Q6,logical
+Step 5 Preview,DG055_Q7,logical
+Step 5 Preview,DG056_Q4,other
+Step 5 Preview,DG056_Q5,logical
+Step 5 Preview,DG057_Q3,other
+Step 5 Preview,DG057_Q7,logical
+Step 5 Preview,DG058_Q1,logical
+Step 5 Preview,DG058_Q6,logical
+Step 5 Preview,DG058_Q7,perceptual
+Step 5 Preview,DG058_Q8,other
+Step 5 Preview,DG059_Q2,logical
+Step 5 Preview,DG059_Q3,logical
+Step 5 Preview,DG059_Q8,logical
+Step 5 Preview,DG060_Q1,logical
+Step 5 Preview,DG060_Q4,other
+Step 5 Preview,DG060_Q5,logical
+Step 5 Preview,DG060_Q7,logical
+Step 5 Preview,DG061_Q1,logical
+Step 5 Preview,DG061_Q2,logical
+Step 5 Preview,DG061_Q3,logical
+Step 5 Preview,DG061_Q6,logical
+Step 5 Preview,DG061_Q9,logical
+Step 5 Preview,DG062_Q1,logical
+Step 5 Preview,DG062_Q5,logical
+Step 5 Preview,DG062_Q6,perceptual
+Step 5 Preview,DG063_Q1,logical
+Step 5 Preview,DG063_Q3,logical
+Step 5 Preview,DG063_Q4,logical
+Step 5 Preview,DG063_Q5,perceptual
+Step 5 Preview,DG063_Q7,logical
+Step 5 Preview,DG064_Q2,logical
+Step 5 Preview,DG064_Q3,logical
+Step 5 Preview,DG064_Q4,logical
+Step 5 Preview,DG064_Q5,logical
+Step 5 Preview,DG065_Q1,logical
+Step 5 Preview,DG065_Q3,logical
+Step 5 Preview,DG065_Q4,logical
+Step 5 Preview,DG065_Q6,logical
+Step 5 Preview,DG066_Q2,logical
+Step 5 Preview,DG066_Q3,logical
+Step 5 Preview,DG066_Q6,logical
+Step 5 Preview,DG067_Q2,logical
+Step 5 Preview,DG067_Q3,logical
+Step 5 Preview,DG067_Q4,logical
+Step 5 Preview,DG067_Q5,logical
+Step 5 Preview,DG067_Q6,logical
+Step 5 Preview,DG067_Q8,perceptual
+Step 5 Preview,DG068_Q1,logical
+Step 5 Preview,DG068_Q4,perceptual
+Step 5 Preview,DG068_Q5,perceptual
+Step 5 Preview,DG068_Q6,logical
+Step 5 Preview,DG069_Q2,logical
+Step 5 Preview,DG069_Q3,logical
+Step 5 Preview,DG069_Q4,logical
+Step 5 Preview,DG069_Q5,logical
+Step 5 Preview,DG070_Q2,perceptual
+Step 5 Preview,DG070_Q3,logical
+Step 5 Preview,DG070_Q6,perceptual
+Step 5 Preview,DG071_Q2,logical
+Step 5 Preview,DG071_Q4,logical
+Step 5 Preview,DG071_Q5,logical
+Step 5 Preview,DG071_Q6,perceptual
+Step 5 Preview,DG072_Q1,logical
+Step 5 Preview,DG072_Q3,logical
+Step 5 Preview,DG072_Q4,logical
+Step 5 Preview,DG072_Q5,logical
+Step 5 Preview,DG072_Q6,logical
+Step 5 Preview,DG073_Q1,perceptual
+Step 5 Preview,DG073_Q2,logical
+Step 5 Preview,DG073_Q3,logical
+Step 5 Preview,DG073_Q4,perceptual
+Step 5 Preview,DG073_Q5,logical
+Step 5 Preview,DG073_Q7,logical
+Step 5 Preview,DG074_Q1,logical
+Step 5 Preview,DG074_Q2,perceptual
+Step 5 Preview,DG074_Q3,logical
+Step 5 Preview,DG074_Q4,logical
+Step 5 Preview,DG074_Q5,logical
+Step 5 Preview,DG074_Q6,logical
+Step 5 Preview,DG075_Q1,logical
+Step 5 Preview,DG075_Q2,perceptual
+Step 5 Preview,DG075_Q4,logical
+Step 5 Preview,DG075_Q6,logical
+Step 5 Preview,DG076_Q1,logical
+Step 5 Preview,DG076_Q2,perceptual
+Step 5 Preview,DG076_Q3,other
+Step 5 Preview,DG076_Q4,logical
+Step 5 Preview,DG076_Q5,perceptual
+Step 5 Preview,DG076_Q6,logical
+Step 5 Preview,DG077_Q1,other
+Step 5 Preview,DG077_Q2,logical
+Step 5 Preview,DG077_Q3,logical
+Step 5 Preview,DG077_Q4,logical
+Step 5 Preview,DG077_Q5,other
+Step 5 Preview,DG077_Q6,logical
+Step 5 Preview,DG077_Q7,logical
+Step 5 Preview,DG077_Q8,logical
+Step 5 Preview,DG078_Q1,logical
+Step 5 Preview,DG078_Q3,perceptual
+Step 5 Preview,DG079_Q2,logical
+Step 5 Preview,DG079_Q5,logical
+Step 5 Preview,DG080_Q3,logical
+Step 5 Preview,DG080_Q4,logical
+Step 5 Preview,DG081_Q3,logical
+Step 5 Preview,DG081_Q4,logical
+Step 5 Preview,DG081_Q5,logical
+Step 5 Preview,DG081_Q7,perceptual
+Step 5 Preview,DG082_Q3,logical
+Step 5 Preview,DG082_Q4,other
+Step 5 Preview,DG082_Q6,perceptual
+Step 5 Preview,DG082_Q7,perceptual
+Step 5 Preview,DG083_Q1,logical
+Step 5 Preview,DG083_Q2,logical
+Step 5 Preview,DG083_Q3,perceptual
+Step 5 Preview,DG083_Q4,logical
+Step 5 Preview,DG083_Q5,logical
+Step 5 Preview,DG083_Q6,perceptual
+Step 5 Preview,DG083_Q7,logical
+Step 5 Preview,DG084_Q1,logical
+Step 5 Preview,DG084_Q2,perceptual
+Step 5 Preview,DG084_Q3,logical
+Step 5 Preview,DG084_Q4,logical
+Step 5 Preview,DG085_Q1,logical
+Step 5 Preview,DG085_Q2,perceptual
+Step 5 Preview,DG085_Q3,logical
+Step 5 Preview,DG085_Q4,perceptual
+Step 5 Preview,DG085_Q5,logical
+Step 5 Preview,DG085_Q6,perceptual
+Step 5 Preview,DG086_Q1,other
+Step 5 Preview,DG086_Q2,logical
+Step 5 Preview,DG086_Q3,logical
+Step 5 Preview,DG086_Q4,perceptual
+Step 5 Preview,DG086_Q5,logical
+Step 5 Preview,DG086_Q6,logical
+Step 5 Preview,DG086_Q7,logical
+Step 5 Preview,DG087_Q3,logical
+Step 5 Preview,DG087_Q4,perceptual
+Step 5 Preview,DG088_Q1,logical
+Step 5 Preview,DG088_Q2,logical
+Step 5 Preview,DG088_Q3,logical
+Step 5 Preview,DG088_Q4,other
+Step 5 Preview,DG088_Q5,logical
+Step 5 Preview,DG089_Q2,perceptual
+Step 5 Preview,DG089_Q4,logical
+Step 5 Preview,DG090_Q1,logical
+Step 5 Preview,DG090_Q2,logical
+Step 5 Preview,DG090_Q3,logical
+Step 5 Preview,DG090_Q4,logical
+Step 5 Preview,DG090_Q5,logical
+Step 5 Preview,DG090_Q6,logical
+Step 5 Preview,DG091_Q1,logical
+Step 5 Preview,DG091_Q2,logical
+Step 5 Preview,DG091_Q3,logical
+Step 5 Preview,DG091_Q4,logical
+Step 5 Preview,DG092_Q2,logical
+Step 5 Preview,DG092_Q7,logical
+Step 5 Preview,DG093_Q3,perceptual
+Step 5 Preview,DG093_Q4,other
+Step 5 Preview,DG094_Q6,logical
+Step 5 Preview,DG095_Q7,other
+Step 5 Preview,DG096_Q5,logical
+Step 5 Preview,DG096_Q8,logical
+Step 5 Preview,DG097_Q3,logical
+Step 5 Preview,DG097_Q6,other
+Step 5 Preview,DG097_Q7,logical
+Step 5 Preview,DG097_Q8,logical
+Step 5 Preview,DG098_Q2,logical
+Step 5 Preview,DG098_Q3,logical
+Step 5 Preview,DG098_Q6,logical
+Step 5 Preview,DG098_Q7,logical
+Step 5 Preview,DG099_Q2,logical
+Step 5 Preview,DG099_Q3,logical
+Step 5 Preview,DG100_Q1,perceptual
+Step 5 Preview,DG100_Q5,logical
+Step 5 Preview,DG100_Q8,perceptual
+Step 5 Preview,DG101_Q1,logical
+Step 5 Preview,DG101_Q7,other
+Step 5 Preview,DG102_Q1,logical
+Step 5 Preview,DG102_Q7,other
+Step 5 Preview,DG102_Q8,logical
+Step 5 Preview,DG103_Q3,logical
+Step 5 Preview,DG103_Q4,logical
+Step 5 Preview,DG103_Q7,logical
+Step 5 Preview,DG104_Q8,logical
+Step 5 Preview,DG105_Q3,logical
+Step 5 Preview,DG105_Q4,logical
+Step 5 Preview,DG105_Q5,logical
+Step 5 Preview,DG105_Q7,perceptual
+Step 5 Preview,DG106_Q8,perceptual
+Step 5 Preview,DG107_Q1,perceptual
+Step 5 Preview,DG107_Q3,logical
+Step 5 Preview,DG107_Q4,logical
+Step 5 Preview,DG107_Q5,logical
+Step 5 Preview,DG107_Q6,logical
+Step 5 Preview,DG107_Q8,logical
+Step 5 Preview,DG108_Q2,logical
+Step 5 Preview,DG108_Q4,perceptual
+Step 5 Preview,DG108_Q6,logical
+Step 5 Preview,DG108_Q8,logical
+Step 5 Preview,DG109_Q1,other
+Step 5 Preview,DG109_Q2,perceptual
+Step 5 Preview,DG109_Q4,logical
+Step 5 Preview,DG109_Q5,logical
+Step 5 Preview,DG109_Q6,logical
+Step 5 Preview,DG109_Q7,other
+Step 5 Preview,DG109_Q8,perceptual
+Step 5 Preview,DG110_Q3,logical
+Step 5 Preview,DG110_Q4,logical
+Step 5 Preview,DG110_Q5,logical
+Step 5 Preview,DG110_Q7,other
+Step 5 Preview,DG111_Q2,perceptual
+Step 5 Preview,DG111_Q7,perceptual
+Step 5 Preview,DG112_Q1,logical
+Step 5 Preview,DG112_Q2,logical
+Step 5 Preview,DG112_Q4,logical
+Step 5 Preview,DG112_Q5,logical
+Step 5 Preview,DG112_Q6,logical
+Step 5 Preview,DG112_Q7,other
+Step 5 Preview,DG112_Q8,other
+Step 5 Preview,DG113_Q4,perceptual
+Step 5 Preview,DG113_Q5,logical
+Step 5 Preview,DG113_Q6,other
+Step 5 Preview,DG113_Q8,logical
+Step 5 Preview,DG114_Q1,perceptual
+Step 5 Preview,DG114_Q4,logical
+Step 5 Preview,DG114_Q6,logical
+Step 5 Preview,DG114_Q8,logical
+Step 5 Preview,DG115_Q1,logical
+Step 5 Preview,DG115_Q2,logical
+Step 5 Preview,DG115_Q3,logical
+Step 5 Preview,DG115_Q4,logical
+Step 5 Preview,DG115_Q5,logical
+Step 5 Preview,DG115_Q6,other
+Step 5 Preview,DG115_Q7,logical
+Step 5 Preview,DG115_Q8,logical
+Step 5 Preview,DG116_Q2,logical
+Step 5 Preview,DG116_Q3,logical
+Step 5 Preview,DG116_Q5,logical
+Step 5 Preview,DG116_Q6,logical
+Step 5 Preview,DG116_Q8,logical
+Step 5 Preview,DG117_Q1,logical
+Step 5 Preview,DG117_Q4,logical
+Step 5 Preview,DG117_Q5,logical
+Step 5 Preview,DG117_Q7,perceptual
+Step 5 Preview,DG118_Q4,logical
+Step 5 Preview,DG118_Q5,logical
+Step 5 Preview,DG118_Q6,logical
+Step 5 Preview,DG118_Q8,logical
+Step 5 Preview,DG119_Q1,logical
+Step 5 Preview,DG119_Q2,logical
+Step 5 Preview,DG119_Q3,logical
+Step 5 Preview,DG119_Q4,logical
+Step 5 Preview,DG119_Q5,logical
+Step 5 Preview,DG119_Q6,logical
+Step 5 Preview,DG119_Q7,logical
+Step 5 Preview,DG119_Q8,perceptual
+Step 5 Preview,DG120_Q1,logical
+MiniMax-M3.1-Flash,DG001_Q1,perceptual
+MiniMax-M3.1-Flash,DG001_Q2,hallucination
+MiniMax-M3.1-Flash,DG001_Q3,logical
+MiniMax-M3.1-Flash,DG001_Q4,logical
+MiniMax-M3.1-Flash,DG001_Q5,logical
+MiniMax-M3.1-Flash,DG001_Q6,logical
+MiniMax-M3.1-Flash,DG002_Q1,logical
+MiniMax-M3.1-Flash,DG002_Q2,logical
+MiniMax-M3.1-Flash,DG002_Q5,logical
+MiniMax-M3.1-Flash,DG002_Q6,logical
+MiniMax-M3.1-Flash,DG004_Q1,logical
+MiniMax-M3.1-Flash,DG004_Q4,logical
+MiniMax-M3.1-Flash,DG004_Q5,logical
+MiniMax-M3.1-Flash,DG005_Q1,logical
+MiniMax-M3.1-Flash,DG005_Q2,logical
+MiniMax-M3.1-Flash,DG005_Q3,logical
+MiniMax-M3.1-Flash,DG005_Q4,logical
+MiniMax-M3.1-Flash,DG005_Q5,logical
+MiniMax-M3.1-Flash,DG005_Q7,logical
+MiniMax-M3.1-Flash,DG005_Q9,logical
+MiniMax-M3.1-Flash,DG005_Q10,logical
+MiniMax-M3.1-Flash,DG006_Q1,logical
+MiniMax-M3.1-Flash,DG006_Q3,logical
+MiniMax-M3.1-Flash,DG006_Q4,perceptual
+MiniMax-M3.1-Flash,DG007_Q2,logical
+MiniMax-M3.1-Flash,DG007_Q3,perceptual
+MiniMax-M3.1-Flash,DG007_Q4,logical
+MiniMax-M3.1-Flash,DG007_Q5,logical
+MiniMax-M3.1-Flash,DG007_Q7,logical
+MiniMax-M3.1-Flash,DG008_Q1,logical
+MiniMax-M3.1-Flash,DG008_Q2,logical
+MiniMax-M3.1-Flash,DG008_Q3,logical
+MiniMax-M3.1-Flash,DG008_Q4,logical
+MiniMax-M3.1-Flash,DG008_Q5,perceptual
+MiniMax-M3.1-Flash,DG008_Q6,logical
+MiniMax-M3.1-Flash,DG008_Q7,logical
+MiniMax-M3.1-Flash,DG008_Q8,logical
+MiniMax-M3.1-Flash,DG010_Q1,logical
+MiniMax-M3.1-Flash,DG010_Q2,logical
+MiniMax-M3.1-Flash,DG010_Q3,logical
+MiniMax-M3.1-Flash,DG010_Q4,logical
+MiniMax-M3.1-Flash,DG010_Q5,logical
+MiniMax-M3.1-Flash,DG010_Q7,logical
+MiniMax-M3.1-Flash,DG010_Q8,logical
+MiniMax-M3.1-Flash,DG010_Q9,logical
+MiniMax-M3.1-Flash,DG010_Q10,logical
+MiniMax-M3.1-Flash,DG010_Q11,logical
+MiniMax-M3.1-Flash,DG010_Q12,logical
+MiniMax-M3.1-Flash,DG011_Q1,logical
+MiniMax-M3.1-Flash,DG011_Q2,logical
+MiniMax-M3.1-Flash,DG011_Q3,perceptual
+MiniMax-M3.1-Flash,DG011_Q4,logical
+MiniMax-M3.1-Flash,DG011_Q5,hallucination
+MiniMax-M3.1-Flash,DG011_Q6,hallucination
+MiniMax-M3.1-Flash,DG011_Q7,perceptual
+MiniMax-M3.1-Flash,DG011_Q8,hallucination
+MiniMax-M3.1-Flash,DG011_Q9,hallucination
+MiniMax-M3.1-Flash,DG012_Q1,logical
+MiniMax-M3.1-Flash,DG012_Q2,logical
+MiniMax-M3.1-Flash,DG012_Q5,logical
+MiniMax-M3.1-Flash,DG012_Q6,perceptual
+MiniMax-M3.1-Flash,DG012_Q8,perceptual
+MiniMax-M3.1-Flash,DG012_Q9,logical
+MiniMax-M3.1-Flash,DG013_Q2,logical
+MiniMax-M3.1-Flash,DG013_Q4,logical
+MiniMax-M3.1-Flash,DG013_Q6,logical
+MiniMax-M3.1-Flash,DG013_Q7,logical
+MiniMax-M3.1-Flash,DG013_Q11,other
+MiniMax-M3.1-Flash,DG014_Q1,logical
+MiniMax-M3.1-Flash,DG014_Q3,logical
+MiniMax-M3.1-Flash,DG014_Q5,logical
+MiniMax-M3.1-Flash,DG014_Q6,logical
+MiniMax-M3.1-Flash,DG014_Q9,logical
+MiniMax-M3.1-Flash,DG015_Q1,logical
+MiniMax-M3.1-Flash,DG015_Q2,logical
+MiniMax-M3.1-Flash,DG015_Q3,logical
+MiniMax-M3.1-Flash,DG015_Q4,logical
+MiniMax-M3.1-Flash,DG015_Q5,logical
+MiniMax-M3.1-Flash,DG015_Q6,logical
+MiniMax-M3.1-Flash,DG015_Q7,logical
+MiniMax-M3.1-Flash,DG016_Q8,logical
+MiniMax-M3.1-Flash,DG017_Q3,logical
+MiniMax-M3.1-Flash,DG017_Q4,logical
+MiniMax-M3.1-Flash,DG017_Q5,logical
+MiniMax-M3.1-Flash,DG017_Q7,logical
+MiniMax-M3.1-Flash,DG017_Q8,logical
+MiniMax-M3.1-Flash,DG018_Q1,logical
+MiniMax-M3.1-Flash,DG019_Q1,other
+MiniMax-M3.1-Flash,DG019_Q2,logical
+MiniMax-M3.1-Flash,DG019_Q4,logical
+MiniMax-M3.1-Flash,DG020_Q1,logical
+MiniMax-M3.1-Flash,DG020_Q2,logical
+MiniMax-M3.1-Flash,DG020_Q3,logical
+MiniMax-M3.1-Flash,DG020_Q5,logical
+MiniMax-M3.1-Flash,DG020_Q6,perceptual
+MiniMax-M3.1-Flash,DG020_Q8,logical
+MiniMax-M3.1-Flash,DG021_Q1,perceptual
+MiniMax-M3.1-Flash,DG021_Q2,perceptual
+MiniMax-M3.1-Flash,DG021_Q8,hallucination
+MiniMax-M3.1-Flash,DG021_Q9,perceptual
+MiniMax-M3.1-Flash,DG022_Q1,logical
+MiniMax-M3.1-Flash,DG022_Q3,logical
+MiniMax-M3.1-Flash,DG023_Q1,logical
+MiniMax-M3.1-Flash,DG023_Q2,logical
+MiniMax-M3.1-Flash,DG023_Q3,logical
+MiniMax-M3.1-Flash,DG023_Q4,logical
+MiniMax-M3.1-Flash,DG023_Q5,logical
+MiniMax-M3.1-Flash,DG023_Q6,logical
+MiniMax-M3.1-Flash,DG023_Q7,logical
+MiniMax-M3.1-Flash,DG023_Q8,logical
+MiniMax-M3.1-Flash,DG023_Q9,logical
+MiniMax-M3.1-Flash,DG023_Q10,logical
+MiniMax-M3.1-Flash,DG023_Q11,logical
+MiniMax-M3.1-Flash,DG023_Q12,other
+MiniMax-M3.1-Flash,DG023_Q14,logical
+MiniMax-M3.1-Flash,DG023_Q15,logical
+MiniMax-M3.1-Flash,DG024_Q1,logical
+MiniMax-M3.1-Flash,DG024_Q3,logical
+MiniMax-M3.1-Flash,DG024_Q4,logical
+MiniMax-M3.1-Flash,DG024_Q5,other
+MiniMax-M3.1-Flash,DG024_Q6,logical
+MiniMax-M3.1-Flash,DG024_Q7,logical
+MiniMax-M3.1-Flash,DG025_Q1,perceptual
+MiniMax-M3.1-Flash,DG025_Q4,logical
+MiniMax-M3.1-Flash,DG025_Q5,other
+MiniMax-M3.1-Flash,DG025_Q6,other
+MiniMax-M3.1-Flash,DG025_Q8,logical
+MiniMax-M3.1-Flash,DG026_Q1,logical
+MiniMax-M3.1-Flash,DG026_Q2,perceptual
+MiniMax-M3.1-Flash,DG026_Q3,logical
+MiniMax-M3.1-Flash,DG026_Q4,logical
+MiniMax-M3.1-Flash,DG026_Q5,logical
+MiniMax-M3.1-Flash,DG026_Q6,logical
+MiniMax-M3.1-Flash,DG026_Q7,logical
+MiniMax-M3.1-Flash,DG026_Q8,logical
+MiniMax-M3.1-Flash,DG027_Q1,logical
+MiniMax-M3.1-Flash,DG027_Q2,logical
+MiniMax-M3.1-Flash,DG027_Q3,perceptual
+MiniMax-M3.1-Flash,DG027_Q4,logical
+MiniMax-M3.1-Flash,DG027_Q5,logical
+MiniMax-M3.1-Flash,DG027_Q6,logical
+MiniMax-M3.1-Flash,DG027_Q7,logical
+MiniMax-M3.1-Flash,DG027_Q8,logical
+MiniMax-M3.1-Flash,DG027_Q9,logical
+MiniMax-M3.1-Flash,DG028_Q3,logical
+MiniMax-M3.1-Flash,DG028_Q9,logical
+MiniMax-M3.1-Flash,DG028_Q10,logical
+MiniMax-M3.1-Flash,DG029_Q1,logical
+MiniMax-M3.1-Flash,DG029_Q2,logical
+MiniMax-M3.1-Flash,DG029_Q3,logical
+MiniMax-M3.1-Flash,DG029_Q4,logical
+MiniMax-M3.1-Flash,DG029_Q5,perceptual
+MiniMax-M3.1-Flash,DG029_Q6,logical
+MiniMax-M3.1-Flash,DG029_Q7,logical
+MiniMax-M3.1-Flash,DG029_Q8,logical
+MiniMax-M3.1-Flash,DG030_Q1,other
+MiniMax-M3.1-Flash,DG030_Q2,logical
+MiniMax-M3.1-Flash,DG030_Q3,logical
+MiniMax-M3.1-Flash,DG030_Q4,logical
+MiniMax-M3.1-Flash,DG030_Q5,logical
+MiniMax-M3.1-Flash,DG030_Q6,logical
+MiniMax-M3.1-Flash,DG030_Q7,logical
+MiniMax-M3.1-Flash,DG030_Q8,logical
+MiniMax-M3.1-Flash,DG031_Q2,logical
+MiniMax-M3.1-Flash,DG031_Q4,logical
+MiniMax-M3.1-Flash,DG031_Q5,perceptual
+MiniMax-M3.1-Flash,DG031_Q7,logical
+MiniMax-M3.1-Flash,DG032_Q1,logical
+MiniMax-M3.1-Flash,DG032_Q2,perceptual
+MiniMax-M3.1-Flash,DG032_Q5,logical
+MiniMax-M3.1-Flash,DG032_Q6,logical
+MiniMax-M3.1-Flash,DG032_Q7,logical
+MiniMax-M3.1-Flash,DG032_Q8,logical
+MiniMax-M3.1-Flash,DG032_Q9,logical
+MiniMax-M3.1-Flash,DG032_Q10,logical
+MiniMax-M3.1-Flash,DG033_Q1,other
+MiniMax-M3.1-Flash,DG033_Q2,logical
+MiniMax-M3.1-Flash,DG033_Q3,perceptual
+MiniMax-M3.1-Flash,DG033_Q5,logical
+MiniMax-M3.1-Flash,DG034_Q1,logical
+MiniMax-M3.1-Flash,DG034_Q3,logical
+MiniMax-M3.1-Flash,DG034_Q4,logical
+MiniMax-M3.1-Flash,DG034_Q5,logical
+MiniMax-M3.1-Flash,DG034_Q6,logical
+MiniMax-M3.1-Flash,DG035_Q3,logical
+MiniMax-M3.1-Flash,DG036_Q1,logical
+MiniMax-M3.1-Flash,DG036_Q2,logical
+MiniMax-M3.1-Flash,DG036_Q4,perceptual
+MiniMax-M3.1-Flash,DG036_Q5,perceptual
+MiniMax-M3.1-Flash,DG036_Q6,logical
+MiniMax-M3.1-Flash,DG036_Q7,logical
+MiniMax-M3.1-Flash,DG036_Q8,perceptual
+MiniMax-M3.1-Flash,DG037_Q1,logical
+MiniMax-M3.1-Flash,DG037_Q4,logical
+MiniMax-M3.1-Flash,DG037_Q6,logical
+MiniMax-M3.1-Flash,DG037_Q7,logical
+MiniMax-M3.1-Flash,DG037_Q8,logical
+MiniMax-M3.1-Flash,DG038_Q2,perceptual
+MiniMax-M3.1-Flash,DG038_Q3,logical
+MiniMax-M3.1-Flash,DG038_Q4,logical
+MiniMax-M3.1-Flash,DG038_Q5,logical
+MiniMax-M3.1-Flash,DG038_Q7,logical
+MiniMax-M3.1-Flash,DG038_Q8,logical
+MiniMax-M3.1-Flash,DG039_Q1,logical
+MiniMax-M3.1-Flash,DG039_Q2,logical
+MiniMax-M3.1-Flash,DG039_Q3,logical
+MiniMax-M3.1-Flash,DG039_Q5,logical
+MiniMax-M3.1-Flash,DG039_Q6,logical
+MiniMax-M3.1-Flash,DG039_Q7,logical
+MiniMax-M3.1-Flash,DG039_Q8,logical
+MiniMax-M3.1-Flash,DG040_Q1,logical
+MiniMax-M3.1-Flash,DG040_Q3,logical
+MiniMax-M3.1-Flash,DG040_Q4,logical
+MiniMax-M3.1-Flash,DG040_Q5,logical
+MiniMax-M3.1-Flash,DG040_Q8,perceptual
+MiniMax-M3.1-Flash,DG041_Q1,perceptual
+MiniMax-M3.1-Flash,DG041_Q2,logical
+MiniMax-M3.1-Flash,DG041_Q4,other
+MiniMax-M3.1-Flash,DG041_Q5,logical
+MiniMax-M3.1-Flash,DG041_Q6,logical
+MiniMax-M3.1-Flash,DG042_Q1,logical
+MiniMax-M3.1-Flash,DG042_Q2,logical
+MiniMax-M3.1-Flash,DG042_Q3,perceptual
+MiniMax-M3.1-Flash,DG042_Q4,logical
+MiniMax-M3.1-Flash,DG042_Q5,logical
+MiniMax-M3.1-Flash,DG042_Q6,logical
+MiniMax-M3.1-Flash,DG042_Q7,logical
+MiniMax-M3.1-Flash,DG042_Q8,logical
+MiniMax-M3.1-Flash,DG042_Q9,perceptual
+MiniMax-M3.1-Flash,DG043_Q1,logical
+MiniMax-M3.1-Flash,DG043_Q2,perceptual
+MiniMax-M3.1-Flash,DG043_Q3,logical
+MiniMax-M3.1-Flash,DG043_Q4,logical
+MiniMax-M3.1-Flash,DG044_Q1,logical
+MiniMax-M3.1-Flash,DG044_Q2,logical
+MiniMax-M3.1-Flash,DG044_Q5,logical
+MiniMax-M3.1-Flash,DG044_Q6,logical
+MiniMax-M3.1-Flash,DG045_Q1,logical
+MiniMax-M3.1-Flash,DG045_Q2,logical
+MiniMax-M3.1-Flash,DG045_Q4,logical
+MiniMax-M3.1-Flash,DG045_Q8,logical
+MiniMax-M3.1-Flash,DG046_Q1,perceptual
+MiniMax-M3.1-Flash,DG046_Q2,logical
+MiniMax-M3.1-Flash,DG046_Q4,logical
+MiniMax-M3.1-Flash,DG046_Q5,logical
+MiniMax-M3.1-Flash,DG046_Q6,logical
+MiniMax-M3.1-Flash,DG046_Q8,perceptual
+MiniMax-M3.1-Flash,DG047_Q1,logical
+MiniMax-M3.1-Flash,DG047_Q3,logical
+MiniMax-M3.1-Flash,DG047_Q4,perceptual
+MiniMax-M3.1-Flash,DG047_Q5,logical
+MiniMax-M3.1-Flash,DG047_Q6,logical
+MiniMax-M3.1-Flash,DG047_Q7,other
+MiniMax-M3.1-Flash,DG047_Q9,other
+MiniMax-M3.1-Flash,DG048_Q9,logical
+MiniMax-M3.1-Flash,DG049_Q1,logical
+MiniMax-M3.1-Flash,DG049_Q2,hallucination
+MiniMax-M3.1-Flash,DG049_Q4,logical
+MiniMax-M3.1-Flash,DG049_Q6,logical
+MiniMax-M3.1-Flash,DG049_Q10,logical
+MiniMax-M3.1-Flash,DG050_Q3,logical
+MiniMax-M3.1-Flash,DG050_Q5,perceptual
+MiniMax-M3.1-Flash,DG050_Q7,logical
+MiniMax-M3.1-Flash,DG051_Q1,logical
+MiniMax-M3.1-Flash,DG051_Q3,logical
+MiniMax-M3.1-Flash,DG051_Q5,logical
+MiniMax-M3.1-Flash,DG051_Q6,logical
+MiniMax-M3.1-Flash,DG051_Q7,logical
+MiniMax-M3.1-Flash,DG051_Q8,logical
+MiniMax-M3.1-Flash,DG052_Q1,perceptual
+MiniMax-M3.1-Flash,DG052_Q4,logical
+MiniMax-M3.1-Flash,DG052_Q5,perceptual
+MiniMax-M3.1-Flash,DG052_Q6,logical
+MiniMax-M3.1-Flash,DG052_Q8,logical
+MiniMax-M3.1-Flash,DG053_Q2,other
+MiniMax-M3.1-Flash,DG053_Q3,logical
+MiniMax-M3.1-Flash,DG053_Q4,logical
+MiniMax-M3.1-Flash,DG053_Q5,logical
+MiniMax-M3.1-Flash,DG053_Q6,logical
+MiniMax-M3.1-Flash,DG054_Q3,logical
+MiniMax-M3.1-Flash,DG054_Q4,logical
+MiniMax-M3.1-Flash,DG054_Q5,logical
+MiniMax-M3.1-Flash,DG054_Q6,logical
+MiniMax-M3.1-Flash,DG054_Q7,logical
+MiniMax-M3.1-Flash,DG054_Q8,logical
+MiniMax-M3.1-Flash,DG054_Q9,logical
+MiniMax-M3.1-Flash,DG054_Q10,logical
+MiniMax-M3.1-Flash,DG055_Q1,logical
+MiniMax-M3.1-Flash,DG055_Q3,logical
+MiniMax-M3.1-Flash,DG055_Q6,perceptual
+MiniMax-M3.1-Flash,DG056_Q1,logical
+MiniMax-M3.1-Flash,DG056_Q2,other
+MiniMax-M3.1-Flash,DG056_Q5,logical
+MiniMax-M3.1-Flash,DG057_Q1,other
+MiniMax-M3.1-Flash,DG057_Q2,other
+MiniMax-M3.1-Flash,DG057_Q3,other
+MiniMax-M3.1-Flash,DG057_Q5,perceptual
+MiniMax-M3.1-Flash,DG057_Q7,hallucination
+MiniMax-M3.1-Flash,DG058_Q1,logical
+MiniMax-M3.1-Flash,DG058_Q2,other
+MiniMax-M3.1-Flash,DG058_Q3,other
+MiniMax-M3.1-Flash,DG058_Q5,perceptual
+MiniMax-M3.1-Flash,DG058_Q6,logical
+MiniMax-M3.1-Flash,DG058_Q7,logical
+MiniMax-M3.1-Flash,DG058_Q8,logical
+MiniMax-M3.1-Flash,DG059_Q2,other
+MiniMax-M3.1-Flash,DG059_Q3,perceptual
+MiniMax-M3.1-Flash,DG059_Q8,logical
+MiniMax-M3.1-Flash,DG060_Q2,logical
+MiniMax-M3.1-Flash,DG060_Q3,hallucination
+MiniMax-M3.1-Flash,DG060_Q4,logical
+MiniMax-M3.1-Flash,DG060_Q6,logical
+MiniMax-M3.1-Flash,DG060_Q7,logical
+MiniMax-M3.1-Flash,DG060_Q8,logical
+MiniMax-M3.1-Flash,DG061_Q1,logical
+MiniMax-M3.1-Flash,DG061_Q2,logical
+MiniMax-M3.1-Flash,DG061_Q5,logical
+MiniMax-M3.1-Flash,DG061_Q6,logical
+MiniMax-M3.1-Flash,DG061_Q7,logical
+MiniMax-M3.1-Flash,DG061_Q9,logical
+MiniMax-M3.1-Flash,DG062_Q1,logical
+MiniMax-M3.1-Flash,DG062_Q2,perceptual
+MiniMax-M3.1-Flash,DG062_Q4,logical
+MiniMax-M3.1-Flash,DG062_Q5,logical
+MiniMax-M3.1-Flash,DG063_Q3,logical
+MiniMax-M3.1-Flash,DG063_Q4,logical
+MiniMax-M3.1-Flash,DG063_Q6,perceptual
+MiniMax-M3.1-Flash,DG063_Q7,logical
+MiniMax-M3.1-Flash,DG064_Q1,perceptual
+MiniMax-M3.1-Flash,DG064_Q3,logical
+MiniMax-M3.1-Flash,DG064_Q4,perceptual
+MiniMax-M3.1-Flash,DG064_Q5,logical
+MiniMax-M3.1-Flash,DG065_Q1,perceptual
+MiniMax-M3.1-Flash,DG065_Q3,logical
+MiniMax-M3.1-Flash,DG065_Q4,logical
+MiniMax-M3.1-Flash,DG065_Q6,logical
+MiniMax-M3.1-Flash,DG066_Q1,logical
+MiniMax-M3.1-Flash,DG066_Q2,logical
+MiniMax-M3.1-Flash,DG066_Q3,logical
+MiniMax-M3.1-Flash,DG066_Q4,logical
+MiniMax-M3.1-Flash,DG066_Q6,logical
+MiniMax-M3.1-Flash,DG067_Q1,other
+MiniMax-M3.1-Flash,DG067_Q2,hallucination
+MiniMax-M3.1-Flash,DG067_Q3,logical
+MiniMax-M3.1-Flash,DG067_Q4,logical
+MiniMax-M3.1-Flash,DG067_Q5,logical
+MiniMax-M3.1-Flash,DG067_Q6,logical
+MiniMax-M3.1-Flash,DG067_Q8,logical
+MiniMax-M3.1-Flash,DG068_Q1,logical
+MiniMax-M3.1-Flash,DG068_Q4,logical
+MiniMax-M3.1-Flash,DG068_Q5,perceptual
+MiniMax-M3.1-Flash,DG069_Q1,logical
+MiniMax-M3.1-Flash,DG069_Q2,logical
+MiniMax-M3.1-Flash,DG069_Q3,logical
+MiniMax-M3.1-Flash,DG069_Q4,logical
+MiniMax-M3.1-Flash,DG070_Q2,logical
+MiniMax-M3.1-Flash,DG070_Q3,logical
+MiniMax-M3.1-Flash,DG070_Q4,logical
+MiniMax-M3.1-Flash,DG070_Q6,logical
+MiniMax-M3.1-Flash,DG071_Q1,logical
+MiniMax-M3.1-Flash,DG071_Q2,logical
+MiniMax-M3.1-Flash,DG071_Q3,hallucination
+MiniMax-M3.1-Flash,DG071_Q5,logical
+MiniMax-M3.1-Flash,DG071_Q6,logical
+MiniMax-M3.1-Flash,DG072_Q1,logical
+MiniMax-M3.1-Flash,DG072_Q2,logical
+MiniMax-M3.1-Flash,DG072_Q3,logical
+MiniMax-M3.1-Flash,DG072_Q4,logical
+MiniMax-M3.1-Flash,DG072_Q5,perceptual
+MiniMax-M3.1-Flash,DG072_Q6,logical
+MiniMax-M3.1-Flash,DG073_Q1,logical
+MiniMax-M3.1-Flash,DG073_Q2,logical
+MiniMax-M3.1-Flash,DG073_Q3,logical
+MiniMax-M3.1-Flash,DG073_Q4,logical
+MiniMax-M3.1-Flash,DG073_Q6,other
+MiniMax-M3.1-Flash,DG073_Q7,perceptual
+MiniMax-M3.1-Flash,DG073_Q8,other
+MiniMax-M3.1-Flash,DG074_Q1,logical
+MiniMax-M3.1-Flash,DG074_Q2,perceptual
+MiniMax-M3.1-Flash,DG074_Q3,logical
+MiniMax-M3.1-Flash,DG074_Q4,logical
+MiniMax-M3.1-Flash,DG074_Q5,logical
+MiniMax-M3.1-Flash,DG075_Q1,perceptual
+MiniMax-M3.1-Flash,DG075_Q4,perceptual
+MiniMax-M3.1-Flash,DG076_Q1,logical
+MiniMax-M3.1-Flash,DG076_Q2,logical
+MiniMax-M3.1-Flash,DG076_Q3,logical
+MiniMax-M3.1-Flash,DG076_Q4,logical
+MiniMax-M3.1-Flash,DG076_Q5,logical
+MiniMax-M3.1-Flash,DG076_Q6,logical
+MiniMax-M3.1-Flash,DG077_Q1,logical
+MiniMax-M3.1-Flash,DG077_Q2,logical
+MiniMax-M3.1-Flash,DG077_Q3,logical
+MiniMax-M3.1-Flash,DG077_Q4,logical
+MiniMax-M3.1-Flash,DG077_Q5,other
+MiniMax-M3.1-Flash,DG077_Q6,logical
+MiniMax-M3.1-Flash,DG077_Q7,logical
+MiniMax-M3.1-Flash,DG077_Q8,logical
+MiniMax-M3.1-Flash,DG078_Q1,logical
+MiniMax-M3.1-Flash,DG078_Q2,other
+MiniMax-M3.1-Flash,DG078_Q7,perceptual
+MiniMax-M3.1-Flash,DG079_Q1,logical
+MiniMax-M3.1-Flash,DG079_Q2,logical
+MiniMax-M3.1-Flash,DG079_Q5,perceptual
+MiniMax-M3.1-Flash,DG080_Q2,logical
+MiniMax-M3.1-Flash,DG080_Q6,perceptual
+MiniMax-M3.1-Flash,DG080_Q8,logical
+MiniMax-M3.1-Flash,DG081_Q3,logical
+MiniMax-M3.1-Flash,DG081_Q4,logical
+MiniMax-M3.1-Flash,DG082_Q3,logical
+MiniMax-M3.1-Flash,DG082_Q4,logical
+MiniMax-M3.1-Flash,DG082_Q5,logical
+MiniMax-M3.1-Flash,DG083_Q1,logical
+MiniMax-M3.1-Flash,DG083_Q2,logical
+MiniMax-M3.1-Flash,DG083_Q3,logical
+MiniMax-M3.1-Flash,DG083_Q4,logical
+MiniMax-M3.1-Flash,DG083_Q5,logical
+MiniMax-M3.1-Flash,DG083_Q6,logical
+MiniMax-M3.1-Flash,DG083_Q7,logical
+MiniMax-M3.1-Flash,DG084_Q1,logical
+MiniMax-M3.1-Flash,DG084_Q2,perceptual
+MiniMax-M3.1-Flash,DG084_Q5,logical
+MiniMax-M3.1-Flash,DG084_Q6,perceptual
+MiniMax-M3.1-Flash,DG085_Q1,logical
+MiniMax-M3.1-Flash,DG085_Q2,perceptual
+MiniMax-M3.1-Flash,DG085_Q3,logical
+MiniMax-M3.1-Flash,DG085_Q4,logical
+MiniMax-M3.1-Flash,DG085_Q5,logical
+MiniMax-M3.1-Flash,DG085_Q6,perceptual
+MiniMax-M3.1-Flash,DG086_Q1,logical
+MiniMax-M3.1-Flash,DG086_Q2,logical
+MiniMax-M3.1-Flash,DG086_Q3,logical
+MiniMax-M3.1-Flash,DG086_Q4,logical
+MiniMax-M3.1-Flash,DG086_Q5,logical
+MiniMax-M3.1-Flash,DG086_Q6,logical
+MiniMax-M3.1-Flash,DG086_Q7,logical
+MiniMax-M3.1-Flash,DG087_Q1,other
+MiniMax-M3.1-Flash,DG087_Q4,logical
+MiniMax-M3.1-Flash,DG087_Q6,logical
+MiniMax-M3.1-Flash,DG088_Q1,logical
+MiniMax-M3.1-Flash,DG088_Q2,logical
+MiniMax-M3.1-Flash,DG088_Q3,logical
+MiniMax-M3.1-Flash,DG088_Q4,logical
+MiniMax-M3.1-Flash,DG088_Q5,logical
+MiniMax-M3.1-Flash,DG088_Q6,logical
+MiniMax-M3.1-Flash,DG089_Q2,logical
+MiniMax-M3.1-Flash,DG089_Q3,logical
+MiniMax-M3.1-Flash,DG089_Q4,logical
+MiniMax-M3.1-Flash,DG090_Q1,logical
+MiniMax-M3.1-Flash,DG090_Q2,logical
+MiniMax-M3.1-Flash,DG090_Q3,logical
+MiniMax-M3.1-Flash,DG090_Q4,logical
+MiniMax-M3.1-Flash,DG090_Q5,logical
+MiniMax-M3.1-Flash,DG090_Q6,logical
+MiniMax-M3.1-Flash,DG091_Q1,logical
+MiniMax-M3.1-Flash,DG091_Q4,logical
+MiniMax-M3.1-Flash,DG092_Q2,logical
+MiniMax-M3.1-Flash,DG092_Q4,logical
+MiniMax-M3.1-Flash,DG092_Q8,logical
+MiniMax-M3.1-Flash,DG093_Q1,logical
+MiniMax-M3.1-Flash,DG093_Q2,logical
+MiniMax-M3.1-Flash,DG093_Q3,logical
+MiniMax-M3.1-Flash,DG093_Q4,perceptual
+MiniMax-M3.1-Flash,DG094_Q3,logical
+MiniMax-M3.1-Flash,DG094_Q4,logical
+MiniMax-M3.1-Flash,DG094_Q6,perceptual
+MiniMax-M3.1-Flash,DG095_Q6,logical
+MiniMax-M3.1-Flash,DG096_Q5,logical
+MiniMax-M3.1-Flash,DG097_Q8,logical
+MiniMax-M3.1-Flash,DG098_Q1,logical
+MiniMax-M3.1-Flash,DG098_Q2,logical
+MiniMax-M3.1-Flash,DG098_Q4,logical
+MiniMax-M3.1-Flash,DG098_Q5,other
+MiniMax-M3.1-Flash,DG098_Q6,logical
+MiniMax-M3.1-Flash,DG099_Q2,perceptual
+MiniMax-M3.1-Flash,DG099_Q3,other
+MiniMax-M3.1-Flash,DG100_Q1,logical
+MiniMax-M3.1-Flash,DG100_Q4,logical
+MiniMax-M3.1-Flash,DG100_Q5,perceptual
+MiniMax-M3.1-Flash,DG102_Q1,logical
+MiniMax-M3.1-Flash,DG102_Q7,logical
+MiniMax-M3.1-Flash,DG102_Q8,logical
+MiniMax-M3.1-Flash,DG103_Q2,other
+MiniMax-M3.1-Flash,DG103_Q3,logical
+MiniMax-M3.1-Flash,DG103_Q7,logical
+MiniMax-M3.1-Flash,DG103_Q8,logical
+MiniMax-M3.1-Flash,DG104_Q1,other
+MiniMax-M3.1-Flash,DG105_Q3,logical
+MiniMax-M3.1-Flash,DG105_Q5,logical
+MiniMax-M3.1-Flash,DG105_Q7,logical
+MiniMax-M3.1-Flash,DG106_Q2,perceptual
+MiniMax-M3.1-Flash,DG106_Q3,logical
+MiniMax-M3.1-Flash,DG106_Q5,perceptual
+MiniMax-M3.1-Flash,DG106_Q6,perceptual
+MiniMax-M3.1-Flash,DG106_Q8,logical
+MiniMax-M3.1-Flash,DG107_Q6,logical
+MiniMax-M3.1-Flash,DG107_Q7,logical
+MiniMax-M3.1-Flash,DG107_Q8,logical
+MiniMax-M3.1-Flash,DG108_Q2,logical
+MiniMax-M3.1-Flash,DG108_Q5,logical
+MiniMax-M3.1-Flash,DG108_Q6,logical
+MiniMax-M3.1-Flash,DG108_Q8,perceptual
+MiniMax-M3.1-Flash,DG109_Q1,logical
+MiniMax-M3.1-Flash,DG109_Q2,logical
+MiniMax-M3.1-Flash,DG109_Q4,logical
+MiniMax-M3.1-Flash,DG109_Q5,logical
+MiniMax-M3.1-Flash,DG109_Q6,logical
+MiniMax-M3.1-Flash,DG109_Q8,logical
+MiniMax-M3.1-Flash,DG110_Q4,logical
+MiniMax-M3.1-Flash,DG110_Q5,logical
+MiniMax-M3.1-Flash,DG111_Q4,logical
+MiniMax-M3.1-Flash,DG112_Q1,logical
+MiniMax-M3.1-Flash,DG112_Q4,logical
+MiniMax-M3.1-Flash,DG112_Q6,logical
+MiniMax-M3.1-Flash,DG112_Q7,logical
+MiniMax-M3.1-Flash,DG112_Q8,logical
+MiniMax-M3.1-Flash,DG113_Q8,perceptual
+MiniMax-M3.1-Flash,DG114_Q1,logical
+MiniMax-M3.1-Flash,DG114_Q4,logical
+MiniMax-M3.1-Flash,DG114_Q8,perceptual
+MiniMax-M3.1-Flash,DG115_Q1,logical
+MiniMax-M3.1-Flash,DG115_Q2,logical
+MiniMax-M3.1-Flash,DG115_Q4,logical
+MiniMax-M3.1-Flash,DG115_Q5,logical
+MiniMax-M3.1-Flash,DG115_Q6,logical
+MiniMax-M3.1-Flash,DG115_Q7,logical
+MiniMax-M3.1-Flash,DG115_Q8,logical
+MiniMax-M3.1-Flash,DG116_Q2,perceptual
+MiniMax-M3.1-Flash,DG116_Q3,logical
+MiniMax-M3.1-Flash,DG116_Q5,logical
+MiniMax-M3.1-Flash,DG116_Q6,logical
+MiniMax-M3.1-Flash,DG116_Q8,logical
+MiniMax-M3.1-Flash,DG117_Q1,logical
+MiniMax-M3.1-Flash,DG117_Q3,perceptual
+MiniMax-M3.1-Flash,DG117_Q4,logical
+MiniMax-M3.1-Flash,DG117_Q5,logical
+MiniMax-M3.1-Flash,DG117_Q7,logical
+MiniMax-M3.1-Flash,DG117_Q8,logical
+MiniMax-M3.1-Flash,DG118_Q1,logical
+MiniMax-M3.1-Flash,DG118_Q4,logical
+MiniMax-M3.1-Flash,DG118_Q5,logical
+MiniMax-M3.1-Flash,DG118_Q6,logical
+MiniMax-M3.1-Flash,DG118_Q7,logical
+MiniMax-M3.1-Flash,DG118_Q8,logical
+MiniMax-M3.1-Flash,DG119_Q1,logical
+MiniMax-M3.1-Flash,DG119_Q2,perceptual
+MiniMax-M3.1-Flash,DG119_Q3,logical
+MiniMax-M3.1-Flash,DG119_Q4,logical
+MiniMax-M3.1-Flash,DG119_Q5,logical
+MiniMax-M3.1-Flash,DG119_Q6,logical
+MiniMax-M3.1-Flash,DG119_Q8,logical
+MiniMax-M3.1-Flash,DG120_Q1,logical
+MiniMax-M3.1-Flash,DG120_Q4,logical
+MiniMax-M3.1-Flash,DG120_Q6,perceptual
+MiniMax-M3.1-Flash,DG120_Q8,logical
+LongCat-2.5,DG001_Q1,logical
+LongCat-2.5,DG001_Q2,logical
+LongCat-2.5,DG001_Q3,hallucination
+LongCat-2.5,DG001_Q4,logical
+LongCat-2.5,DG001_Q5,logical
+LongCat-2.5,DG001_Q6,logical
+LongCat-2.5,DG002_Q1,perceptual
+LongCat-2.5,DG002_Q2,other
+LongCat-2.5,DG002_Q3,logical
+LongCat-2.5,DG002_Q5,perceptual
+LongCat-2.5,DG002_Q6,logical
+LongCat-2.5,DG003_Q4,other
+LongCat-2.5,DG005_Q1,other
+LongCat-2.5,DG005_Q2,perceptual
+LongCat-2.5,DG005_Q3,other
+LongCat-2.5,DG005_Q4,logical
+LongCat-2.5,DG005_Q5,other
+LongCat-2.5,DG005_Q6,logical
+LongCat-2.5,DG005_Q7,logical
+LongCat-2.5,DG005_Q8,other
+LongCat-2.5,DG005_Q9,logical
+LongCat-2.5,DG005_Q10,logical
+LongCat-2.5,DG006_Q1,perceptual
+LongCat-2.5,DG006_Q4,perceptual
+LongCat-2.5,DG006_Q6,perceptual
+LongCat-2.5,DG007_Q2,perceptual
+LongCat-2.5,DG007_Q3,other
+LongCat-2.5,DG007_Q4,logical
+LongCat-2.5,DG007_Q5,logical
+LongCat-2.5,DG007_Q6,other
+LongCat-2.5,DG007_Q7,logical
+LongCat-2.5,DG008_Q1,other
+LongCat-2.5,DG008_Q2,perceptual
+LongCat-2.5,DG008_Q3,hallucination
+LongCat-2.5,DG008_Q4,logical
+LongCat-2.5,DG008_Q6,perceptual
+LongCat-2.5,DG008_Q7,perceptual
+LongCat-2.5,DG008_Q8,perceptual
+LongCat-2.5,DG009_Q1,logical
+LongCat-2.5,DG010_Q1,other
+LongCat-2.5,DG010_Q2,logical
+LongCat-2.5,DG010_Q4,other
+LongCat-2.5,DG010_Q5,logical
+LongCat-2.5,DG010_Q7,logical
+LongCat-2.5,DG010_Q8,logical
+LongCat-2.5,DG010_Q10,other
+LongCat-2.5,DG010_Q12,logical
+LongCat-2.5,DG011_Q1,logical
+LongCat-2.5,DG011_Q2,perceptual
+LongCat-2.5,DG011_Q3,logical
+LongCat-2.5,DG011_Q4,other
+LongCat-2.5,DG011_Q5,logical
+LongCat-2.5,DG011_Q6,logical
+LongCat-2.5,DG011_Q7,other
+LongCat-2.5,DG011_Q8,logical
+LongCat-2.5,DG011_Q9,hallucination
+LongCat-2.5,DG012_Q2,logical
+LongCat-2.5,DG012_Q3,logical
+LongCat-2.5,DG012_Q5,logical
+LongCat-2.5,DG012_Q6,logical
+LongCat-2.5,DG012_Q8,logical
+LongCat-2.5,DG012_Q9,other
+LongCat-2.5,DG013_Q2,other
+LongCat-2.5,DG013_Q3,logical
+LongCat-2.5,DG013_Q6,other
+LongCat-2.5,DG013_Q11,other
+LongCat-2.5,DG014_Q1,logical
+LongCat-2.5,DG014_Q2,other
+LongCat-2.5,DG014_Q3,logical
+LongCat-2.5,DG014_Q5,logical
+LongCat-2.5,DG014_Q7,logical
+LongCat-2.5,DG015_Q1,logical
+LongCat-2.5,DG015_Q2,logical
+LongCat-2.5,DG015_Q3,logical
+LongCat-2.5,DG015_Q4,logical
+LongCat-2.5,DG015_Q5,logical
+LongCat-2.5,DG015_Q6,logical
+LongCat-2.5,DG015_Q7,other
+LongCat-2.5,DG016_Q1,other
+LongCat-2.5,DG016_Q2,logical
+LongCat-2.5,DG016_Q3,logical
+LongCat-2.5,DG016_Q5,other
+LongCat-2.5,DG016_Q6,other
+LongCat-2.5,DG017_Q3,other
+LongCat-2.5,DG017_Q4,perceptual
+LongCat-2.5,DG017_Q7,other
+LongCat-2.5,DG017_Q8,logical
+LongCat-2.5,DG018_Q3,logical
+LongCat-2.5,DG019_Q4,logical
+LongCat-2.5,DG019_Q7,logical
+LongCat-2.5,DG020_Q1,logical
+LongCat-2.5,DG020_Q3,logical
+LongCat-2.5,DG020_Q5,other
+LongCat-2.5,DG020_Q6,logical
+LongCat-2.5,DG020_Q8,logical
+LongCat-2.5,DG021_Q6,other
+LongCat-2.5,DG021_Q7,other
+LongCat-2.5,DG022_Q1,logical
+LongCat-2.5,DG022_Q2,other
+LongCat-2.5,DG022_Q3,logical
+LongCat-2.5,DG022_Q5,logical
+LongCat-2.5,DG022_Q7,logical
+LongCat-2.5,DG023_Q1,other
+LongCat-2.5,DG023_Q2,logical
+LongCat-2.5,DG023_Q3,logical
+LongCat-2.5,DG023_Q4,other
+LongCat-2.5,DG023_Q5,logical
+LongCat-2.5,DG023_Q6,logical
+LongCat-2.5,DG023_Q7,logical
+LongCat-2.5,DG023_Q8,logical
+LongCat-2.5,DG023_Q9,logical
+LongCat-2.5,DG023_Q10,logical
+LongCat-2.5,DG023_Q11,logical
+LongCat-2.5,DG023_Q14,logical
+LongCat-2.5,DG023_Q15,logical
+LongCat-2.5,DG024_Q1,logical
+LongCat-2.5,DG024_Q4,logical
+LongCat-2.5,DG024_Q5,logical
+LongCat-2.5,DG024_Q7,logical
+LongCat-2.5,DG025_Q1,logical
+LongCat-2.5,DG025_Q2,perceptual
+LongCat-2.5,DG025_Q4,logical
+LongCat-2.5,DG025_Q5,other
+LongCat-2.5,DG025_Q6,logical
+LongCat-2.5,DG025_Q8,other
+LongCat-2.5,DG026_Q1,perceptual
+LongCat-2.5,DG026_Q2,perceptual
+LongCat-2.5,DG026_Q3,logical
+LongCat-2.5,DG026_Q4,logical
+LongCat-2.5,DG026_Q5,logical
+LongCat-2.5,DG026_Q6,other
+LongCat-2.5,DG026_Q7,logical
+LongCat-2.5,DG026_Q8,logical
+LongCat-2.5,DG027_Q1,logical
+LongCat-2.5,DG027_Q2,logical
+LongCat-2.5,DG027_Q3,perceptual
+LongCat-2.5,DG027_Q4,logical
+LongCat-2.5,DG027_Q5,other
+LongCat-2.5,DG027_Q6,logical
+LongCat-2.5,DG027_Q8,logical
+LongCat-2.5,DG027_Q9,logical
+LongCat-2.5,DG028_Q1,other
+LongCat-2.5,DG028_Q2,logical
+LongCat-2.5,DG028_Q3,other
+LongCat-2.5,DG028_Q4,logical
+LongCat-2.5,DG028_Q5,logical
+LongCat-2.5,DG028_Q6,logical
+LongCat-2.5,DG028_Q7,other
+LongCat-2.5,DG028_Q9,other
+LongCat-2.5,DG028_Q10,other
+LongCat-2.5,DG029_Q1,logical
+LongCat-2.5,DG029_Q2,logical
+LongCat-2.5,DG029_Q3,perceptual
+LongCat-2.5,DG029_Q4,other
+LongCat-2.5,DG029_Q5,other
+LongCat-2.5,DG029_Q6,other
+LongCat-2.5,DG029_Q7,other
+LongCat-2.5,DG029_Q8,perceptual
+LongCat-2.5,DG030_Q1,logical
+LongCat-2.5,DG030_Q3,logical
+LongCat-2.5,DG030_Q6,logical
+LongCat-2.5,DG030_Q8,other
+LongCat-2.5,DG031_Q1,other
+LongCat-2.5,DG031_Q2,other
+LongCat-2.5,DG031_Q3,logical
+LongCat-2.5,DG031_Q6,other
+LongCat-2.5,DG031_Q7,other
+LongCat-2.5,DG032_Q1,logical
+LongCat-2.5,DG032_Q2,perceptual
+LongCat-2.5,DG032_Q3,logical
+LongCat-2.5,DG032_Q5,other
+LongCat-2.5,DG032_Q6,other
+LongCat-2.5,DG032_Q7,logical
+LongCat-2.5,DG032_Q8,logical
+LongCat-2.5,DG032_Q9,logical
+LongCat-2.5,DG032_Q10,logical
+LongCat-2.5,DG033_Q1,logical
+LongCat-2.5,DG033_Q2,logical
+LongCat-2.5,DG033_Q3,other
+LongCat-2.5,DG033_Q4,other
+LongCat-2.5,DG033_Q5,perceptual
+LongCat-2.5,DG034_Q1,logical
+LongCat-2.5,DG034_Q4,logical
+LongCat-2.5,DG034_Q5,logical
+LongCat-2.5,DG035_Q1,logical
+LongCat-2.5,DG035_Q2,logical
+LongCat-2.5,DG035_Q3,logical
+LongCat-2.5,DG035_Q4,logical
+LongCat-2.5,DG035_Q7,other
+LongCat-2.5,DG035_Q8,logical
+LongCat-2.5,DG036_Q1,logical
+LongCat-2.5,DG036_Q2,logical
+LongCat-2.5,DG036_Q3,perceptual
+LongCat-2.5,DG036_Q4,logical
+LongCat-2.5,DG036_Q5,perceptual
+LongCat-2.5,DG036_Q6,logical
+LongCat-2.5,DG036_Q7,perceptual
+LongCat-2.5,DG036_Q8,perceptual
+LongCat-2.5,DG037_Q1,logical
+LongCat-2.5,DG037_Q3,logical
+LongCat-2.5,DG037_Q4,logical
+LongCat-2.5,DG037_Q6,logical
+LongCat-2.5,DG037_Q7,logical
+LongCat-2.5,DG037_Q8,logical
+LongCat-2.5,DG038_Q2,logical
+LongCat-2.5,DG038_Q3,other
+LongCat-2.5,DG038_Q4,logical
+LongCat-2.5,DG038_Q5,other
+LongCat-2.5,DG038_Q6,other
+LongCat-2.5,DG039_Q1,logical
+LongCat-2.5,DG039_Q2,logical
+LongCat-2.5,DG039_Q3,other
+LongCat-2.5,DG039_Q4,logical
+LongCat-2.5,DG039_Q5,logical
+LongCat-2.5,DG039_Q6,logical
+LongCat-2.5,DG039_Q8,logical
+LongCat-2.5,DG040_Q1,logical
+LongCat-2.5,DG040_Q3,other
+LongCat-2.5,DG040_Q4,other
+LongCat-2.5,DG040_Q6,logical
+LongCat-2.5,DG040_Q7,logical
+LongCat-2.5,DG040_Q8,logical
+LongCat-2.5,DG041_Q1,logical
+LongCat-2.5,DG041_Q2,logical
+LongCat-2.5,DG041_Q3,other
+LongCat-2.5,DG041_Q4,other
+LongCat-2.5,DG041_Q5,logical
+LongCat-2.5,DG041_Q6,logical
+LongCat-2.5,DG042_Q1,other
+LongCat-2.5,DG042_Q2,logical
+LongCat-2.5,DG042_Q3,logical
+LongCat-2.5,DG042_Q4,logical
+LongCat-2.5,DG042_Q5,logical
+LongCat-2.5,DG042_Q6,logical
+LongCat-2.5,DG042_Q7,logical
+LongCat-2.5,DG042_Q8,logical
+LongCat-2.5,DG042_Q9,perceptual
+LongCat-2.5,DG043_Q1,logical
+LongCat-2.5,DG043_Q2,logical
+LongCat-2.5,DG043_Q3,logical
+LongCat-2.5,DG043_Q4,logical
+LongCat-2.5,DG044_Q1,other
+LongCat-2.5,DG044_Q2,other
+LongCat-2.5,DG044_Q5,other
+LongCat-2.5,DG044_Q6,logical
+LongCat-2.5,DG045_Q1,other
+LongCat-2.5,DG045_Q2,other
+LongCat-2.5,DG045_Q3,logical
+LongCat-2.5,DG045_Q5,logical
+LongCat-2.5,DG045_Q6,other
+LongCat-2.5,DG045_Q7,other
+LongCat-2.5,DG045_Q8,other
+LongCat-2.5,DG046_Q1,perceptual
+LongCat-2.5,DG046_Q2,logical
+LongCat-2.5,DG046_Q4,logical
+LongCat-2.5,DG046_Q5,logical
+LongCat-2.5,DG046_Q6,perceptual
+LongCat-2.5,DG046_Q7,other
+LongCat-2.5,DG046_Q8,perceptual
+LongCat-2.5,DG047_Q1,other
+LongCat-2.5,DG047_Q3,other
+LongCat-2.5,DG047_Q4,logical
+LongCat-2.5,DG047_Q5,other
+LongCat-2.5,DG047_Q6,other
+LongCat-2.5,DG047_Q7,other
+LongCat-2.5,DG047_Q8,logical
+LongCat-2.5,DG047_Q9,perceptual
+LongCat-2.5,DG049_Q4,perceptual
+LongCat-2.5,DG049_Q6,other
+LongCat-2.5,DG050_Q1,other
+LongCat-2.5,DG050_Q2,other
+LongCat-2.5,DG050_Q5,perceptual
+LongCat-2.5,DG050_Q6,perceptual
+LongCat-2.5,DG050_Q7,other
+LongCat-2.5,DG050_Q9,other
+LongCat-2.5,DG050_Q10,perceptual
+LongCat-2.5,DG051_Q1,other
+LongCat-2.5,DG051_Q3,logical
+LongCat-2.5,DG051_Q5,logical
+LongCat-2.5,DG051_Q6,logical
+LongCat-2.5,DG051_Q8,other
+LongCat-2.5,DG052_Q3,other
+LongCat-2.5,DG052_Q4,perceptual
+LongCat-2.5,DG052_Q5,other
+LongCat-2.5,DG052_Q6,logical
+LongCat-2.5,DG052_Q7,logical
+LongCat-2.5,DG052_Q8,other
+LongCat-2.5,DG053_Q1,logical
+LongCat-2.5,DG053_Q5,perceptual
+LongCat-2.5,DG054_Q4,logical
+LongCat-2.5,DG054_Q6,perceptual
+LongCat-2.5,DG054_Q7,logical
+LongCat-2.5,DG055_Q1,logical
+LongCat-2.5,DG055_Q3,logical
+LongCat-2.5,DG055_Q4,other
+LongCat-2.5,DG056_Q1,other
+LongCat-2.5,DG056_Q3,logical
+LongCat-2.5,DG056_Q5,logical
+LongCat-2.5,DG056_Q7,other
+LongCat-2.5,DG057_Q7,perceptual
+LongCat-2.5,DG058_Q1,logical
+LongCat-2.5,DG058_Q2,perceptual
+LongCat-2.5,DG058_Q3,logical
+LongCat-2.5,DG058_Q5,perceptual
+LongCat-2.5,DG058_Q6,logical
+LongCat-2.5,DG058_Q8,logical
+LongCat-2.5,DG059_Q5,perceptual
+LongCat-2.5,DG060_Q1,other
+LongCat-2.5,DG060_Q2,logical
+LongCat-2.5,DG060_Q3,other
+LongCat-2.5,DG060_Q4,perceptual
+LongCat-2.5,DG060_Q5,perceptual
+LongCat-2.5,DG060_Q6,other
+LongCat-2.5,DG060_Q7,logical
+LongCat-2.5,DG060_Q8,logical
+LongCat-2.5,DG061_Q2,logical
+LongCat-2.5,DG061_Q6,logical
+LongCat-2.5,DG061_Q7,logical
+LongCat-2.5,DG061_Q8,logical
+LongCat-2.5,DG061_Q9,logical
+LongCat-2.5,DG062_Q5,logical
+LongCat-2.5,DG063_Q1,other
+LongCat-2.5,DG063_Q2,logical
+LongCat-2.5,DG063_Q3,logical
+LongCat-2.5,DG063_Q4,logical
+LongCat-2.5,DG063_Q5,other
+LongCat-2.5,DG063_Q7,perceptual
+LongCat-2.5,DG064_Q1,other
+LongCat-2.5,DG064_Q2,perceptual
+LongCat-2.5,DG064_Q3,logical
+LongCat-2.5,DG064_Q4,logical
+LongCat-2.5,DG064_Q5,logical
+LongCat-2.5,DG065_Q1,logical
+LongCat-2.5,DG065_Q3,logical
+LongCat-2.5,DG065_Q4,logical
+LongCat-2.5,DG065_Q5,logical
+LongCat-2.5,DG065_Q6,logical
+LongCat-2.5,DG066_Q2,logical
+LongCat-2.5,DG066_Q3,logical
+LongCat-2.5,DG066_Q5,other
+LongCat-2.5,DG066_Q6,logical
+LongCat-2.5,DG067_Q2,hallucination
+LongCat-2.5,DG067_Q3,logical
+LongCat-2.5,DG067_Q4,logical
+LongCat-2.5,DG067_Q5,logical
+LongCat-2.5,DG067_Q6,logical
+LongCat-2.5,DG067_Q7,logical
+LongCat-2.5,DG067_Q8,hallucination
+LongCat-2.5,DG068_Q1,perceptual
+LongCat-2.5,DG068_Q3,logical
+LongCat-2.5,DG068_Q4,perceptual
+LongCat-2.5,DG068_Q5,perceptual
+LongCat-2.5,DG068_Q6,logical
+LongCat-2.5,DG069_Q1,logical
+LongCat-2.5,DG069_Q2,logical
+LongCat-2.5,DG069_Q4,other
+LongCat-2.5,DG070_Q1,other
+LongCat-2.5,DG070_Q3,logical
+LongCat-2.5,DG070_Q6,logical
+LongCat-2.5,DG071_Q1,other
+LongCat-2.5,DG071_Q2,logical
+LongCat-2.5,DG071_Q4,other
+LongCat-2.5,DG071_Q5,logical
+LongCat-2.5,DG071_Q6,logical
+LongCat-2.5,DG072_Q1,other
+LongCat-2.5,DG072_Q3,logical
+LongCat-2.5,DG072_Q4,logical
+LongCat-2.5,DG072_Q5,logical
+LongCat-2.5,DG072_Q6,logical
+LongCat-2.5,DG073_Q1,perceptual
+LongCat-2.5,DG073_Q2,logical
+LongCat-2.5,DG073_Q3,other
+LongCat-2.5,DG073_Q4,logical
+LongCat-2.5,DG073_Q5,perceptual
+LongCat-2.5,DG073_Q6,logical
+LongCat-2.5,DG073_Q7,logical
+LongCat-2.5,DG074_Q1,logical
+LongCat-2.5,DG074_Q2,other
+LongCat-2.5,DG074_Q4,logical
+LongCat-2.5,DG074_Q5,logical
+LongCat-2.5,DG075_Q1,logical
+LongCat-2.5,DG075_Q5,hallucination
+LongCat-2.5,DG076_Q1,logical
+LongCat-2.5,DG076_Q2,logical
+LongCat-2.5,DG076_Q3,logical
+LongCat-2.5,DG076_Q4,logical
+LongCat-2.5,DG076_Q5,logical
+LongCat-2.5,DG076_Q6,logical
+LongCat-2.5,DG077_Q1,perceptual
+LongCat-2.5,DG077_Q2,other
+LongCat-2.5,DG077_Q3,logical
+LongCat-2.5,DG077_Q4,other
+LongCat-2.5,DG077_Q5,other
+LongCat-2.5,DG077_Q6,other
+LongCat-2.5,DG077_Q7,logical
+LongCat-2.5,DG077_Q8,logical
+LongCat-2.5,DG078_Q1,logical
+LongCat-2.5,DG078_Q3,other
+LongCat-2.5,DG078_Q7,other
+LongCat-2.5,DG079_Q2,logical
+LongCat-2.5,DG079_Q6,other
+LongCat-2.5,DG080_Q2,other
+LongCat-2.5,DG081_Q3,logical
+LongCat-2.5,DG081_Q4,logical
+LongCat-2.5,DG082_Q2,logical
+LongCat-2.5,DG083_Q1,perceptual
+LongCat-2.5,DG083_Q2,logical
+LongCat-2.5,DG083_Q3,logical
+LongCat-2.5,DG083_Q4,perceptual
+LongCat-2.5,DG083_Q5,logical
+LongCat-2.5,DG083_Q6,logical
+LongCat-2.5,DG083_Q7,perceptual
+LongCat-2.5,DG084_Q1,logical
+LongCat-2.5,DG084_Q2,logical
+LongCat-2.5,DG084_Q5,other
+LongCat-2.5,DG085_Q1,logical
+LongCat-2.5,DG085_Q2,logical
+LongCat-2.5,DG085_Q3,logical
+LongCat-2.5,DG085_Q4,logical
+LongCat-2.5,DG085_Q5,perceptual
+LongCat-2.5,DG085_Q6,perceptual
+LongCat-2.5,DG086_Q1,logical
+LongCat-2.5,DG086_Q2,logical
+LongCat-2.5,DG086_Q3,perceptual
+LongCat-2.5,DG086_Q4,logical
+LongCat-2.5,DG086_Q5,logical
+LongCat-2.5,DG086_Q6,perceptual
+LongCat-2.5,DG086_Q7,logical
+LongCat-2.5,DG087_Q1,other
+LongCat-2.5,DG087_Q5,logical
+LongCat-2.5,DG088_Q1,logical
+LongCat-2.5,DG088_Q2,other
+LongCat-2.5,DG088_Q3,other
+LongCat-2.5,DG088_Q4,logical
+LongCat-2.5,DG088_Q5,logical
+LongCat-2.5,DG088_Q6,other
+LongCat-2.5,DG089_Q2,other
+LongCat-2.5,DG089_Q3,logical
+LongCat-2.5,DG089_Q4,other
+LongCat-2.5,DG090_Q1,logical
+LongCat-2.5,DG090_Q2,other
+LongCat-2.5,DG090_Q3,logical
+LongCat-2.5,DG090_Q4,other
+LongCat-2.5,DG090_Q5,logical
+LongCat-2.5,DG090_Q6,logical
+LongCat-2.5,DG091_Q1,logical
+LongCat-2.5,DG091_Q2,logical
+LongCat-2.5,DG091_Q3,logical
+LongCat-2.5,DG091_Q5,logical
+LongCat-2.5,DG092_Q2,logical
+LongCat-2.5,DG092_Q5,logical
+LongCat-2.5,DG093_Q4,other
+LongCat-2.5,DG093_Q5,logical
+LongCat-2.5,DG094_Q1,other
+LongCat-2.5,DG096_Q3,perceptual
+LongCat-2.5,DG096_Q5,logical
+LongCat-2.5,DG096_Q7,perceptual
+LongCat-2.5,DG096_Q8,logical
+LongCat-2.5,DG097_Q7,logical
+LongCat-2.5,DG098_Q1,logical
+LongCat-2.5,DG098_Q2,other
+LongCat-2.5,DG098_Q6,perceptual
+LongCat-2.5,DG098_Q7,logical
+LongCat-2.5,DG099_Q6,logical
+LongCat-2.5,DG100_Q6,perceptual
+LongCat-2.5,DG100_Q7,perceptual
+LongCat-2.5,DG102_Q1,logical
+LongCat-2.5,DG102_Q8,logical
+LongCat-2.5,DG103_Q2,logical
+LongCat-2.5,DG103_Q3,logical
+LongCat-2.5,DG103_Q5,other
+LongCat-2.5,DG103_Q7,logical
+LongCat-2.5,DG103_Q8,logical
+LongCat-2.5,DG104_Q4,other
+LongCat-2.5,DG104_Q6,other
+LongCat-2.5,DG104_Q7,logical
+LongCat-2.5,DG104_Q8,perceptual
+LongCat-2.5,DG105_Q7,other
+LongCat-2.5,DG106_Q2,perceptual
+LongCat-2.5,DG106_Q5,logical
+LongCat-2.5,DG106_Q7,logical
+LongCat-2.5,DG106_Q8,other
+LongCat-2.5,DG107_Q4,other
+LongCat-2.5,DG107_Q5,other
+LongCat-2.5,DG107_Q6,logical
+LongCat-2.5,DG107_Q7,other
+LongCat-2.5,DG107_Q8,logical
+LongCat-2.5,DG108_Q2,logical
+LongCat-2.5,DG108_Q3,other
+LongCat-2.5,DG108_Q4,perceptual
+LongCat-2.5,DG108_Q6,logical
+LongCat-2.5,DG108_Q7,logical
+LongCat-2.5,DG109_Q1,logical
+LongCat-2.5,DG109_Q2,logical
+LongCat-2.5,DG109_Q3,other
+LongCat-2.5,DG109_Q4,logical
+LongCat-2.5,DG109_Q5,logical
+LongCat-2.5,DG109_Q6,logical
+LongCat-2.5,DG109_Q7,logical
+LongCat-2.5,DG109_Q8,logical
+LongCat-2.5,DG110_Q3,logical
+LongCat-2.5,DG110_Q5,logical
+LongCat-2.5,DG110_Q6,logical
+LongCat-2.5,DG110_Q7,other
+LongCat-2.5,DG111_Q7,other
+LongCat-2.5,DG112_Q1,logical
+LongCat-2.5,DG112_Q2,logical
+LongCat-2.5,DG112_Q4,logical
+LongCat-2.5,DG112_Q5,logical
+LongCat-2.5,DG112_Q7,logical
+LongCat-2.5,DG112_Q8,logical
+LongCat-2.5,DG113_Q1,logical
+LongCat-2.5,DG113_Q4,logical
+LongCat-2.5,DG113_Q8,logical
+LongCat-2.5,DG114_Q1,logical
+LongCat-2.5,DG114_Q6,logical
+LongCat-2.5,DG114_Q7,perceptual
+LongCat-2.5,DG114_Q8,logical
+LongCat-2.5,DG115_Q1,logical
+LongCat-2.5,DG115_Q2,logical
+LongCat-2.5,DG115_Q3,logical
+LongCat-2.5,DG115_Q4,logical
+LongCat-2.5,DG115_Q5,logical
+LongCat-2.5,DG115_Q6,logical
+LongCat-2.5,DG115_Q7,logical
+LongCat-2.5,DG115_Q8,logical
+LongCat-2.5,DG116_Q1,logical
+LongCat-2.5,DG116_Q2,logical
+LongCat-2.5,DG116_Q3,logical
+LongCat-2.5,DG116_Q4,other
+LongCat-2.5,DG116_Q5,logical
+LongCat-2.5,DG116_Q6,logical
+LongCat-2.5,DG116_Q7,logical
+LongCat-2.5,DG116_Q8,logical
+LongCat-2.5,DG117_Q1,other
+LongCat-2.5,DG117_Q3,other
+LongCat-2.5,DG117_Q4,logical
+LongCat-2.5,DG117_Q5,other
+LongCat-2.5,DG117_Q6,perceptual
+LongCat-2.5,DG117_Q7,other
+LongCat-2.5,DG117_Q8,logical
+LongCat-2.5,DG118_Q1,logical
+LongCat-2.5,DG118_Q5,logical
+LongCat-2.5,DG118_Q6,logical
+LongCat-2.5,DG118_Q7,other
+LongCat-2.5,DG118_Q8,logical
+LongCat-2.5,DG119_Q1,other
+LongCat-2.5,DG119_Q2,logical
+LongCat-2.5,DG119_Q3,logical
+LongCat-2.5,DG119_Q4,logical
+LongCat-2.5,DG119_Q5,logical
+LongCat-2.5,DG119_Q6,logical
+LongCat-2.5,DG119_Q7,other
+LongCat-2.5,DG119_Q8,logical
+LongCat-2.5,DG120_Q1,perceptual
+LongCat-2.5,DG120_Q2,perceptual
+LongCat-2.5,DG120_Q6,perceptual
+Tencent Hy4,DG001_Q2,perceptual
+Tencent Hy4,DG001_Q3,logical
+Tencent Hy4,DG001_Q4,logical
+Tencent Hy4,DG002_Q1,other
+Tencent Hy4,DG002_Q3,logical
+Tencent Hy4,DG002_Q5,other
+Tencent Hy4,DG003_Q6,perceptual
+Tencent Hy4,DG005_Q1,other
+Tencent Hy4,DG005_Q2,other
+Tencent Hy4,DG005_Q3,other
+Tencent Hy4,DG005_Q4,logical
+Tencent Hy4,DG005_Q5,other
+Tencent Hy4,DG005_Q7,other
+Tencent Hy4,DG005_Q8,other
+Tencent Hy4,DG005_Q9,other
+Tencent Hy4,DG005_Q10,other
+Tencent Hy4,DG006_Q1,perceptual
+Tencent Hy4,DG007_Q2,perceptual
+Tencent Hy4,DG007_Q4,perceptual
+Tencent Hy4,DG007_Q5,logical
+Tencent Hy4,DG008_Q2,logical
+Tencent Hy4,DG008_Q3,perceptual
+Tencent Hy4,DG008_Q5,other
+Tencent Hy4,DG008_Q7,other
+Tencent Hy4,DG008_Q8,perceptual
+Tencent Hy4,DG009_Q1,perceptual
+Tencent Hy4,DG009_Q11,other
+Tencent Hy4,DG010_Q1,other
+Tencent Hy4,DG010_Q2,other
+Tencent Hy4,DG010_Q3,logical
+Tencent Hy4,DG010_Q4,other
+Tencent Hy4,DG010_Q8,other
+Tencent Hy4,DG010_Q9,other
+Tencent Hy4,DG010_Q10,logical
+Tencent Hy4,DG010_Q11,other
+Tencent Hy4,DG010_Q12,logical
+Tencent Hy4,DG011_Q1,logical
+Tencent Hy4,DG011_Q2,logical
+Tencent Hy4,DG011_Q3,logical
+Tencent Hy4,DG011_Q4,logical
+Tencent Hy4,DG011_Q5,other
+Tencent Hy4,DG011_Q6,logical
+Tencent Hy4,DG011_Q8,other
+Tencent Hy4,DG011_Q9,hallucination
+Tencent Hy4,DG012_Q2,logical
+Tencent Hy4,DG012_Q3,logical
+Tencent Hy4,DG012_Q8,logical
+Tencent Hy4,DG012_Q9,other
+Tencent Hy4,DG013_Q2,other
+Tencent Hy4,DG013_Q9,logical
+Tencent Hy4,DG014_Q1,perceptual
+Tencent Hy4,DG014_Q2,perceptual
+Tencent Hy4,DG014_Q3,logical
+Tencent Hy4,DG014_Q6,other
+Tencent Hy4,DG014_Q8,perceptual
+Tencent Hy4,DG014_Q11,other
+Tencent Hy4,DG014_Q12,other
+Tencent Hy4,DG015_Q1,logical
+Tencent Hy4,DG015_Q2,logical
+Tencent Hy4,DG015_Q3,logical
+Tencent Hy4,DG015_Q4,logical
+Tencent Hy4,DG015_Q5,other
+Tencent Hy4,DG015_Q6,logical
+Tencent Hy4,DG015_Q7,logical
+Tencent Hy4,DG016_Q1,other
+Tencent Hy4,DG017_Q3,logical
+Tencent Hy4,DG017_Q5,logical
+Tencent Hy4,DG017_Q6,other
+Tencent Hy4,DG017_Q7,other
+Tencent Hy4,DG018_Q7,other
+Tencent Hy4,DG019_Q4,logical
+Tencent Hy4,DG019_Q6,other
+Tencent Hy4,DG020_Q1,logical
+Tencent Hy4,DG020_Q3,other
+Tencent Hy4,DG020_Q4,other
+Tencent Hy4,DG020_Q5,logical
+Tencent Hy4,DG020_Q6,logical
+Tencent Hy4,DG020_Q7,other
+Tencent Hy4,DG020_Q8,logical
+Tencent Hy4,DG021_Q1,perceptual
+Tencent Hy4,DG021_Q2,perceptual
+Tencent Hy4,DG021_Q6,perceptual
+Tencent Hy4,DG021_Q8,perceptual
+Tencent Hy4,DG022_Q7,other
+Tencent Hy4,DG023_Q1,other
+Tencent Hy4,DG023_Q2,logical
+Tencent Hy4,DG023_Q3,logical
+Tencent Hy4,DG023_Q4,logical
+Tencent Hy4,DG023_Q5,logical
+Tencent Hy4,DG023_Q6,perceptual
+Tencent Hy4,DG023_Q7,logical
+Tencent Hy4,DG023_Q8,logical
+Tencent Hy4,DG023_Q9,logical
+Tencent Hy4,DG023_Q10,logical
+Tencent Hy4,DG023_Q11,logical
+Tencent Hy4,DG023_Q14,logical
+Tencent Hy4,DG023_Q15,other
+Tencent Hy4,DG024_Q1,logical
+Tencent Hy4,DG024_Q5,other
+Tencent Hy4,DG024_Q7,other
+Tencent Hy4,DG025_Q1,perceptual
+Tencent Hy4,DG025_Q2,logical
+Tencent Hy4,DG025_Q4,logical
+Tencent Hy4,DG025_Q6,other
+Tencent Hy4,DG026_Q1,perceptual
+Tencent Hy4,DG026_Q3,perceptual
+Tencent Hy4,DG026_Q4,perceptual
+Tencent Hy4,DG026_Q5,logical
+Tencent Hy4,DG026_Q6,other
+Tencent Hy4,DG026_Q7,other
+Tencent Hy4,DG026_Q8,other
+Tencent Hy4,DG027_Q1,perceptual
+Tencent Hy4,DG027_Q2,logical
+Tencent Hy4,DG027_Q3,logical
+Tencent Hy4,DG027_Q4,hallucination
+Tencent Hy4,DG027_Q5,perceptual
+Tencent Hy4,DG027_Q7,perceptual
+Tencent Hy4,DG027_Q8,perceptual
+Tencent Hy4,DG027_Q9,logical
+Tencent Hy4,DG028_Q1,other
+Tencent Hy4,DG028_Q2,logical
+Tencent Hy4,DG028_Q3,other
+Tencent Hy4,DG028_Q4,perceptual
+Tencent Hy4,DG028_Q5,other
+Tencent Hy4,DG028_Q6,other
+Tencent Hy4,DG028_Q9,other
+Tencent Hy4,DG029_Q1,other
+Tencent Hy4,DG029_Q2,other
+Tencent Hy4,DG029_Q3,logical
+Tencent Hy4,DG029_Q4,logical
+Tencent Hy4,DG029_Q5,other
+Tencent Hy4,DG029_Q6,perceptual
+Tencent Hy4,DG029_Q7,logical
+Tencent Hy4,DG029_Q8,perceptual
+Tencent Hy4,DG030_Q1,logical
+Tencent Hy4,DG030_Q6,logical
+Tencent Hy4,DG031_Q1,other
+Tencent Hy4,DG031_Q2,other
+Tencent Hy4,DG031_Q3,other
+Tencent Hy4,DG031_Q5,other
+Tencent Hy4,DG031_Q6,other
+Tencent Hy4,DG031_Q7,other
+Tencent Hy4,DG032_Q1,other
+Tencent Hy4,DG032_Q2,other
+Tencent Hy4,DG032_Q3,other
+Tencent Hy4,DG032_Q5,perceptual
+Tencent Hy4,DG032_Q6,logical
+Tencent Hy4,DG032_Q7,logical
+Tencent Hy4,DG032_Q8,other
+Tencent Hy4,DG032_Q9,other
+Tencent Hy4,DG032_Q10,logical
+Tencent Hy4,DG033_Q1,perceptual
+Tencent Hy4,DG033_Q2,other
+Tencent Hy4,DG033_Q3,perceptual
+Tencent Hy4,DG033_Q4,logical
+Tencent Hy4,DG033_Q6,perceptual
+Tencent Hy4,DG033_Q7,other
+Tencent Hy4,DG034_Q1,logical
+Tencent Hy4,DG034_Q5,perceptual
+Tencent Hy4,DG035_Q2,other
+Tencent Hy4,DG035_Q3,logical
+Tencent Hy4,DG036_Q1,logical
+Tencent Hy4,DG036_Q2,logical
+Tencent Hy4,DG036_Q3,perceptual
+Tencent Hy4,DG036_Q4,other
+Tencent Hy4,DG036_Q5,logical
+Tencent Hy4,DG036_Q6,perceptual
+Tencent Hy4,DG036_Q7,other
+Tencent Hy4,DG036_Q8,other
+Tencent Hy4,DG037_Q1,other
+Tencent Hy4,DG037_Q3,other
+Tencent Hy4,DG037_Q4,perceptual
+Tencent Hy4,DG037_Q6,other
+Tencent Hy4,DG037_Q7,perceptual
+Tencent Hy4,DG037_Q8,other
+Tencent Hy4,DG038_Q2,other
+Tencent Hy4,DG038_Q3,logical
+Tencent Hy4,DG038_Q4,other
+Tencent Hy4,DG038_Q5,other
+Tencent Hy4,DG039_Q1,logical
+Tencent Hy4,DG039_Q2,other
+Tencent Hy4,DG039_Q3,logical
+Tencent Hy4,DG039_Q4,other
+Tencent Hy4,DG039_Q5,other
+Tencent Hy4,DG039_Q6,logical
+Tencent Hy4,DG040_Q1,logical
+Tencent Hy4,DG040_Q4,logical
+Tencent Hy4,DG040_Q5,other
+Tencent Hy4,DG040_Q8,other
+Tencent Hy4,DG041_Q1,perceptual
+Tencent Hy4,DG041_Q2,logical
+Tencent Hy4,DG041_Q3,perceptual
+Tencent Hy4,DG041_Q4,logical
+Tencent Hy4,DG041_Q5,logical
+Tencent Hy4,DG041_Q6,other
+Tencent Hy4,DG042_Q1,logical
+Tencent Hy4,DG042_Q2,logical
+Tencent Hy4,DG042_Q3,other
+Tencent Hy4,DG042_Q4,logical
+Tencent Hy4,DG042_Q5,other
+Tencent Hy4,DG042_Q6,logical
+Tencent Hy4,DG042_Q7,other
+Tencent Hy4,DG042_Q8,logical
+Tencent Hy4,DG042_Q9,other
+Tencent Hy4,DG043_Q1,logical
+Tencent Hy4,DG043_Q2,logical
+Tencent Hy4,DG043_Q3,other
+Tencent Hy4,DG043_Q4,logical
+Tencent Hy4,DG044_Q1,other
+Tencent Hy4,DG044_Q2,other
+Tencent Hy4,DG044_Q3,other
+Tencent Hy4,DG044_Q4,other
+Tencent Hy4,DG044_Q5,other
+Tencent Hy4,DG044_Q6,other
+Tencent Hy4,DG045_Q1,other
+Tencent Hy4,DG045_Q2,other
+Tencent Hy4,DG045_Q3,logical
+Tencent Hy4,DG045_Q4,other
+Tencent Hy4,DG045_Q5,other
+Tencent Hy4,DG045_Q6,other
+Tencent Hy4,DG045_Q7,other
+Tencent Hy4,DG045_Q8,logical
+Tencent Hy4,DG046_Q1,other
+Tencent Hy4,DG046_Q2,logical
+Tencent Hy4,DG046_Q3,other
+Tencent Hy4,DG046_Q4,logical
+Tencent Hy4,DG046_Q5,other
+Tencent Hy4,DG046_Q6,hallucination
+Tencent Hy4,DG046_Q7,other
+Tencent Hy4,DG046_Q8,perceptual
+Tencent Hy4,DG047_Q1,other
+Tencent Hy4,DG047_Q2,other
+Tencent Hy4,DG047_Q3,perceptual
+Tencent Hy4,DG047_Q4,perceptual
+Tencent Hy4,DG047_Q5,perceptual
+Tencent Hy4,DG047_Q6,other
+Tencent Hy4,DG047_Q7,other
+Tencent Hy4,DG047_Q8,other
+Tencent Hy4,DG047_Q9,perceptual
+Tencent Hy4,DG048_Q4,other
+Tencent Hy4,DG049_Q2,other
+Tencent Hy4,DG049_Q6,other
+Tencent Hy4,DG050_Q1,other
+Tencent Hy4,DG050_Q4,other
+Tencent Hy4,DG050_Q5,perceptual
+Tencent Hy4,DG050_Q7,perceptual
+Tencent Hy4,DG050_Q8,other
+Tencent Hy4,DG050_Q10,logical
+Tencent Hy4,DG051_Q1,other
+Tencent Hy4,DG051_Q3,other
+Tencent Hy4,DG051_Q5,other
+Tencent Hy4,DG051_Q8,other
+Tencent Hy4,DG052_Q1,logical
+Tencent Hy4,DG052_Q2,other
+Tencent Hy4,DG052_Q4,logical
+Tencent Hy4,DG052_Q5,perceptual
+Tencent Hy4,DG052_Q6,logical
+Tencent Hy4,DG052_Q7,logical
+Tencent Hy4,DG053_Q1,logical
+Tencent Hy4,DG053_Q2,other
+Tencent Hy4,DG053_Q4,logical
+Tencent Hy4,DG053_Q6,other
+Tencent Hy4,DG054_Q4,other
+Tencent Hy4,DG054_Q6,logical
+Tencent Hy4,DG054_Q7,other
+Tencent Hy4,DG054_Q8,perceptual
+Tencent Hy4,DG055_Q1,other
+Tencent Hy4,DG055_Q2,other
+Tencent Hy4,DG055_Q3,other
+Tencent Hy4,DG055_Q6,other
+Tencent Hy4,DG056_Q1,logical
+Tencent Hy4,DG056_Q3,logical
+Tencent Hy4,DG056_Q5,other
+Tencent Hy4,DG056_Q8,other
+Tencent Hy4,DG057_Q1,other
+Tencent Hy4,DG057_Q2,other
+Tencent Hy4,DG057_Q4,other
+Tencent Hy4,DG057_Q7,perceptual
+Tencent Hy4,DG058_Q1,perceptual
+Tencent Hy4,DG058_Q2,other
+Tencent Hy4,DG058_Q3,other
+Tencent Hy4,DG058_Q4,other
+Tencent Hy4,DG058_Q5,other
+Tencent Hy4,DG058_Q6,other
+Tencent Hy4,DG058_Q7,perceptual
+Tencent Hy4,DG058_Q8,logical
+Tencent Hy4,DG059_Q3,perceptual
+Tencent Hy4,DG059_Q8,logical
+Tencent Hy4,DG060_Q1,logical
+Tencent Hy4,DG060_Q4,other
+Tencent Hy4,DG060_Q5,other
+Tencent Hy4,DG060_Q6,logical
+Tencent Hy4,DG060_Q7,logical
+Tencent Hy4,DG060_Q8,logical
+Tencent Hy4,DG061_Q2,logical
+Tencent Hy4,DG061_Q6,other
+Tencent Hy4,DG061_Q7,logical
+Tencent Hy4,DG061_Q8,other
+Tencent Hy4,DG061_Q9,perceptual
+Tencent Hy4,DG062_Q5,logical
+Tencent Hy4,DG063_Q1,other
+Tencent Hy4,DG063_Q3,perceptual
+Tencent Hy4,DG063_Q4,perceptual
+Tencent Hy4,DG063_Q5,perceptual
+Tencent Hy4,DG063_Q6,other
+Tencent Hy4,DG063_Q7,logical
+Tencent Hy4,DG064_Q1,other
+Tencent Hy4,DG064_Q2,other
+Tencent Hy4,DG064_Q4,perceptual
+Tencent Hy4,DG064_Q5,other
+Tencent Hy4,DG065_Q1,logical
+Tencent Hy4,DG065_Q3,logical
+Tencent Hy4,DG065_Q4,perceptual
+Tencent Hy4,DG065_Q5,other
+Tencent Hy4,DG066_Q2,logical
+Tencent Hy4,DG066_Q3,other
+Tencent Hy4,DG066_Q5,other
+Tencent Hy4,DG066_Q6,logical
+Tencent Hy4,DG067_Q2,perceptual
+Tencent Hy4,DG067_Q3,other
+Tencent Hy4,DG067_Q5,perceptual
+Tencent Hy4,DG067_Q6,logical
+Tencent Hy4,DG067_Q7,logical
+Tencent Hy4,DG067_Q8,perceptual
+Tencent Hy4,DG068_Q1,logical
+Tencent Hy4,DG068_Q2,other
+Tencent Hy4,DG068_Q4,logical
+Tencent Hy4,DG068_Q5,perceptual
+Tencent Hy4,DG069_Q1,logical
+Tencent Hy4,DG069_Q2,other
+Tencent Hy4,DG069_Q4,other
+Tencent Hy4,DG070_Q1,perceptual
+Tencent Hy4,DG070_Q2,other
+Tencent Hy4,DG070_Q3,perceptual
+Tencent Hy4,DG070_Q5,logical
+Tencent Hy4,DG070_Q6,other
+Tencent Hy4,DG071_Q2,logical
+Tencent Hy4,DG071_Q3,other
+Tencent Hy4,DG071_Q4,other
+Tencent Hy4,DG071_Q5,other
+Tencent Hy4,DG071_Q6,other
+Tencent Hy4,DG072_Q1,logical
+Tencent Hy4,DG072_Q2,other
+Tencent Hy4,DG072_Q3,logical
+Tencent Hy4,DG072_Q4,other
+Tencent Hy4,DG072_Q5,other
+Tencent Hy4,DG072_Q6,other
+Tencent Hy4,DG073_Q1,other
+Tencent Hy4,DG073_Q2,logical
+Tencent Hy4,DG073_Q3,logical
+Tencent Hy4,DG073_Q4,logical
+Tencent Hy4,DG073_Q5,logical
+Tencent Hy4,DG073_Q6,other
+Tencent Hy4,DG073_Q7,other
+Tencent Hy4,DG074_Q1,other
+Tencent Hy4,DG074_Q2,perceptual
+Tencent Hy4,DG074_Q4,other
+Tencent Hy4,DG074_Q5,perceptual
+Tencent Hy4,DG074_Q6,perceptual
+Tencent Hy4,DG075_Q1,logical
+Tencent Hy4,DG075_Q5,other
+Tencent Hy4,DG076_Q1,other
+Tencent Hy4,DG076_Q2,other
+Tencent Hy4,DG076_Q3,other
+Tencent Hy4,DG076_Q4,logical
+Tencent Hy4,DG076_Q5,logical
+Tencent Hy4,DG076_Q6,logical
+Tencent Hy4,DG077_Q1,other
+Tencent Hy4,DG077_Q2,other
+Tencent Hy4,DG077_Q3,other
+Tencent Hy4,DG077_Q4,logical
+Tencent Hy4,DG077_Q5,other
+Tencent Hy4,DG077_Q6,other
+Tencent Hy4,DG077_Q7,other
+Tencent Hy4,DG077_Q8,other
+Tencent Hy4,DG078_Q1,other
+Tencent Hy4,DG078_Q2,other
+Tencent Hy4,DG078_Q3,other
+Tencent Hy4,DG078_Q5,other
+Tencent Hy4,DG078_Q6,other
+Tencent Hy4,DG079_Q1,other
+Tencent Hy4,DG079_Q2,logical
+Tencent Hy4,DG079_Q4,other
+Tencent Hy4,DG079_Q6,other
+Tencent Hy4,DG080_Q4,other
+Tencent Hy4,DG081_Q4,logical
+Tencent Hy4,DG081_Q7,other
+Tencent Hy4,DG082_Q1,perceptual
+Tencent Hy4,DG082_Q2,other
+Tencent Hy4,DG082_Q3,other
+Tencent Hy4,DG082_Q4,other
+Tencent Hy4,DG082_Q5,other
+Tencent Hy4,DG082_Q6,other
+Tencent Hy4,DG083_Q1,logical
+Tencent Hy4,DG083_Q2,logical
+Tencent Hy4,DG083_Q4,other
+Tencent Hy4,DG083_Q5,logical
+Tencent Hy4,DG083_Q6,perceptual
+Tencent Hy4,DG083_Q7,other
+Tencent Hy4,DG084_Q1,logical
+Tencent Hy4,DG084_Q2,logical
+Tencent Hy4,DG084_Q3,other
+Tencent Hy4,DG084_Q4,other
+Tencent Hy4,DG084_Q5,other
+Tencent Hy4,DG085_Q1,perceptual
+Tencent Hy4,DG085_Q2,perceptual
+Tencent Hy4,DG085_Q3,perceptual
+Tencent Hy4,DG085_Q4,perceptual
+Tencent Hy4,DG085_Q5,other
+Tencent Hy4,DG085_Q6,perceptual
+Tencent Hy4,DG086_Q1,logical
+Tencent Hy4,DG086_Q2,logical
+Tencent Hy4,DG086_Q3,perceptual
+Tencent Hy4,DG086_Q4,other
+Tencent Hy4,DG086_Q5,logical
+Tencent Hy4,DG086_Q6,perceptual
+Tencent Hy4,DG086_Q7,logical
+Tencent Hy4,DG087_Q1,other
+Tencent Hy4,DG087_Q4,perceptual
+Tencent Hy4,DG088_Q1,logical
+Tencent Hy4,DG088_Q2,other
+Tencent Hy4,DG088_Q3,logical
+Tencent Hy4,DG088_Q4,other
+Tencent Hy4,DG088_Q5,other
+Tencent Hy4,DG089_Q2,other
+Tencent Hy4,DG089_Q3,other
+Tencent Hy4,DG089_Q4,other
+Tencent Hy4,DG090_Q1,logical
+Tencent Hy4,DG090_Q2,logical
+Tencent Hy4,DG090_Q3,perceptual
+Tencent Hy4,DG090_Q4,logical
+Tencent Hy4,DG090_Q5,perceptual
+Tencent Hy4,DG090_Q6,other
+Tencent Hy4,DG091_Q1,logical
+Tencent Hy4,DG091_Q2,logical
+Tencent Hy4,DG091_Q3,logical
+Tencent Hy4,DG091_Q4,other
+Tencent Hy4,DG092_Q3,other
+Tencent Hy4,DG092_Q5,other
+Tencent Hy4,DG092_Q7,other
+Tencent Hy4,DG093_Q3,other
+Tencent Hy4,DG093_Q5,other
+Tencent Hy4,DG094_Q1,other
+Tencent Hy4,DG096_Q5,logical
+Tencent Hy4,DG096_Q8,logical
+Tencent Hy4,DG097_Q8,other
+Tencent Hy4,DG098_Q1,other
+Tencent Hy4,DG098_Q2,logical
+Tencent Hy4,DG100_Q5,perceptual
+Tencent Hy4,DG100_Q6,other
+Tencent Hy4,DG101_Q5,other
+Tencent Hy4,DG102_Q1,other
+Tencent Hy4,DG102_Q3,other
+Tencent Hy4,DG102_Q4,other
+Tencent Hy4,DG102_Q5,other
+Tencent Hy4,DG102_Q8,logical
+Tencent Hy4,DG103_Q2,other
+Tencent Hy4,DG103_Q3,other
+Tencent Hy4,DG103_Q4,other
+Tencent Hy4,DG103_Q5,other
+Tencent Hy4,DG103_Q6,other
+Tencent Hy4,DG103_Q7,other
+Tencent Hy4,DG103_Q8,other
+Tencent Hy4,DG104_Q7,other
+Tencent Hy4,DG104_Q8,other
+Tencent Hy4,DG105_Q3,other
+Tencent Hy4,DG105_Q5,other
+Tencent Hy4,DG105_Q6,other
+Tencent Hy4,DG105_Q7,other
+Tencent Hy4,DG106_Q1,other
+Tencent Hy4,DG106_Q5,other
+Tencent Hy4,DG106_Q6,other
+Tencent Hy4,DG106_Q8,other
+Tencent Hy4,DG107_Q1,other
+Tencent Hy4,DG107_Q2,other
+Tencent Hy4,DG107_Q4,logical
+Tencent Hy4,DG107_Q6,other
+Tencent Hy4,DG107_Q7,logical
+Tencent Hy4,DG107_Q8,other
+Tencent Hy4,DG108_Q1,other
+Tencent Hy4,DG108_Q2,other
+Tencent Hy4,DG108_Q4,other
+Tencent Hy4,DG108_Q6,other
+Tencent Hy4,DG108_Q7,other
+Tencent Hy4,DG108_Q8,other
+Tencent Hy4,DG109_Q1,logical
+Tencent Hy4,DG109_Q2,logical
+Tencent Hy4,DG109_Q3,other
+Tencent Hy4,DG109_Q4,logical
+Tencent Hy4,DG109_Q5,logical
+Tencent Hy4,DG109_Q6,logical
+Tencent Hy4,DG109_Q7,logical
+Tencent Hy4,DG109_Q8,other
+Tencent Hy4,DG110_Q1,other
+Tencent Hy4,DG110_Q2,other
+Tencent Hy4,DG110_Q4,other
+Tencent Hy4,DG110_Q5,other
+Tencent Hy4,DG110_Q6,logical
+Tencent Hy4,DG110_Q7,other
+Tencent Hy4,DG110_Q8,other
+Tencent Hy4,DG111_Q6,other
+Tencent Hy4,DG111_Q7,logical
+Tencent Hy4,DG112_Q1,logical
+Tencent Hy4,DG112_Q2,logical
+Tencent Hy4,DG112_Q4,other
+Tencent Hy4,DG112_Q5,other
+Tencent Hy4,DG112_Q6,other
+Tencent Hy4,DG112_Q7,other
+Tencent Hy4,DG112_Q8,logical
+Tencent Hy4,DG113_Q1,other
+Tencent Hy4,DG113_Q5,other
+Tencent Hy4,DG113_Q7,other
+Tencent Hy4,DG113_Q8,other
+Tencent Hy4,DG114_Q1,other
+Tencent Hy4,DG114_Q4,other
+Tencent Hy4,DG114_Q7,other
+Tencent Hy4,DG114_Q8,other
+Tencent Hy4,DG115_Q1,other
+Tencent Hy4,DG115_Q2,logical
+Tencent Hy4,DG115_Q4,logical
+Tencent Hy4,DG115_Q5,logical
+Tencent Hy4,DG115_Q6,other
+Tencent Hy4,DG115_Q7,logical
+Tencent Hy4,DG115_Q8,logical
+Tencent Hy4,DG116_Q1,logical
+Tencent Hy4,DG116_Q2,logical
+Tencent Hy4,DG116_Q3,logical
+Tencent Hy4,DG116_Q4,other
+Tencent Hy4,DG116_Q5,other
+Tencent Hy4,DG116_Q6,logical
+Tencent Hy4,DG116_Q7,other
+Tencent Hy4,DG116_Q8,other
+Tencent Hy4,DG117_Q1,perceptual
+Tencent Hy4,DG117_Q2,perceptual
+Tencent Hy4,DG117_Q3,logical
+Tencent Hy4,DG117_Q4,perceptual
+Tencent Hy4,DG117_Q5,other
+Tencent Hy4,DG117_Q6,logical
+Tencent Hy4,DG117_Q7,other
+Tencent Hy4,DG117_Q8,other
+Tencent Hy4,DG118_Q4,other
+Tencent Hy4,DG118_Q5,logical
+Tencent Hy4,DG118_Q6,other
+Tencent Hy4,DG118_Q7,other
+Tencent Hy4,DG118_Q8,other
+Tencent Hy4,DG119_Q1,logical
+Tencent Hy4,DG119_Q2,logical
+Tencent Hy4,DG119_Q3,other
+Tencent Hy4,DG119_Q4,perceptual
+Tencent Hy4,DG119_Q5,other
+Tencent Hy4,DG119_Q7,other
+Tencent Hy4,DG119_Q8,other
+Tencent Hy4,DG120_Q1,other
+Tencent Hy4,DG120_Q4,other
+Tencent Hy4,DG120_Q5,other
+Tencent Hy4,DG120_Q6,perceptual
+Tencent Hy4,DG120_Q7,perceptual
