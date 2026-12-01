@@ -67,4 +67,4 @@ python construction/code/04_render.py --html page.html --width 3000 --height 410
 
 ## What is and is not released
 
-The data on Hugging Face contains the HTML source of the 79 pages rendered from HTML (`source_html/`). The construction code of every individual document is not released at this point: it was written for the authoring workflow and still carries settings of that workflow. This folder releases the method and the complete code of the examples above.
+The data on Hugging Face contains the HTML source of the 87 pages rendered from HTML (`source_html/`). The construction code of every individual document is not released at this point: it was written for the authoring workflow and still carries settings of that workflow. This folder releases the method and the complete code of the examples above.
