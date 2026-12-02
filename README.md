@@ -5,17 +5,18 @@
 <h1 align="center">DocGallery: Diagnosing Multi-Hop Visual Reasoning in Rich Documents</h1>
 
 <p align="center">
-  Zhiheng Li<sup>1,2,3,12,*</sup>, Zongyi Li<sup>2</sup>, Hengrui Zhang<sup>4</sup>, Ziyu Su<sup>5</sup>, Jun Lan<sup>2,†</sup>, Beibei Zhang<sup>2,6</sup>, Yansi Li<sup>2,7</sup>, Linhan Cao<sup>2,7</sup>, Zhiyin Yu<sup>8</sup>, Jiaxian Chen<sup>3</sup>, Jianing Zhang<sup>6</sup>, Haobo Lin<sup>9</sup>, Hao Yu<sup>9</sup>, Kang Liu<sup>9</sup>, Linnan Zhao<sup>10</sup>, Huijia Zhu<sup>2</sup>, Weiqiang Wang<sup>2</sup>, Zongyang Ma<sup>3</sup>, Ziqi Zhang<sup>3</sup>, Chunfeng Yuan<sup>1,3,12,‡</sup>, Bing Li<sup>1,3,12</sup>, Weiming Hu<sup>1,3,11,12</sup>
+  Zhiheng Li<sup>1,2,3,12</sup>, Zongyi Li<sup>2</sup>, Hengrui Zhang<sup>4</sup>, Ziyu Su<sup>5</sup>, Jun Lan<sup>2,†</sup>, Beibei Zhang<sup>2,6</sup>, Yansi Li<sup>2,7</sup>, Linhan Cao<sup>2,7</sup>, Zhiyin Yu<sup>8</sup>, Jiaxian Chen<sup>3</sup>, Jianing Zhang<sup>6</sup>, Haobo Lin<sup>9</sup>, Hao Yu<sup>9</sup>, Kang Liu<sup>9</sup>, Linnan Zhao<sup>10</sup>, Huijia Zhu<sup>2</sup>, Weiqiang Wang<sup>2</sup>, Zongyang Ma<sup>3</sup>, Ziqi Zhang<sup>3</sup>, Chunfeng Yuan<sup>1,3,12,‡</sup>, Bing Li<sup>1,3,12</sup>, Weiming Hu<sup>1,3,11,12</sup>
 </p>
 
 <p align="center"><sub>
   <sup>1</sup>School of Artificial Intelligence, University of Chinese Academy of Sciences &nbsp; <sup>2</sup>Ant Group &nbsp; <sup>3</sup>Institute of Automation, Chinese Academy of Sciences &nbsp; <sup>4</sup>Jilin University &nbsp; <sup>5</sup>Northwestern Polytechnical University &nbsp; <sup>6</sup>Nanjing University &nbsp; <sup>7</sup>Shanghai Jiao Tong University &nbsp; <sup>8</sup>Peking University &nbsp; <sup>9</sup>Tsinghua University &nbsp; <sup>10</sup>Xidian University &nbsp; <sup>11</sup>ShanghaiTech University &nbsp; <sup>12</sup>Beijing Key Laboratory of Super Intelligent Security of Multi-Modal Information
-  <br><sup>*</sup>Work done during an internship at Ant Group &nbsp; <sup>†</sup>Project leader &nbsp; <sup>‡</sup>Corresponding author
+  <br><sup>†</sup>Project leader &nbsp; <sup>‡</sup>Corresponding author
 </sub></p>
 
 <p align="center">
   <a href="https://docgallery.github.io"><img src="https://img.shields.io/badge/Project-Page-4c51bf?style=flat-square&logo=googlechrome&logoColor=white" alt="Project page"></a>
-  <img src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv">
+  <a href="https://arxiv.org/abs/2612.01118"><img src="https://img.shields.io/badge/arXiv-2612.01118-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://arxiv.org/pdf/2612.01118"><img src="https://img.shields.io/badge/Paper-PDF-b31b1b?style=flat-square" alt="Paper PDF"></a>
   <a href="https://huggingface.co/datasets/inclusionAI/DocGallery"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-ffcc4d?style=flat-square&logo=huggingface&logoColor=black" alt="Dataset"></a>
   <img src="https://img.shields.io/badge/Code-MIT-24292f?style=flat-square" alt="Code license">
 </p>
@@ -122,8 +123,12 @@ Each page is rendered from source code that records the facts it shows, and each
 @article{li2026docgallery,
   title   = {DocGallery: Diagnosing Multi-Hop Visual Reasoning in Rich Documents},
   author  = {Li, Zhiheng and Li, Zongyi and Zhang, Hengrui and Su, Ziyu and Lan, Jun and Zhang, Beibei and Li, Yansi and Cao, Linhan and Yu, Zhiyin and Chen, Jiaxian and Zhang, Jianing and Lin, Haobo and Yu, Hao and Liu, Kang and Zhao, Linnan and Zhu, Huijia and Wang, Weiqiang and Ma, Zongyang and Zhang, Ziqi and Yuan, Chunfeng and Li, Bing and Hu, Weiming},
-  journal = {arXiv preprint},
-  year    = {2026}
+  journal = {arXiv preprint arXiv:2612.01118},
+  year    = {2026},
+  eprint  = {2612.01118},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url     = {https://arxiv.org/abs/2612.01118}
 }
 ```
 
